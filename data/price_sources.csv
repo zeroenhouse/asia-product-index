@@ -1,0 +1,8 @@
+id,price_krw,size,price_source_url,checked_by,spot_checked_by_claude
+KR-002,15000,200ml,https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do,ChatGPT,yes (Kurly 10% off = 13500)
+KR-005,22000,50ml,https://m.torriden.com/goods/goods_view.php,ChatGPT,no
+KR-006,39000,30ml,https://anua.kr/product/detail.html,ChatGPT,no
+KR-008,31400,30ml,https://themedicube.co.kr/product/detail.html,ChatGPT,no
+KR-009,33000,80ml,https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=60892,ChatGPT+Claude,yes (Amore Mall list price)
+KR-016,13000,3.5g,https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do,ChatGPT,no
+KR-017,22000,20g,https://www.amoremall.com/kr/ko/product/detail,ChatGPT,no
