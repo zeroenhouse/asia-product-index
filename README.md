@@ -13,3 +13,5 @@ python scripts/build.py --base https://<your-domain>
 
 No ratings or reviews are generated. Values that could not be confirmed are shown as "Not yet verified".
 Cost: GitHub Actions + Cloudflare Pages free tiers.
+
+Live: https://asia-product-index.pages.dev/ (auto-deployed from main)
