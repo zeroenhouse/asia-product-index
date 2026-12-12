@@ -51,3 +51,7 @@
 - KR-040 Dr.Jart+ Cicapair → KR-056 Goodal 맑은 어성초 진정 수분 선크림（理由：韓国価格・根拠なし）
 - KR-051 innisfree Green Tea → KR-057 colorgram 누디 블러 틴트（理由：対象商品があいまい・リニューアルで価格不明）
 - KR-017 は EX 版に切替（現行品）。KR-044 にハングル名を追加
+- KR-032 COSRX Snail 96 → KR-060 WELLAGE 리얼 히알루로닉 블루 앰플 마스크（理由：2025/2026の受賞・上位ランキングなし、価格も出典で食い違い）
+- KR-037 Anua Vitamin10 マスク → KR-058 Abib 껌딱지 시트 마스크 어성초 스티커（理由：韓国価格・米国販売先なし）
+- KR-042 numbuzin No.3 セラム → KR-059 MEDIHEAL 마데카소사이드 에센셜 마스크 흔적 리페어（理由：現行品名が変わり同一品か確認できない）
+- 根拠：グロウピック・アワード2026上半期（glowpick.com/awards/v2/37）
