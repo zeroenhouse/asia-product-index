@@ -5,18 +5,21 @@ on:
     paths: ['.github/workflows/apix-open-probe.yml']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   probe:
     if: github.repository == 'zeroenhouse/asia-product-index' && github.event.repository.private == false
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: apix-open-data-v10
       - name: Download and count open catalogue without paid storage
         shell: bash
         run: |
           python - <<'PY'
-          import urllib.request,csv,io,json,collections,gzip
+          import urllib.request,csv,io,json,collections,gzip,pathlib,hashlib,datetime
           url='https://static.openbeautyfacts.org/data/en.openbeautyfacts.org.products.csv.gz'
           req=urllib.request.Request(url,headers={'User-Agent':'APIX open catalogue research/1.0'})
           with urllib.request.urlopen(req,timeout=90) as r:
@@ -28,6 +31,7 @@ jobs:
           reader=csv.DictReader(io.TextIOWrapper(io.BytesIO(decoded),encoding='utf-8-sig'),delimiter='\t')
           if not {'code','product_name'}.issubset(reader.fieldnames or []): raise ValueError('Unexpected schema')
           products={}
+          details={}
           for row in reader:
               code=(row.get('code') or '').strip()
               name=(row.get('product_name') or '').strip()
@@ -36,5 +40,23 @@ jobs:
               key=code.zfill(14)
               tags=set((row.get('countries_tags') or '').split(','))
               products.setdefault(key,set()).update(tags)
+              item={'gtin':key,'name':name,'brand':row.get('brands',''),'quantity':row.get('quantity','')}
+              if key not in details or sum(bool(v) for v in item.values())>sum(bool(v) for v in details[key].values()): details[key]=item
           print(json.dumps({'source':url,'license':'ODbL-1.0','attribution':'Open Beauty Facts contributors','bytes':len(raw),'unique_valid_gtin':len(products),'market_tags':{c:sum('en:'+c in t for t in products.values()) for c in ['japan','south-korea','united-states']},'market_tags_not_origin_or_availability':True}))
+          out=pathlib.Path('data/odbl/openbeautyfacts')
+          out.mkdir(parents=True,exist_ok=True)
+          with (out/'products.jsonl').open('w',encoding='utf-8') as stream:
+              for key,item in sorted(details.items()):
+                  item['market_tags']=sorted(t for t in products[key] if t)
+                  stream.write(json.dumps(item,ensure_ascii=False)+'\n')
+          (out/'manifest.json').write_text(json.dumps({'source':url,'source_sha256':hashlib.sha256(raw).hexdigest(),'retrieved_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'count':len(details),'license':'ODbL-1.0','license_url':'https://opendatacommons.org/licenses/odbl/1-0/','attribution':'Open Beauty Facts contributors','market_tags_not_origin_or_availability':True,'images_excluded':True},indent=2))
+          (out/'README.md').write_text('Derived database from Open Beauty Facts contributors. Database licensed under ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/. Source: '+url+'\\nMarket tags are not origin or availability. No images, prices or reviews. Keep separate from proprietary data.\\n')
+          if (out/'products.jsonl').stat().st_size>40000000: raise ValueError('Output cap exceeded')
           PY
+      - name: Persist separate ODbL catalogue
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/odbl/openbeautyfacts
+          git diff --cached --quiet || git commit -m 'Persist attributed ODbL catalogue snapshot'
+          git push origin HEAD:apix-open-data-v10
