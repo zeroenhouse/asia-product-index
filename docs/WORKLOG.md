@@ -136,3 +136,8 @@
 - 5件×6列：一致25／不一致0／確認不可5（JP-068・JP-069のYesStyle掲載と英語名。YesStyleのページを自動取得できなかったため）
 - Chromeで YesStyle を開いて確認：JP-068 は pid.1138000336、JP-069 は「&be - Glow Cushion Foundation」pid.1137339620 を確認。source_url_2 を個別の商品ページに変更し、英語名も米国の販売ページで確認済みに
 - KR-063：Ulta の商品は米国向けOTC版（UV SPF50）で、韓国版と版が違う可能性があるため、販売店は YesStyle（韓国版50ml、pid.1113888108）だけにした
+
+### 2026-12-12 日焼け止めの「米国版」見直し
+- KR-044 ラウンドラボ：Ulta・Targetの「UVLOCK SPF 45」は米国向けの別処方。韓国版（SPF50+ PA++++、50ml）をYesStyle pid.1122974582で確認し、英語名「Birch Juice Moisturizing Sunscreen」・販売店YesStyleに変更
+- ほかの日焼け止め8件を確認：JP-004 ANESSA のTargetは「Japan」表記の日本版で問題なし。韓国の残りはYesStyle/Amazonの韓国版で問題なし
+- 残る注意：JP-023 コスメデコルテの source_url_2 はYesStyleのカテゴリ一覧ページ（商品ページではない）
