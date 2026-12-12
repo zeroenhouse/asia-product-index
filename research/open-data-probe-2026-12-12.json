@@ -1,0 +1,29 @@
+{
+  "source": "https://static.openbeautyfacts.org/data/en.openbeautyfacts.org.products.csv.gz",
+  "run": "https://github.com/zeroenhouse/asia-product-index/actions/runs/48909133853",
+  "job_id": 150419680209,
+  "observed_at": "2026-12-12T00:54:31Z",
+  "compressed_bytes": 20923548,
+  "unique_valid_gtin": 53647,
+  "market_tags": {
+    "japan": 61,
+    "south-korea": 43,
+    "united-states": 4405
+  },
+  "limitations": [
+    "Market tags are not origin, current availability or trend evidence",
+    "Counts can overlap",
+    "Product rows were not persisted",
+    "Price and reviews not verified"
+  ],
+  "rights": {
+    "database": "ODbL-1.0",
+    "attribution": "Open Beauty Facts contributors",
+    "commercial": "conditional",
+    "redistribution": "ODbL obligations apply",
+    "ai": "assess output and database use separately",
+    "transfer": "nonexclusive; license obligations remain",
+    "images": "excluded"
+  },
+  "next": "Persist minimal product rows in separate ODbL dataset with provenance; do not merge into proprietary database."
+}
