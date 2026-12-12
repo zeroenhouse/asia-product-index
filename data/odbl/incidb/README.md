@@ -1,0 +1,1 @@
+INCIDB free sample / Open Beauty Facts contributors. ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/. Source: https://github.com/INCIDB/cosmetics-skincare-inci-database . Audit candidates only; not public catalogue eligibility.

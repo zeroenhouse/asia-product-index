@@ -1,0 +1,13 @@
+{
+  "sample_rows": 200,
+  "counts": {
+    "matched": 198,
+    "invalid_gtin": 1,
+    "unmatched": 1
+  },
+  "archive_sha256": "e974653305f27556e079236d4c92159c5c0b72c19ae712415a3765a23720a615",
+  "existing_sha256": "64bd771043effecc0e77affb30c7f47adb1b63e711d6193094b0982bf4848f3b",
+  "public_eligible": false,
+  "source_url": "https://github.com/INCIDB/cosmetics-skincare-inci-database",
+  "license": "ODbL-1.0"
+}
