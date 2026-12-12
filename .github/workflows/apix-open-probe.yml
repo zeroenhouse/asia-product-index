@@ -32,6 +32,7 @@ jobs:
           if not {'code','product_name'}.issubset(reader.fieldnames or []): raise ValueError('Unexpected schema')
           products={}
           details={}
+          category_counts=collections.Counter()
           for row in reader:
               code=(row.get('code') or '').strip()
               name=(row.get('product_name') or '').strip()
@@ -40,7 +41,9 @@ jobs:
               key=code.zfill(14)
               tags=set((row.get('countries_tags') or '').split(','))
               products.setdefault(key,set()).update(tags)
-              item={'gtin':key,'name':name,'brand':row.get('brands',''),'quantity':row.get('quantity','')}
+              cats=sorted(set(t.strip() for t in (row.get('categories_tags') or '').split(',') if t.strip()))
+              item={'gtin':key,'name':name,'brand':row.get('brands') or '', 'quantity':row.get('quantity') or '', 'category_tags':cats}
+              category_counts.update(cats)
               if key not in details or sum(bool(v) for v in item.values())>sum(bool(v) for v in details[key].values()): details[key]=item
           print(json.dumps({'source':url,'license':'ODbL-1.0','attribution':'Open Beauty Facts contributors','bytes':len(raw),'unique_valid_gtin':len(products),'market_tags':{c:sum('en:'+c in t for t in products.values()) for c in ['japan','south-korea','united-states']},'market_tags_not_origin_or_availability':True}))
           out=pathlib.Path('data/odbl/openbeautyfacts')
@@ -49,6 +52,8 @@ jobs:
               for key,item in sorted(details.items()):
                   item['market_tags']=sorted(t for t in products[key] if t)
                   stream.write(json.dumps(item,ensure_ascii=False)+'\n')
+          quality={'category_missing':sum(not v['category_tags'] for v in details.values()),'brand_missing':sum(not v['brand'] for v in details.values()),'category_tag_row_counts':dict(category_counts.most_common()),'classification_status':'unreviewed; no public eligibility inferred'}
+          (out/'quality.json').write_text(json.dumps(quality,ensure_ascii=False,indent=2))
           (out/'manifest.json').write_text(json.dumps({'source':url,'source_sha256':hashlib.sha256(raw).hexdigest(),'retrieved_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'count':len(details),'license':'ODbL-1.0','license_url':'https://opendatacommons.org/licenses/odbl/1-0/','attribution':'Open Beauty Facts contributors','market_tags_not_origin_or_availability':True,'images_excluded':True},indent=2))
           (out/'README.md').write_text('Derived database from Open Beauty Facts contributors. Database licensed under ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/. Source: '+url+'\\nMarket tags are not origin or availability. No images, prices or reviews. Keep separate from proprietary data.\\n')
           if (out/'products.jsonl').stat().st_size>40000000: raise ValueError('Output cap exceeded')
