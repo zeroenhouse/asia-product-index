@@ -141,3 +141,8 @@
 - KR-044 ラウンドラボ：Ulta・Targetの「UVLOCK SPF 45」は米国向けの別処方。韓国版（SPF50+ PA++++、50ml）をYesStyle pid.1122974582で確認し、英語名「Birch Juice Moisturizing Sunscreen」・販売店YesStyleに変更
 - ほかの日焼け止め8件を確認：JP-004 ANESSA のTargetは「Japan」表記の日本版で問題なし。韓国の残りはYesStyle/Amazonの韓国版で問題なし
 - 残る注意：JP-023 コスメデコルテの source_url_2 はYesStyleのカテゴリ一覧ページ（商品ページではない）
+
+### 2026-12-12 米国の出典を個別の商品ページに統一
+- source_url_2 がYesStyleの一覧ページだった7件を、ChromeでYesStyleを検索して個別の商品ページに差し替え：JP-023（pid.1137979621）、JP-027（pid.1137962268）、JP-031（pid.1137787633）、JP-034（トリートメント モイスト pid.1137283042。シャンプーは詰め替えのみ掲載）、JP-053（pid.1137382579）、JP-055（pid.1136982884）、JP-065（pid.1136991458）
+- これで、米国で販売している商品はすべて個別の商品ページが出典になった
+- 作業のコツ：YesStyleはWebFetch・検索では商品ページが出ないことが多い。Chromeで「yesstyle.com/en/list.html?q=商品名」を開き、info.html のリンクを読むと確実
