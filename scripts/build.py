@@ -34,6 +34,7 @@ table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(-
 th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:12px;color:var(--sub);background:#fbfbfa}
 td a{text-decoration:none}td a:hover{text-decoration:underline}
 .chip{display:inline-block;background:var(--chip);border-radius:4px;padding:0 6px;font-size:12px;margin:1px 2px 1px 0}
+.muted{color:#888;font-size:12px}
 .nv{color:#9aa0ab;font-style:italic}.meta{color:var(--sub);font-size:13px}
 dl{display:grid;grid-template-columns:170px 1fr;gap:6px 14px;background:#fff;border:1px solid var(--line);padding:14px;border-radius:6px}
 dt{color:var(--sub);font-size:13px}dd{margin:0}footer{color:var(--sub);font-size:12px;padding:24px 0}
@@ -76,8 +77,9 @@ def table(rows, show_country=True):
         "<th>Category</th><th class='hide-sm'>Local price</th><th>Buy in the US</th><th class='hide-sm'>Why it's trending</th></tr>"
     out = []
     for r in rows:
-        shops = val(r["us_retailers"]) if r["us_retailers"] == UNV else "".join(
-            f'<span class="chip">{esc(s.strip())}</span>' for s in r["us_retailers"].split("|"))
+        shops = val(r["us_retailers"]) if r["us_retailers"] == UNV else (
+            f'<span class="muted">{esc(r["us_retailers"].split(":")[0])})</span>' if r["us_retailers"].startswith("Not sold in US") else "".join(
+            f'<span class="chip">{esc(s.strip())}</span>' for s in r["us_retailers"].split("|")))
         price = val(r["price_local"]) if r["price_local"] == UNV else f'{esc(r["price_local"])} {esc(r["currency"])}'
         out.append(
             f'<tr data-q="{esc((r["brand"]+" "+r["product_name_en"]+" "+r["product_name_local"]).lower())}" data-c="{r["country"]}" data-k="{r["category"]}">'

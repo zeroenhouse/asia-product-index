@@ -22,3 +22,10 @@
 
 ## 記録
 - 作業ごとに docs/WORKLOG.md に、日付・件数・制限・次の作業を追記する。
+
+## 米国未販売の書き方（2026-12-12 山田さん承認）
+- Ulta / Sephora / Target / Amazon US / YesStyle の5店で商品ページが見つからない場合、us_retailers に
+  `Not sold in US (checked YYYY-MM-DD: Ulta/Sephora/Target/Amazon/YesStyle)` と書き、確認済みとして扱う。
+- この場合は米国の販売ページが存在しないため、source_url_2 が unverified でも「全項目確認済み」に数える（validate.py の missing()）。
+- サイト上は「Not sold in US (checked YYYY-MM-DD)」と灰色で表示する。
+- 似た別商品（旧版・別容量・リニューアル前）しか見つからないときは「未販売」と書かず unverified のままにする。

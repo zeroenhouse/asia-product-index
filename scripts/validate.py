@@ -17,6 +17,14 @@ CATEGORIES = {"skincare", "makeup", "haircare", "bodycare", "suncare", "device"}
 CURRENCY = {"JP": "JPY", "KR": "KRW"}
 URL_RE = re.compile(r"^https?://[^\s/]+\.[^\s]+$")
 UNV = "unverified"
+NOT_US = "Not sold in US"
+
+
+def missing(r):
+    """Unverified columns. A product confirmed as not sold in the US has no US page,
+    so source_url_2 is not required for it."""
+    skip = {"source_url_2"} if r.get("us_retailers", "").startswith(NOT_US) else set()
+    return [c for c in COLUMNS if c not in skip and r.get(c) == UNV]
 
 
 def load(path):
@@ -67,10 +75,10 @@ def validate(path):
         u2 = r.get("source_url_2", "")
         if u2 != UNV and not URL_RE.match(u2):
             errors.append(f"{tag}: source_url_2 invalid")
-        if any(r.get(c) == UNV for c in COLUMNS):
-            warnings.append(f"{tag}: has unverified fields: " + ",".join(c for c in COLUMNS if r.get(c) == UNV))
+        if missing(r):
+            warnings.append(f"{tag}: has unverified fields: " + ",".join(missing(r)))
     by_country = Counter(r.get("country") for r in rows)
-    fully = sum(1 for r in rows if not any(r.get(c) == UNV for c in COLUMNS))
+    fully = sum(1 for r in rows if not missing(r))
     return rows, errors, warnings, by_country, fully
 
 
