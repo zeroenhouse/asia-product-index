@@ -33,3 +33,11 @@
 - 英語名を29件追加（米国の販売ページ、またはブランド公式の英語表記）。
 - 全項目確認済み：7件 → 34件（81件中）。
 - 残り：日本の英語名6件（JP-025, 035, 037, 038, 039, 040）、韓国の価格17件・根拠18件前後。
+
+### 2026-12-12（韓国の価格・現地名・根拠）
+- 韓国の定価を17件追加（Glowpick・언니의파우치（unpa.me）・Kurlyの割引前価格）。複数ソースで一致したものは price_sources.csv の spot_checked_by_claude に記録。
+- 価格が食い違ったもの：Wellage（28,000 / 30,000）→ 新しい表示の30,000を採用。Mediheal 흔적 패드（52,000 / 26,000）→ 採用せず unverified。
+- 韓国の現地名（ハングル）を26件追加。
+- 根拠追加：rom&nd Juicy Lasting Tint（OY Awards 2025 リップ1位）、medicube PDRN（OY Awards 2025 Trends）、hince（Glowpick Awards 2025）、mixsoon（Glowpick ランキング上位）。
+- IOPE（KR-031）は英語名「Expert Retinol 1% Super Bounce Serum」と韓国の商品名「레티놀 슈퍼 바운스 세럼」が一致するか未確認のため、現地名は入れていない。
+- 全項目確認済み：34件 → 48件（81件中）。
