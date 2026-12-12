@@ -1,0 +1,11 @@
+{
+  "source": "https://static.openbeautyfacts.org/data/en.openbeautyfacts.org.products.csv.gz",
+  "source_sha256": "717a1fcbce7c2abfabc2c47dd709646e78c1e0d8693e85a2eaf94f571203caac",
+  "retrieved_at": "2026-12-12T04:55:47.339857+00:00",
+  "count": 53751,
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Open Beauty Facts contributors",
+  "market_tags_not_origin_or_availability": true,
+  "images_excluded": true
+}

@@ -1,0 +1,1 @@
+Derived database from Open Beauty Facts contributors. Database licensed under ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/. Source: https://static.openbeautyfacts.org/data/en.openbeautyfacts.org.products.csv.gz\nMarket tags are not origin or availability. No images, prices or reviews. Keep separate from proprietary data.\n
