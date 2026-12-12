@@ -29,3 +29,11 @@
 - この場合は米国の販売ページが存在しないため、source_url_2 が unverified でも「全項目確認済み」に数える（validate.py の missing()）。
 - サイト上は「Not sold in US (checked YYYY-MM-DD)」と灰色で表示する。
 - 似た別商品（旧版・別容量・リニューアル前）しか見つからないときは「未販売」と書かず unverified のままにする。
+
+## 完成の条件と進め方（2026-12-12 山田さん承認）
+- 完成＝日本40件以上・韓国40件以上が全13列確認済み、validate/build/Actions 成功、公開サイトに表示、抜き取り検査（日本5・韓国5を別エージェントが出典で照合）に合格、docs/STATUS.md の未確認セル0（保留表を除く）。
+- 作業前に `python scripts/status.py` で docs/STATUS.md を作り直し、上から順に進める。会話が途切れても STATUS.md から再開する。
+- 保留は data/holds.csv（id,column,reason,tried）に書く。
+- 入れ替え：可。確認できない商品は、同じ国・同じ年の受賞品と入れ替え、WORKLOG に「入れ替え（旧ID→新ID・理由）」を残す。
+- 列ごとの確認基準：英語名＝米国販売ページかブランド公式の英語表記／現地名＝@cosme・MAQUIA（日本）、Glowpick・unpa.me・Kurly（韓国）／価格＝定価を2サイトで照合（1サイトのみなら price_sources.csv にその旨）／根拠＝2025・2026年の受賞・ランキングのみ。
+- 途中で報告・確認のために止まらない。止まるのは登録・本人認証・契約・支払いのときだけ。

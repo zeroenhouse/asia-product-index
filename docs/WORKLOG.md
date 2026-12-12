@@ -43,3 +43,11 @@
 - 全項目確認済み：34件 → 48件（81件中）。
 - 追記：TIRTIR・LANEIGE Water Sleeping Mask・peripera・numbuzin の現地名、Glowpick ランキングの根拠、medicube・LANEIGE Lip・SKIN1004・Beauty of Joseon の米国販売ページURLを追加。全項目確認済み 51件。
 - 保留：Anua Vitamin 10（Sephora はカナダのページのみ）、fwee（米国では別名の商品しか見つからない）、Dr.Jart+ Color Correcting（韓国版は販売終了）、Round Lab UVLOCK（米国版SPF45と韓国版SPF50+で別仕様）、IOPE（英語名の一致未確認）。
+
+### 2026-12-12 入れ替え（韓国5件）
+- KR-021 Anua Vitamin10セラム → KR-053 beplain 녹두 약산성 클렌징폼（理由：韓国価格が出典で確認できない・根拠が日本の@cosme）
+- KR-031 IOPE Retinol → KR-054 SKINFOOD 캐롯 카로틴 카밍 워터 패드（理由：2025/2026の根拠なし）
+- KR-038 fwee UVベース → KR-055 d'Alba 워터풀 톤업 선크림（理由：米国販売先・ハングル名が確認できない）
+- KR-040 Dr.Jart+ Cicapair → KR-056 Goodal 맑은 어성초 진정 수분 선크림（理由：韓国価格・根拠なし）
+- KR-051 innisfree Green Tea → KR-057 colorgram 누디 블러 틴트（理由：対象商品があいまい・リニューアルで価格不明）
+- KR-017 は EX 版に切替（現行品）。KR-044 にハングル名を追加
