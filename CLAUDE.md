@@ -7,6 +7,7 @@
 
 ## データ（data/products.csv）
 - 13列：id,country,brand,product_name_en,product_name_local,category,price_local,currency,us_retailers,trend_evidence,source_url_1,source_url_2,checked_date
+- 英語名が確認できない商品は product_name_en を unverified にしてよい（現地名で表示）。英語名・現地名の両方が unverified は不可
 - 確認できない値は推測で埋めず `unverified`。評価・口コミは作らない。
 - id は JP-001〜、KR-001〜。country は商品ブランドの国。
 - us_retailers は実際に商品ページを見た米国の販売店だけ（Ulta, Sephora, Target, Amazon US, YesStyle, Soko Glam, Vitacost, Olive Young Global/US など）を `|` 区切り。
