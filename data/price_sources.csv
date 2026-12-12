@@ -105,3 +105,6 @@ JP-033,1760,400ml,https://www.cosme.net/variations/1226953,claude-subagent,シ�
 KR-022,29000,200ml,https://www.kurly.com/goods/5050506,claude,"Kurly定価29,000원（販売中）。Glowpick casts/1049も200ml/29,000원"
 KR-027,39000,50ml,https://glowpick.com/brands/11583,claude,"Glowpickブランドページ 50ml/39,000원（2つ目の出典）"
 KR-056,22000,50ml,https://www.glowpick.com/brands/16,claude,"Glowpick 50ml/22,000원＋ムシンサ22,000원。unpaの18,000원は旧品"
+KR-061,32000,50ml,https://www.glowpick.com/brands/6652,claude,"unpa・ムシンサも32,000원"
+KR-062,32000,30ml,https://m.anua.kr/product/나이아신아마이드-10-txa-4-다크-스팟-코렉팅-세럼/325/,claude,"公式の정상가のみ（1サイト）。unpaの96,000원は別構成と判断し不採用"
+KR-063,20000,50ml,https://www.glowpick.com/products/158681,claude,"ムシンサの通常価格も20,000원（unpaは旧19,000원）"
