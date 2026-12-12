@@ -1,4 +1,4 @@
-id,price_krw,size,price_source_url,checked_by,spot_checked_by_claude
+id,price,size,price_source_url,checked_by,spot_checked_by_claude
 KR-002,15000,200ml,https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do,ChatGPT,yes (Kurly 10% off = 13500)
 KR-005,22000,50ml,https://m.torriden.com/goods/goods_view.php,ChatGPT,no
 KR-006,39000,30ml,https://anua.kr/product/detail.html,ChatGPT,no
@@ -6,3 +6,58 @@ KR-008,31400,30ml,https://themedicube.co.kr/product/detail.html,ChatGPT,no
 KR-009,33000,80ml,https://www.amoremall.com/kr/ko/product/detail?onlineProdSn=60892,ChatGPT+Claude,yes (Amore Mall list price)
 KR-016,13000,3.5g,https://www.oliveyoung.co.kr/store/goods/getGoodsDetail.do,ChatGPT,no
 KR-017,22000,20g,https://www.amoremall.com/kr/ko/product/detail,ChatGPT,no
+JP-023,4950,30ml,https://www.decorte.com/site/g/gJSVE/,ChatGPT,no
+JP-025,13200,450ml,https://www.shuuemura.jp/cleansing/bright-cleansing-oil/SHU10449.html,ChatGPT,no
+JP-026,3300,300ml,https://www.kohgendo.com/brand/the_spa/cll/,ChatGPT,no
+JP-027,4620,90g,https://www.p-antiaging.com/item/duo/,ChatGPT,no
+JP-028,13200,168ml,https://global.kanebo.com/lp/generating_essentials,ChatGPT,no
+JP-029,3740,170ml,https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam,ChatGPT,yes (MAQUIA 3740 / 170ml)
+JP-030,4620,2g,https://www.addiction-beauty.com/site/g/gMAPJ002/,ChatGPT,no
+JP-031,1650,3.8g,https://maison.kose.co.jp/site/g/gYNRN852,ChatGPT,no
+JP-032,5500,250g,https://maison.kose.co.jp/site/cosmedecorte/c/c154010/,ChatGPT,yes (Takashimaya listing from 5500)
+JP-033,1760,400ml (shampoo),https://www.cosme.com/products/detail.php?product_id=388513,Claude,@cosme SHOPPING listed price
+JP-034,1980,400ml (shampoo),https://maquia.hpplus.jp/cosme/173180/,Claude,MAQUIA list price
+JP-035,2178,30g,https://maquia.hpplus.jp/cosme/172334/,Claude,also Tsuruha 2178
+JP-036,unverified,285ml,https://www.cosme.net/variations/1225554/,Claude,open price (no list price)
+JP-037,4400,240ml,https://maquia.hpplus.jp/cosme/170253/,Claude,source checked by Claude
+JP-038,9900,200mL,https://www.cosme.net/products/10278523/,Claude,source checked by Claude
+JP-039,1540,60g,https://www.cosme.net/products/10282249/,Claude,source checked by Claude
+JP-040,1320,60g,https://maquia.hpplus.jp/cosme/169886/,Claude,source checked by Claude
+JP-041,3850,150g,https://www.cosme.net/variations/1230083/,Claude,source checked by Claude
+JP-042,12100,100g,https://maquia.hpplus.jp/cosme/172718/,Claude,source checked by Claude
+JP-043,1430,120mL,https://www.cosme.net/variations/1225582/,Claude,source checked by Claude
+JP-044,1760,6g,https://maquia.hpplus.jp/cosme/172492/,Claude,source checked by Claude
+JP-045,1980,6g,https://www.cosme.net/variations/1237060/,Claude,source checked by Claude
+JP-047,3630,100ml,https://www.cosme.net/products/10279093/,Claude,source checked by Claude
+JP-048,4400,130ml,https://www.cosme.net/products/10289727/,Claude,@cosme notes editorial-survey price
+JP-049,3630,100ml,https://www.cosme.net/variations/1219924/,Claude,source checked by Claude
+JP-050,2640,28 sheets,https://www.cosme.net/products/10280839/,Claude,source checked by Claude
+JP-051,2090,32 sheets,https://www.cosme.net/variations/1227301/,Claude,source checked by Claude
+JP-052,660,pencil,https://www.cosme.net/variations/1235939/,Claude,source checked by Claude
+JP-053,693,liquid liner,https://www.cosme.net/variations/1241166/,Claude,source checked by Claude
+JP-054,4950,7.7g,https://www.cosme.com/products/detail.php?product_id=397796,Claude,@cosme SHOPPING
+JP-055,1760,5.8g,https://www.cosme.net/variations/1225259/,Claude,editorial-survey price
+JP-056,6270,7g,https://corp.shiseido.com/jp/newsimg/4102_t2s10_jp.pdf,Claude,Shiseido reference retail price
+JP-057,1100,pencil,https://www.cosme.net/products/10279047/,Claude,editorial-survey price
+JP-058,1650,pencil+powder,https://maquia.hpplus.jp/cosme/171152/,Claude,source checked by Claude
+JP-059,693,palette,https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4939553530534,Claude,retailer price (Matsukiyo)
+JP-046,1320,6g,https://www.cosme.net/variations/1237111/,Claude,source checked by Claude
+JP-004,2508,90g,https://www.cosme.net/variations/1234856/,Claude,editorial-survey price
+JP-021,1628,20ml,https://www.cosme.net/products/10205607/,Claude,editorial-survey price
+JP-022,unverified,70g,https://www.cosme.net/variations/1209238/,Claude,open price (no list price)
+KR-033,18000,50ml,https://glowpick.com/brands/6064,Claude,Glowpick list price
+KR-034,26000,100ml,https://www.glowpick.com/brands/799,Claude,Glowpick list price; also official Gmarket store pre-discount 26000
+KR-035,20000,4 sheets,https://zigzag.kr/catalog/products/166339541,Claude,brand store pre-discount price
+KR-036,29000,18g,https://glowpick.com/brands/7539,Claude,Glowpick list price
+KR-039,32000,70ml,https://glowpick.com/brands/47,Claude,Glowpick list price; Amore Mall shows 32000 before discount
+KR-041,10000,4g,https://www.29cm.co.kr/products/2702821,Claude,brand store pre-discount price
+KR-044,25000,50ml,https://glowpick.com/categories/41?ids=142,Claude,Glowpick list price
+KR-042,28000,50ml,https://glowpick.com/brands/9229,Claude,Glowpick list price; unpa.me also lists 28000
+KR-022,29000,200ml,https://www.glowpick.com/casts/1049,Claude,Glowpick list price; Kurly list 29000
+KR-023,29000,50ml,https://www.glowpick.com/brands/5161,Claude,Glowpick list price
+KR-030,29000,10g,https://www.hince.co.kr/product/776/,ChatGPT,ChatGPT cycle6 (brand official); not independently matched
+KR-032,23000,100ml,https://www.cosrx.co.kr/product/169/,ChatGPT,ChatGPT cycle6 (brand official); not independently matched
+KR-027,39000,50ml,https://glowpick.com/brands/11583,Claude,Glowpick list price
+KR-031,50000,30ml,https://www.glowpick.com/brands/152,Claude,Glowpick list price
+KR-024,28000,60ml,https://www.glowpick.com/brands/1664,Claude,Glowpick list price
+KR-038,22000,35ml,https://www.glowpick.com/brands/11811,Claude,Glowpick list price (Korean version)
