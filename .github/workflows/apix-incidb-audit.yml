@@ -1,0 +1,36 @@
+name: APIX INCIDB sample audit
+on:
+  push:
+    branches: [apix-open-data-v10]
+    paths: ['.github/workflows/apix-incidb-audit.yml', 'scripts/audit_incidb.py']
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.repository == 'zeroenhouse/asia-product-index' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch free sample and audit existing snapshot
+        run: |
+          python - <<'PY'
+          import urllib.request, pathlib, hashlib
+          url='https://raw.githubusercontent.com/INCIDB/cosmetics-skincare-inci-database/master/samples/incidb_free_samples.zip'
+          with urllib.request.urlopen(url,timeout=60) as r:
+              data=r.read(10000001)
+          if len(data)>10000000: raise ValueError('Sample exceeds cap')
+          digest=hashlib.sha1(('blob '+str(len(data))+'\0').encode()+data).hexdigest()
+          if digest!='fc7b0537c941f8fbdbd01086208de0f5311ec89c': raise ValueError('Sample changed; review license and schema')
+          pathlib.Path('/tmp/incidb.zip').write_bytes(data)
+          PY
+          python scripts/audit_incidb.py /tmp/incidb.zip data/odbl/openbeautyfacts/products.jsonl data/odbl/incidb
+          cat data/odbl/incidb/audit.json
+      - name: Persist attributed audit
+        run: |
+          printf '%s\n' 'INCIDB free sample / Open Beauty Facts contributors. ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/. Source: https://github.com/INCIDB/cosmetics-skincare-inci-database . Audit candidates only; not public catalogue eligibility.' > data/odbl/incidb/README.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/odbl/incidb
+          git diff --cached --quiet || git commit -m 'Persist INCIDB sample audit'
+          git push origin HEAD:apix-open-data-v10
