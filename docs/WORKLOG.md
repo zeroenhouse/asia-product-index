@@ -84,3 +84,4 @@
 - 修正：JP-001 英語名「Moisturizing Care Lotion EX」・本体125mlのページに／KR-025 根拠を「Olive Young Awards 2025 トナーパッド1位」に／KR-055 英語名を公式表記「Waterfull Tone-up Sunscreen」に／KR-001 Sephoraは米国で確認できず削除
 - 価格の食い違い：KR-008 はブランド公式の定価41,400원に統一（Glowpickは31,400원）。KR-025 は26,000원（Glowpick・Hwahae）を維持
 - JP-065 は YesStyle に商品ページがなくブランド一覧のみ（リニューアル品）。一覧ページを出典として維持
+- 根拠の列の再確認：同じ不確かな出典（creatrip 13202・「Olive Young Awards 2026」）を使う3件を修正：KR-022（OYA2025クレンジング1位）、KR-023（Glowpick Awards 2025 鎮静クリーム1位）、KR-046（OYA2025マスク1位）
