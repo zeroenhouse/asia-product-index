@@ -53,6 +53,26 @@ jobs:
               for key,item in sorted(details.items()):
                   item['market_tags']=sorted(t for t in products[key] if t)
                   stream.write(json.dumps(item,ensure_ascii=False)+'\n')
+          import re,unicodedata
+          def norm(t):
+              return re.sub(r'[^\w]+','-',unicodedata.normalize('NFKC',t.split(':',1)[-1]).casefold()).strip('-')
+          positive=set('cosmetic-products cosmetics makeup make-up skincare skin-care hair-care shampoos shampoo hair-conditioners facial-creams face-serums face-masks sunscreen suncare perfumes parfum lipsticks mascara body-creams korean-beauty korean-skincare korean-cosmetics haarverzorging huidverzorging cosmetiques kosmetik'.split())
+          negative=set('medicine medical-products dietary-supplements supplements plant-based-foods-and-beverages plant-based-foods beverages dairies snacks sweet-snacks household-cleaning-products household-supplies laundry-detergents detergents incorrect-product-type'.split())
+          counts=collections.Counter()
+          markets=collections.Counter()
+          with (out/'beauty_candidates.jsonl').open('w',encoding='utf-8') as stream:
+              for key,item in sorted(details.items()):
+                  tags={norm(t) for t in item['category_tags']}
+                  pos=tags & positive
+                  neg=tags & negative
+                  status='conflict_review' if pos and neg else 'excluded_tag' if neg else 'beauty_candidate' if pos else 'unclassified'
+                  counts[status]+=1
+                  if status=='beauty_candidate':
+                      for country in ('japan','south-korea'):
+                          if 'en:'+country in item['market_tags']: markets[country]+=1
+                      stream.write(json.dumps(dict(item,classification=status,matched_tags=sorted(pos)),ensure_ascii=False)+'\n')
+          assert sum(counts.values())==len(details)
+          (out/'classification.json').write_text(json.dumps({'counts':dict(counts),'candidate_market_tags':dict(markets),'rules_version':'16-conservative-exact-tags','positive_tags':sorted(positive),'negative_tags':sorted(negative),'public_eligible':False,'license':'ODbL-1.0','attribution':'Open Beauty Facts contributors'},indent=2))
           quality={'category_missing':sum(not v['category_tags'] for v in details.values()),'brand_missing':sum(not v['brand'] for v in details.values()),'source_headers':reader.fieldnames,'category_tag_unique_counts':dict(collections.Counter(t for v in details.values() for t in v['category_tags']).most_common()),'category_tag_row_counts':dict(category_counts.most_common()),'classification_status':'unreviewed; no public eligibility inferred'}
           (out/'quality.json').write_text(json.dumps(quality,ensure_ascii=False,indent=2))
           (out/'manifest.json').write_text(json.dumps({'source':url,'source_sha256':hashlib.sha256(raw).hexdigest(),'retrieved_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'count':len(details),'license':'ODbL-1.0','license_url':'https://opendatacommons.org/licenses/odbl/1-0/','attribution':'Open Beauty Facts contributors','market_tags_not_origin_or_availability':True,'images_excluded':True},indent=2))
