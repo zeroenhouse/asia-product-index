@@ -49,6 +49,10 @@ def val(s):
     return f'<span class="nv">Not yet verified</span>' if s == UNV else esc(s)
 
 
+def pname(r):
+    return r["product_name_en"] if r["product_name_en"] != UNV else r["product_name_local"]
+
+
 def load():
     with open(DATA, encoding="utf-8-sig", newline="") as f:
         return list(csv.DictReader(f))
@@ -77,7 +81,7 @@ def table(rows, show_country=True):
         price = val(r["price_local"]) if r["price_local"] == UNV else f'{esc(r["price_local"])} {esc(r["currency"])}'
         out.append(
             f'<tr data-q="{esc((r["brand"]+" "+r["product_name_en"]+" "+r["product_name_local"]).lower())}" data-c="{r["country"]}" data-k="{r["category"]}">'
-            f'<td><a href="/p/{r["id"].lower()}.html"><b>{esc(r["brand"])}</b> {esc(r["product_name_en"])}</a></td>'
+            f'<td><a href="/p/{r["id"].lower()}.html"><b>{esc(r["brand"])}</b> {esc(pname(r))}</a></td>'
             + (f'<td>{COUNTRY[r["country"]]}</td>' if show_country else "")
             + f'<td>{esc(r["category"])}</td><td class="hide-sm">{price}</td><td>{shops}</td><td class="hide-sm">{val(r["trend_evidence"])}</td></tr>')
     return f"<table id='t'>{head}{''.join(out)}</table>"
@@ -97,7 +101,7 @@ def bar(with_country=True, cats=()):
 
 
 def product_ld(r):
-    ld = {"@context": "https://schema.org", "@type": "Product", "name": f'{r["brand"]} {r["product_name_en"]}',
+    ld = {"@context": "https://schema.org", "@type": "Product", "name": f'{r["brand"]} {pname(r)}',
           "brand": {"@type": "Brand", "name": r["brand"]}, "category": r["category"],
           "countryOfOrigin": COUNTRY[r["country"]], "url": f'{BASE}/p/{r["id"].lower()}.html'}
     if r["product_name_local"] != UNV:
@@ -135,15 +139,15 @@ def build():
         srcs = "".join(f'<a href="{esc(u)}" rel="nofollow noopener">{esc(u)}</a><br>'
                        for u in (r["source_url_1"], r["source_url_2"]) if u != UNV)
         b = (f'<p class="meta"><a href="/{"japan" if r["country"]=="JP" else "korea"}/">{COUNTRY[r["country"]]}</a> · {esc(r["category"])}</p>'
-             f'<h1>{esc(r["brand"])} {esc(r["product_name_en"])}</h1><p class="lead">{val(r["product_name_local"])}</p><dl>'
+             f'<h1>{esc(r["brand"])} {esc(pname(r))}</h1><p class="lead">{val(r["product_name_local"])}</p><dl>'
              f'<dt>Brand</dt><dd>{esc(r["brand"])}</dd><dt>Country of origin</dt><dd>{COUNTRY[r["country"]]}</dd>'
              f'<dt>Category</dt><dd>{esc(r["category"])}</dd>'
              f'<dt>Local price</dt><dd>{val(r["price_local"])}{"" if r["price_local"]==UNV else " "+esc(r["currency"])}</dd>'
              f'<dt>Where to buy in the US</dt><dd>{val(r["us_retailers"]).replace("|", ", ")}</dd>'
              f'<dt>Why it is trending</dt><dd>{val(r["trend_evidence"])}</dd>'
              f'<dt>Sources</dt><dd>{srcs}</dd><dt>Last checked</dt><dd>{esc(r["checked_date"])}</dd></dl>')
-        desc = f'{r["brand"]} {r["product_name_en"]}: {COUNTRY[r["country"]]} {r["category"]} product — price, US retailers, trend evidence and sources.'
-        write(f'p/{r["id"].lower()}.html', page(f'{r["brand"]} {r["product_name_en"]} — {SITE}', b, desc,
+        desc = f'{r["brand"]} {pname(r)}: {COUNTRY[r["country"]]} {r["category"]} product — price, US retailers, trend evidence and sources.'
+        write(f'p/{r["id"].lower()}.html', page(f'{r["brand"]} {pname(r)} — {SITE}', b, desc,
               f'/p/{r["id"].lower()}.html', product_ld(r)))
     meth = ("<h1>Methodology</h1><p>Each product is added only after its existence is confirmed on at least one public source. "
             "Prices, retailers and trend evidence are recorded with the source URL and the date checked. "
@@ -153,7 +157,7 @@ def build():
     write("products.json", json.dumps({"name": SITE, "count": len(rows), "products": rows}, ensure_ascii=False, indent=1))
     llms = [f"# {SITE}", "", f"> {TAGLINE}", "", "## Data", f"- [All products as JSON]({BASE}/products.json)",
             f"- [Methodology]({BASE}/methodology/)", "", "## Products"]
-    llms += [f'- [{r["brand"]} {r["product_name_en"]}]({BASE}/p/{r["id"].lower()}.html): {COUNTRY[r["country"]]}, {r["category"]}' for r in rows]
+    llms += [f'- [{r["brand"]} {pname(r)}]({BASE}/p/{r["id"].lower()}.html): {COUNTRY[r["country"]]}, {r["category"]}' for r in rows]
     write("llms.txt", "\n".join(llms) + "\n")
     urls = ["/", "/japan/", "/korea/", "/methodology/"] + [f'/p/{r["id"].lower()}.html' for r in rows]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

@@ -33,7 +33,7 @@ def validate(path):
     if header != COLUMNS:
         errors.append(f"header mismatch: {header}")
     ids = Counter(r.get("id", "") for r in rows)
-    names = Counter((r.get("brand", "").lower().strip(), r.get("product_name_en", "").lower().strip()) for r in rows)
+    names = Counter((r.get("brand", "").lower().strip(), r.get("product_name_en", "").lower().strip(), r.get("product_name_local", "").strip()) for r in rows)
     for i, r in enumerate(rows, start=2):
         rid = r.get("id", "")
         tag = f"line {i} ({rid})"
@@ -46,13 +46,14 @@ def validate(path):
             errors.append(f"{tag}: id format")
         if ids[rid] > 1:
             errors.append(f"{tag}: duplicate id")
-        if names[(r.get("brand", "").lower().strip(), r.get("product_name_en", "").lower().strip())] > 1:
+        if names[(r.get("brand", "").lower().strip(), r.get("product_name_en", "").lower().strip(), r.get("product_name_local", "").strip())] > 1:
             errors.append(f"{tag}: duplicate product")
         if r.get("category") not in CATEGORIES:
             errors.append(f"{tag}: category '{r.get('category')}'")
-        for col in ("brand", "product_name_en"):
-            if not r.get(col) or r.get(col) == UNV:
-                errors.append(f"{tag}: {col} missing")
+        if not r.get("brand") or r.get("brand") == UNV:
+            errors.append(f"{tag}: brand missing")
+        if r.get("product_name_en") == UNV and r.get("product_name_local") == UNV:
+            errors.append(f"{tag}: no product name (en and local both unverified)")
         for col in COLUMNS:
             if r.get(col, "").strip() == "":
                 errors.append(f"{tag}: {col} empty (use 'unverified')")
