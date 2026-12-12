@@ -1,0 +1,62 @@
+{
+  "counts": {
+    "unclassified": 43243,
+    "beauty_candidate": 10081,
+    "conflict_review": 89,
+    "excluded_tag": 338
+  },
+  "candidate_market_tags": {
+    "japan": 16,
+    "south-korea": 12
+  },
+  "rules_version": "16-conservative-exact-tags",
+  "positive_tags": [
+    "body-creams",
+    "cosmetic-products",
+    "cosmetics",
+    "cosmetiques",
+    "face-masks",
+    "face-serums",
+    "facial-creams",
+    "haarverzorging",
+    "hair-care",
+    "hair-conditioners",
+    "huidverzorging",
+    "korean-beauty",
+    "korean-cosmetics",
+    "korean-skincare",
+    "kosmetik",
+    "lipsticks",
+    "make-up",
+    "makeup",
+    "mascara",
+    "parfum",
+    "perfumes",
+    "shampoo",
+    "shampoos",
+    "skin-care",
+    "skincare",
+    "suncare",
+    "sunscreen"
+  ],
+  "negative_tags": [
+    "beverages",
+    "dairies",
+    "detergents",
+    "dietary-supplements",
+    "household-cleaning-products",
+    "household-supplies",
+    "incorrect-product-type",
+    "laundry-detergents",
+    "medical-products",
+    "medicine",
+    "plant-based-foods",
+    "plant-based-foods-and-beverages",
+    "snacks",
+    "supplements",
+    "sweet-snacks"
+  ],
+  "public_eligible": false,
+  "license": "ODbL-1.0",
+  "attribution": "Open Beauty Facts contributors"
+}
