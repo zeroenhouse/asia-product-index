@@ -41,3 +41,5 @@
 - 根拠追加：rom&nd Juicy Lasting Tint（OY Awards 2025 リップ1位）、medicube PDRN（OY Awards 2025 Trends）、hince（Glowpick Awards 2025）、mixsoon（Glowpick ランキング上位）。
 - IOPE（KR-031）は英語名「Expert Retinol 1% Super Bounce Serum」と韓国の商品名「레티놀 슈퍼 바운스 세럼」が一致するか未確認のため、現地名は入れていない。
 - 全項目確認済み：34件 → 48件（81件中）。
+- 追記：TIRTIR・LANEIGE Water Sleeping Mask・peripera・numbuzin の現地名、Glowpick ランキングの根拠、medicube・LANEIGE Lip・SKIN1004・Beauty of Joseon の米国販売ページURLを追加。全項目確認済み 51件。
+- 保留：Anua Vitamin 10（Sephora はカナダのページのみ）、fwee（米国では別名の商品しか見つからない）、Dr.Jart+ Color Correcting（韓国版は販売終了）、Round Lab UVLOCK（米国版SPF45と韓国版SPF50+で別仕様）、IOPE（英語名の一致未確認）。
