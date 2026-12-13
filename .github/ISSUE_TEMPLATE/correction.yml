@@ -6,7 +6,7 @@ body:
     id: product
     attributes:
       label: Product page
-      description: The APIX page URL, e.g. https://asia-product-index.pages.dev/p/kr-016.html
+      description: The APIX page URL, e.g. https://asia-product-index.pages.dev/p/kr-016
     validations:
       required: true
   - type: dropdown

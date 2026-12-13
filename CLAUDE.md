@@ -47,3 +47,5 @@
 - メーカーがオープン価格の商品（コーセーのヴィセ、カネボウのKATEなど）は、@cosme・MAQUIAの「編集部調べ」の価格を参考価格として使い、price_sources.csv に「オープン価格」と書く。
 - @cosme の価格を確かめるときは、Chrome で cosme.net を開き、同じサイト内から fetch して TextDecoder('shift_jis') で読み、「容量・税込価格」の欄を取り出す（1回6件まで）。別エージェントや WebFetch では @cosme を開けないことが多い。
 - リンク切れは毎週月曜の weekly-linkcheck で見つかる。結果は Actions のログで読む（docs/LINKS.md の成果物はこの環境から取得できない）。404 と出たら Chrome で開いて本当に消えているか確かめてから直す。Amazon は Chrome で開けないので、amazon.com に絞った検索で確かめる。
+- 商品ページのURLは拡張子なし（/p/jp-001）。Cloudflare Pages は .html 付きを転送するので、サイトマップ・canonical・リンクに .html を付けない。
+- Google Search Console 登録済み（所有権確認ファイル static/googlee088ea65a393c911.html は削除しない）。

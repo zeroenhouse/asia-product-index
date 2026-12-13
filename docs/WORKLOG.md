@@ -181,3 +181,9 @@
 - CHANGELOG.md を作成し、サイト下部に「v1.0.0」を表示
 - 制限：この環境ではgitタグのpush（HTTP 403）とGitHubリリースの作成（セッションの種類で禁止）ができない。GitHub上のリリースが必要なら山田さんがGitHubの画面で「Draft a new release」→タグ v1.0.0 を作る（CHANGELOG.md の本文をそのまま使える）
 - 次：毎週月曜のリンクチェック結果を見て直す／保留3件の英語名／Google Search Consoleへのサイトマップ登録（山田さんのGoogleアカウントが要る）
+
+### 2026-12-13 Google Search Console に登録
+- 山田さんの指示でChromeから登録：URLプレフィックス https://asia-product-index.pages.dev/ 、HTMLファイル（static/googlee088ea65a393c911.html）で所有権を確認済み。確認ファイルは削除しないこと
+- sitemap.xml を送信、トップページのインデックス登録をリクエスト。サイトマップは送信直後「取得できませんでした」（新規プロパティではよくある表示）
+- Cloudflare Pages は「.html」付きURLを拡張子なしへ308転送するため、サイトマップ・canonical・内部リンク・llms.txt・JSON-LDの商品URLを拡張子なし（/p/jp-001）に統一
+- 登録したGoogleアカウントは t-yamada@funaisoken.co.jp（Chromeでサインイン済みのアカウント）
