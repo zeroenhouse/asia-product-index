@@ -64,11 +64,17 @@ def page(title, body, desc, path, jsonld=None):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
-<link rel="canonical" href="{BASE}{path}"><style>{CSS}</style>{ld}</head><body>
+<link rel="canonical" href="{BASE}{path}"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#c2410c"><meta property="og:site_name" content="{SITE}">
+<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{BASE}{path}">
+<meta property="og:image" content="{BASE}/og.png"><meta name="twitter:card" content="summary_large_image">
+<style>{CSS}</style>{ld}</head><body>
 <header><div class="wrap top"><a class="logo" href="/">ASIA <b>PRODUCT</b> INDEX</a>
-<nav><a href="/japan/">Japan</a><a href="/korea/">Korea</a><a href="/methodology/">Methodology</a><a href="/products.json">Data (JSON)</a></nav></div></header>
+<nav><a href="/japan/">Japan</a><a href="/korea/">Korea</a><a href="/methodology/">Methodology</a><a href="/about/">About</a></nav></div></header>
 <main class="wrap">{body}</main>
-<footer class="wrap">{SITE} · Every entry lists its sources and check date. Values we could not confirm are marked "Not yet verified".</footer>
+<footer class="wrap">{SITE} · Every entry lists its sources and check date. Values we could not confirm are marked "Not yet verified". Data last updated {UPDATED}.<br>
+<a href="/about/">About</a> · <a href="/methodology/">Methodology</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · Data: <a href="/products.json">JSON</a> / <a href="/products.csv">CSV</a> · <a href="https://github.com/zeroenhouse/asia-product-index/issues">Report an error</a></footer>
 </body></html>"""
 
 
@@ -80,7 +86,7 @@ def table(rows, show_country=True):
         shops = val(r["us_retailers"]) if r["us_retailers"] == UNV else (
             f'<span class="muted">{esc(r["us_retailers"].split(":")[0])})</span>' if r["us_retailers"].startswith("Not sold in US") else "".join(
             f'<span class="chip">{esc(s.strip())}</span>' for s in r["us_retailers"].split("|")))
-        price = val(r["price_local"]) if r["price_local"] == UNV else f'{esc(r["price_local"])} {esc(r["currency"])}'
+        price = val(r["price_local"]) if r["price_local"] == UNV else f'{esc(r["price_local"])} {esc(r["currency"])}' + ("<span class='muted'> ref.</span>" if r["id"] in OPEN else "")
         out.append(
             f'<tr data-q="{esc((r["brand"]+" "+r["product_name_en"]+" "+r["product_name_local"]).lower())}" data-c="{r["country"]}" data-k="{r["category"]}">'
             f'<td><a href="/p/{r["id"].lower()}.html"><b>{esc(r["brand"])}</b> {esc(pname(r))}</a></td>'
@@ -144,31 +150,93 @@ def build():
              f'<h1>{esc(r["brand"])} {esc(pname(r))}</h1><p class="lead">{val(r["product_name_local"])}</p><dl>'
              f'<dt>Brand</dt><dd>{esc(r["brand"])}</dd><dt>Country of origin</dt><dd>{COUNTRY[r["country"]]}</dd>'
              f'<dt>Category</dt><dd>{esc(r["category"])}</dd>'
-             f'<dt>Local price</dt><dd>{val(r["price_local"])}{"" if r["price_local"]==UNV else " "+esc(r["currency"])}</dd>'
+             f'<dt>Local price</dt><dd>{val(r["price_local"])}{"" if r["price_local"]==UNV else " "+esc(r["currency"])}{" <span class=muted>(reference price — the maker sets no list price; figure from @cosme / MAQUIA editors)</span>" if r["id"] in OPEN else " <span class=muted>(list price, tax included)</span>" if r["price_local"]!=UNV else ""}</dd>'
              f'<dt>Where to buy in the US</dt><dd>{val(r["us_retailers"]).replace("|", ", ")}</dd>'
              f'<dt>Why it is trending</dt><dd>{val(r["trend_evidence"])}</dd>'
              f'<dt>Sources</dt><dd>{srcs}</dd><dt>Last checked</dt><dd>{esc(r["checked_date"])}</dd></dl>')
         desc = f'{r["brand"]} {pname(r)}: {COUNTRY[r["country"]]} {r["category"]} product — price, US retailers, trend evidence and sources.'
         write(f'p/{r["id"].lower()}.html', page(f'{r["brand"]} {pname(r)} — {SITE}', b, desc,
               f'/p/{r["id"].lower()}.html', product_ld(r)))
+    extra_pages(rows)
     meth = ("<h1>Methodology</h1><p>Each product is added only after its existence is confirmed on at least one public source. "
             "Prices, retailers and trend evidence are recorded with the source URL and the date checked. "
             "Anything we could not confirm is marked “Not yet verified” rather than estimated. We do not publish "
-            "invented reviews or ratings.</p><p>The full dataset is available as <a href='/products.json'>JSON</a>.</p>")
+            "invented reviews or ratings.</p>"
+            "<h2>What each field means</h2><dl>"
+            "<dt>Local price</dt><dd>The regular price in the home country (tax included), not a sale or set price. "
+            "When the maker publishes no list price (open price), we show the editors' reference price from @cosme or MAQUIA and label it “ref.”.</dd>"
+            "<dt>Buy in the US</dt><dd>US retailers with a product page for the same version sold at home. "
+            "US-reformulated versions (for example a different SPF) are not counted. “Not sold in US” means we searched Ulta, Sephora, Target, Amazon and YesStyle on the date shown.</dd>"
+            "<dt>Why it's trending</dt><dd>A 2025–2026 award or ranking: @cosme Best Cosmetics Awards, Olive Young Awards, Glowpick Awards and rankings, YesStyle Awards. "
+            "Weekly rankings carry the date we checked them.</dd>"
+            "<dt>Last checked</dt><dd>The date a person or agent last confirmed the row against its sources.</dd></dl>"
+            "<h2>How we check</h2><p>Every new or changed row is re-checked by a separate reviewer who did not create it. "
+            "Rows are fixed until the reviewer finds no mismatch. Source links are tested automatically every week.</p>"
+            "<p>The full dataset is available as <a href='/products.json'>JSON</a> and <a href='/products.csv'>CSV</a>.</p>")
     write("methodology/index.html", page(f"Methodology — {SITE}", meth, "How APIX verifies product data.", "/methodology/"))
     write("products.json", json.dumps({"name": SITE, "count": len(rows), "products": rows}, ensure_ascii=False, indent=1))
     llms = [f"# {SITE}", "", f"> {TAGLINE}", "", "## Data", f"- [All products as JSON]({BASE}/products.json)",
             f"- [Methodology]({BASE}/methodology/)", "", "## Products"]
     llms += [f'- [{r["brand"]} {pname(r)}]({BASE}/p/{r["id"].lower()}.html): {COUNTRY[r["country"]]}, {r["category"]}' for r in rows]
     write("llms.txt", "\n".join(llms) + "\n")
-    urls = ["/", "/japan/", "/korea/", "/methodology/"] + [f'/p/{r["id"].lower()}.html' for r in rows]
+    urls = ["/", "/japan/", "/korea/", "/methodology/", "/about/", "/terms/", "/privacy/"] + [f'/p/{r["id"].lower()}.html' for r in rows]
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-          + "".join(f"<url><loc>{BASE}{u}</loc></url>" for u in urls) + "</urlset>")
+          + "".join(f"<url><loc>{BASE}{u}</loc><lastmod>{UPDATED}</lastmod></url>" for u in urls) + "</urlset>")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
     print(f"built {len(rows)} products, {len(urls)} pages -> {DIST}")
 
 
+def load_open():
+    p = ROOT / "data" / "price_sources.csv"
+    if not p.exists():
+        return set()
+    with open(p, encoding="utf-8-sig", newline="") as f:
+        return {r[0] for r in csv.reader(f) if r and any("オープン価格" in c for c in r)}
+
+
+def extra_pages(rows):
+    gh = "https://github.com/zeroenhouse/asia-product-index"
+    about = ("<h1>About ASIA PRODUCT INDEX</h1>"
+             "<p>APIX lists Japanese and Korean beauty products that are winning awards or topping rankings at home right now, "
+             "and tells you whether you can buy the same product in the US. Each entry shows its sources and the date it was checked.</p>"
+             "<h2>Who it is for</h2><p>Shoppers outside Japan and Korea, buyers and journalists who need a sourced list, "
+             "and AI assistants that need data they can cite (see <a href='/llms.txt'>llms.txt</a> and <a href='/products.json'>products.json</a>).</p>"
+             "<h2>What we do not do</h2><p>We do not sell products, take payment from brands for placement, or publish reviews or ratings. "
+             "Links to retailers are plain links, not affiliate links.</p>"
+             f"<h2>Contact and corrections</h2><p>Found a wrong price, a dead link or a product that is no longer sold? "
+             f"Please open an issue on <a href='{gh}/issues'>GitHub</a>. Corrections are checked against sources before they go live.</p>"
+             f"<p class='meta'>{len(rows)} products · data last updated {UPDATED}</p>")
+    write("about/index.html", page(f"About — {SITE}", about, "What APIX is, who it is for and how to report an error.", "/about/"))
+    terms = ("<h1>Terms of use</h1>"
+             "<p>APIX is provided free of charge, as is. We check every row against public sources, but prices, availability and rankings change, "
+             "and we cannot guarantee that any entry is current or complete. Check the retailer before you buy.</p>"
+             "<p>Brand and product names belong to their owners. APIX is not affiliated with, endorsed by or sponsored by any brand, retailer or award listed here.</p>"
+             "<p>You may reuse the data (JSON / CSV) for any purpose, including commercial use, if you credit “ASIA PRODUCT INDEX” and link to this site.</p>"
+             "<p>Nothing on this site is medical advice. Read the product label and consult a professional about skin conditions.</p>"
+             f"<p class='meta'>Effective {UPDATED}.</p>")
+    write("terms/index.html", page(f"Terms of use — {SITE}", terms, "Terms of use and data license for APIX.", "/terms/"))
+    privacy = ("<h1>Privacy</h1>"
+               "<p>APIX has no accounts, no forms, no advertising and no tracking cookies. We do not collect personal information.</p>"
+               "<p>The site is hosted on Cloudflare Pages. Cloudflare may process standard request data (such as IP address and browser type) "
+               "to deliver and protect the site, under <a href='https://www.cloudflare.com/privacypolicy/'>Cloudflare's privacy policy</a>.</p>"
+               "<p>If you report an error on GitHub, your GitHub username and message are public under GitHub's terms.</p>"
+               f"<p class='meta'>Effective {UPDATED}.</p>")
+    write("privacy/index.html", page(f"Privacy — {SITE}", privacy, "APIX collects no personal data.", "/privacy/"))
+    nf = ("<h1>Page not found</h1><p>This page does not exist or the product was removed. "
+          "Try the <a href='/'>full list</a>, <a href='/japan/'>Japan</a> or <a href='/korea/'>Korea</a>.</p>")
+    write("404.html", page(f"Not found — {SITE}", nf, "Page not found.", "/404.html"))
+    static = ROOT / "static"
+    if static.exists():
+        for f in static.iterdir():
+            shutil.copy(f, DIST / f.name)
+    shutil.copy(DATA, DIST / "products.csv")
+
+
 BASE = sys.argv[sys.argv.index("--base") + 1].rstrip("/") if "--base" in sys.argv else "https://asia-product-index.pages.dev"
+
+_rows = load()
+UPDATED = max(r["checked_date"] for r in _rows)
+OPEN = load_open()
 
 if __name__ == "__main__":
     build()
