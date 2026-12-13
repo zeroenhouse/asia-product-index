@@ -52,7 +52,7 @@ def main():
         if items:
             lines += [f"## {title}", ""] + [f"- {', '.join(urls[u])}: {u} ({s} {k})" for u, s, k in items] + [""]
     (ROOT / "docs" / "LINKS.md").write_text("\n".join(lines), encoding="utf-8")
-    print("\n".join(lines[:8]))
+    print("\n".join(lines))
     sys.exit(1 if broken else 0)
 
 
