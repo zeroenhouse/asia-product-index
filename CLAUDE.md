@@ -50,3 +50,8 @@
 - リンク切れは毎週月曜の weekly-linkcheck で見つかる。結果は Actions のログで読む（docs/LINKS.md の成果物はこの環境から取得できない）。404 と出たら Chrome で開いて本当に消えているか確かめてから直す。Amazon は Chrome で開けないので、amazon.com に絞った検索で確かめる。
 - 商品ページのURLは拡張子なし（/p/jp-001）。Cloudflare Pages は .html 付きを転送するので、サイトマップ・canonical・リンクに .html を付けない。
 - Google Search Console 登録済み（所有権確認ファイル static/googlee088ea65a393c911.html は削除しない）。
+
+## 商品画像（2026-12-13 山田さん指示「商品画像も追加」）
+- 小売店・メーカーの写真は権利があるため使わない。Open Beauty Facts（CC BY-SA 3.0）など自由ライセンスの画像だけを使う。
+- 候補は Actions の obf-image-candidates（手動実行）で集め、obf-candidates ブランチに置く。サムネイルを目で見て、パッケージの文字が商品名・版と合うものだけを data/images.csv（id,image_url,source_page,credit,license,checked_by,checked_date）に入れる。ミニサイズ・旧版・別版の写真は使わない。
+- 商品ページに撮影者クレジットとライセンス、元ページへのリンクを出す。画像がない商品は現地名のタイルで表示する。
