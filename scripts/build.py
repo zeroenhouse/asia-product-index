@@ -6,6 +6,9 @@ structured data; 'unverified' values are shown as "Not yet verified".
 Usage: python scripts/build.py [--base https://example.com]
 """
 import csv
+import sys as _sys
+_sys.path.insert(0, __import__("os").path.dirname(__file__))
+import illos
 import re
 import html
 import json
@@ -52,6 +55,8 @@ nav{display:flex;gap:18px;font-size:15px}nav a{text-decoration:none;color:#c9cdd
 .tile.jp .flag{color:var(--jp)}.tile.kr .flag{color:var(--kr)}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:22px}
 .tile.has-img .loc{display:none}
+.tile .illo{position:absolute;left:3%;top:4%;width:94%;height:88%}
+.tile .illo-note{position:absolute;right:12px;bottom:10px;font-size:10px;letter-spacing:.06em;text-transform:uppercase;color:#6b7280}
 .body{padding:12px 2px 0}
 .brand{font-size:13px;color:var(--sub);font-weight:600}
 .name{font-size:17px;font-weight:600;line-height:1.3;margin:2px 0 8px}
@@ -154,10 +159,11 @@ def price_html(r):
 def tile(r, big=False):
     c = r["country"].lower()
     im = IMAGES.get(r["id"])
-    loc = r["product_name_local"] if r["product_name_local"] != UNV else pname(r)
-    img = f'<img src="{esc(im["image_url"])}" alt="{esc(r["brand"]+" "+pname(r))}" loading="lazy">' if im else ""
-    return (f'<div class="tile {c}{" has-img" if im else ""}"><span class="flag">{COUNTRY[r["country"]]}</span>'
-            f'<span class="loc" lang="{"ja" if c=="jp" else "ko"}">{esc(loc)}</span>{img}</div>')
+    if im:
+        return (f'<div class="tile {c} has-img"><span class="flag">{COUNTRY[r["country"]]}</span>'
+                f'{illos.svg(r)}<img src="{esc(im["image_url"])}" alt="{esc(r["brand"]+" "+pname(r))}" loading="lazy" onerror="this.remove()"></div>')
+    return (f'<div class="tile {c} has-illo"><span class="flag">{COUNTRY[r["country"]]}</span>'
+            f'{illos.svg(r)}<span class="illo-note">Illustration</span></div>')
 
 
 def grid(rows):
