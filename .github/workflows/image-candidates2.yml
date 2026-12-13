@@ -1,0 +1,23 @@
+name: image-candidates-wide
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/image_candidates2.py
+      - name: Push to the image-candidates2 branch (not published)
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -b image-candidates2
+          git add candidates2
+          git commit -m "Wide image candidates (not published)"
+          git push -f origin image-candidates2
