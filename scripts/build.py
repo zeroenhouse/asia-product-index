@@ -29,7 +29,7 @@ a{color:inherit}a:focus-visible,button:focus-visible,input:focus-visible,select:
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 header{background:var(--ink);color:#fff}
 .top{display:flex;align-items:center;gap:28px;height:58px}
-.logo{font-weight:700;font-size:17px;text-decoration:none;letter-spacing:.01em;display:flex;align-items:center;gap:10px}
+.logo{white-space:nowrap;font-weight:700;font-size:17px;text-decoration:none;letter-spacing:.01em;display:flex;align-items:center;gap:10px}
 .logo i{display:inline-flex;width:22px;height:22px;border-radius:50%;background:linear-gradient(90deg,var(--jp) 50%,var(--kr) 50%)}
 nav{display:flex;gap:18px;font-size:15px}nav a{text-decoration:none;color:#c9cdd6}nav a:hover{color:#fff}
 .hero{padding:44px 0 26px}
@@ -48,7 +48,7 @@ nav{display:flex;gap:18px;font-size:15px}nav a{text-decoration:none;color:#c9cdd
 .tile.jp{background:#f7e9ec}.tile.kr{background:#e7eef8}
 .tile .loc{font-family:"Noto Serif JP","Noto Serif KR",serif;font-weight:600;font-size:27px;line-height:1.28;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
 .tile.jp .loc{color:#5a0016}.tile.kr .loc{color:#082a57}
-.tile .flag{position:absolute;top:14px;left:14px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:#fff}
+.tile .flag{position:absolute;z-index:2;top:14px;left:14px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:#fff}
 .tile.jp .flag{color:var(--jp)}.tile.kr .flag{color:var(--kr)}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#fff;padding:22px}
 .tile.has-img .loc{display:none}
@@ -85,7 +85,7 @@ dl.def{display:grid;grid-template-columns:170px 1fr;gap:8px 16px;background:var(
 dl.def dt{color:var(--sub);font-size:14px}dl.def dd{margin:0}
 footer{border-top:1px solid var(--line);color:var(--sub);font-size:13px;padding:24px 0 40px;margin-top:20px}
 footer a{color:var(--sub)}
-@media(max-width:760px){.pd{grid-template-columns:1fr;gap:24px}.top{gap:16px}nav{gap:12px;font-size:14px}dl.def{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tile .loc{font-size:20px}.name{font-size:15px}}
+@media(max-width:760px){.logo{font-size:15px}nav a.opt{display:none}.pd{grid-template-columns:1fr;gap:24px}.top{gap:16px}nav{gap:12px;font-size:14px}dl.def{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.tile .loc{font-size:20px}.name{font-size:15px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 """
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600;700&family=Noto+Serif+JP:wght@600&family=Noto+Serif+KR:wght@600&display=swap" rel="stylesheet">'
@@ -121,7 +121,7 @@ def page(title, body, desc, path, jsonld=None):
 <meta property="og:image" content="{BASE}/og.png"><meta name="twitter:card" content="summary_large_image">
 {FONTS}<style>{CSS}</style>{ld}</head><body>
 <header><div class="wrap top"><a class="logo" href="/"><i></i>Asia Product Index</a>
-<nav><a href="/japan/">Japan</a><a href="/korea/">Korea</a><a href="/methodology/">Methodology</a><a href="/about/">About</a></nav></div></header>
+<nav><a href="/japan/">Japan</a><a href="/korea/">Korea</a><a class="opt" href="/methodology/">Methodology</a><a href="/about/">About</a></nav></div></header>
 <main class="wrap">{body}</main>
 <footer><div class="wrap">Every entry lists its sources and the date it was checked. Values we could not confirm are marked “Not yet verified”. Data last updated {UPDATED}. v1.1.0<br>
 <a href="/about/">About</a>, <a href="/methodology/">Methodology</a>, <a href="/terms/">Terms</a>, <a href="/privacy/">Privacy</a>. Data: <a href="/products.json">JSON</a>, <a href="/products.csv">CSV</a>. <a href="https://github.com/zeroenhouse/asia-product-index/issues">Report an error</a></div></footer>
@@ -253,7 +253,7 @@ def build():
              f'<div class="fact"><dt>Buy in the US</dt><dd>{shops_html(r)}</dd></div>'
              f'<div class="fact"><dt>Category</dt><dd>{esc(r["category"])}</dd></div>'
              f'<div class="fact"><dt>Last checked</dt><dd>{esc(r["checked_date"])}</dd></div></dl>'
-             + (f'<div class="buy">{buy}' + "".join(f'<span class="btn alt">{esc(o)}</span>' for o in others) + '</div>' if buy else "")
+             + (f'<div class="buy">{buy}' + (f'<span class="muted" style="align-self:center">Also at {esc(", ".join(others))}</span>' if others else "") + '</div>' if buy else "")
              + f'<div class="src"><b>Sources</b><br>{srcs}</div></div></div>')
         desc = f'{r["brand"]} {pname(r)}: {COUNTRY[c]} {r["category"]} product — price, US retailers, trend evidence and sources.'
         write(f'p/{r["id"].lower()}.html', page(f'{r["brand"]} {pname(r)} — {SITE}', b, desc,
