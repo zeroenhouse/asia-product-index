@@ -23,7 +23,10 @@ def check(url):
         with urllib.request.urlopen(req, timeout=20) as r:
             return url, r.status, "ok"
     except urllib.error.HTTPError as e:
-        return url, e.code, "broken" if e.code in (404, 410) else "blocked"
+        # Amazon answers automated requests with 404 even for live pages, so its 404 is not trusted.
+        if e.code in (404, 410) and "amazon.com" not in url:
+            return url, e.code, "broken"
+        return url, e.code, "blocked"
     except Exception as e:  # DNS failure, timeout, TLS
         return url, 0, f"error: {type(e).__name__}"
 

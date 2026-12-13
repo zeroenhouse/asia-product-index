@@ -165,3 +165,5 @@
 - 週1回（月曜6:17）のリンクチェック（scripts/check_links.py、.github/workflows/weekly-linkcheck.yml）を追加。404/410だけをリンク切れとし、403など自動アクセスの拒否は数えない
 - 初回のリンクチェックで9件のリンク切れ。Chromeで開いて全件消えていることを確認（Target 7件は「Product not found」、Ulta・Soko GlamのKR-016も消滅）
 - 修正：JP-004→Amazon「Skincare Gel NB」、KR-016→YesStyle・Target（新しいページ）、KR-046→YesStyle・Amazon、KR-030/039/045/050はTargetを外して残りの販売店のページを出典に、KR-041は出典1をGlowpickのランキングに
+- 2回目のリンクチェックでAmazonの3件が404。検索すると3件ともページは残っていた（Amazonは自動アクセスに404を返すことがある）ため、check_links.py でAmazonの404はリンク切れに数えないようにした
+- ただしKR-033 Beauty of JoseonのAmazonページは「Currently unavailable」で、YesStyleは10mlのミニのみ。販売店をWalmart（50ml・SPF50+ PA++++）とOlive Young Globalに変更
