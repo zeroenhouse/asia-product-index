@@ -187,3 +187,12 @@
 - sitemap.xml を送信、トップページのインデックス登録をリクエスト。サイトマップは送信直後「取得できませんでした」（新規プロパティではよくある表示）
 - Cloudflare Pages は「.html」付きURLを拡張子なしへ308転送するため、サイトマップ・canonical・内部リンク・llms.txt・JSON-LDの商品URLを拡張子なし（/p/jp-001）に統一
 - 登録したGoogleアカウントは t-yamada@funaisoken.co.jp（Chromeでサインイン済みのアカウント）
+
+### 2026-12-13 韓国3件を追加（Olive Young Awards 2025の未登録の1位）
+- 追加：KR-064 BANILA CO プライム プライマー フィニッシュ パウダー（ベースメイク1位、YesStyle、22,000원）、KR-065 fwee リップ＆チーク ブラーリー プディングポット（コントゥアリング1位、Ulta・YesStyle、22,000원）、KR-066 HERA ブラッククッション（プレミアム1位、YesStyle、74,000원＝本品+リフィル）
+- YesStyleの商品名はChromeで3件の個別ページを読んで確認（h1）。抜き取り監査：18判定すべて一致
+- 価格：KR-065はGlowpickだけ（1サイト）。KR-064は旧版が販売終了でリニューアル版（NEW）に切り替わっている。12gの定価はzigzagのNEW版で22,000원
+- 見送り：JUNGSAEMMOOL クッション（韓国はSPF50+の本品+リフィル販売、米国Sephora・Ultaは別名の版）、Arencia 녹차 LHA 떡솝（米国のSephoraは「Foaming Cleanser」名で同じ商品か確かめられない）
+- 保留3件（JP-028・041・064の英語名）を再検索：米国の小売店・ブランドの英語公式には今も無し。保留のまま
+- 件数：日本45／韓国46、全項目確認済み88
+- 次：毎週月曜のリンクチェック結果の確認、Olive Young Awards 2025の残り（JUNGSAEMMOOL・Arencia・Wakemake・Torriden リップ）
