@@ -147,3 +147,9 @@
 - これで、米国で販売している商品はすべて個別の商品ページが出典になった
 - 作業のコツ：YesStyleはWebFetch・検索では商品ページが出ないことが多い。Chromeで「yesstyle.com/en/list.html?q=商品名」を開き、info.html のリンクを読むと確実
 - 保留3件をChromeでYesStyle検索：JP-064（ヒットはネイル用トップコートで別商品）、JP-041・JP-028（0件）。保留のまま。holds.csv の試したことに追記
+
+### 2026-12-13 抜き取り監査（8回目・前回直した8件）
+- 8件×6列：一致25／不一致0／確認不可23（別担当はYesStyleのページを取得できず、確認不可が多くなった）
+- Chromeで8件のYesStyle個別ページを開いて確認：すべて販売中で商品名も一致（JP-031は「Nemmak Fake Rouge II」、JP-065は「Deco Shadow by.F」で旧品ではない。JP-023はSPF45 PA+++で@cosmeの表記と同じ。KR-044はSPF50+ PA++++の韓国版）
+- ヴィセ（JP-031・JP-055）とKATE（JP-061・JP-063）はオープン価格。@cosme・MAQUIAの「編集部調べ」の価格を参考価格として使うルールにし、price_sources.csvに記録
+- 不一致0のため、この修正分の確認は完了

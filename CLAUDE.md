@@ -44,3 +44,4 @@
 - YesStyle は WebFetch や検索では商品ページが出ないことが多い。Chrome で `https://www.yesstyle.com/en/list.html?q=商品名` を開き、info.html のリンクを読む。
 - products.csv の書き換えは一時ファイルに書いて行数を確かめてから置き換える（直接上書きして途中で失敗すると行が消える）。
 - 新しく足した行は、別エージェントの抜き取り監査を通してから完了とする。
+- メーカーがオープン価格の商品（コーセーのヴィセ、カネボウのKATEなど）は、@cosme・MAQUIAの「編集部調べ」の価格を参考価格として使い、price_sources.csv に「オープン価格」と書く。
