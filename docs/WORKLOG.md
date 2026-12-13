@@ -159,3 +159,9 @@
 - 結果：44件が登録価格と一致。JP-050 ルルルン ハイドラ PD マスクは28枚入が2,750円になっていたので 2,640→2,750円に修正
 - オープン価格（「編集部調べ」表示）は13件：JP-004・021・024・029・031・035・048・055・057・061・063・064・067。すべてprice_sources.csvに「オープン価格」と記録
 - 作業のコツ：@cosmeはShift_JIS。fetch結果は TextDecoder('shift_jis') で読む。1回に6件ずつ読むと固まらない
+
+### 2026-12-13 リリース準備とリンク切れの修正
+- サイトに追加：About・利用規約・プライバシー・404ページ、OGP画像・ファビコン、products.csv の配布、最終更新日の表示、オープン価格の「ref.」表示、Methodologyに各項目の定義と確認の流れ、セキュリティヘッダ（_headers）
+- 週1回（月曜6:17）のリンクチェック（scripts/check_links.py、.github/workflows/weekly-linkcheck.yml）を追加。404/410だけをリンク切れとし、403など自動アクセスの拒否は数えない
+- 初回のリンクチェックで9件のリンク切れ。Chromeで開いて全件消えていることを確認（Target 7件は「Product not found」、Ulta・Soko GlamのKR-016も消滅）
+- 修正：JP-004→Amazon「Skincare Gel NB」、KR-016→YesStyle・Target（新しいページ）、KR-046→YesStyle・Amazon、KR-030/039/045/050はTargetを外して残りの販売店のページを出典に、KR-041は出典1をGlowpickのランキングに
