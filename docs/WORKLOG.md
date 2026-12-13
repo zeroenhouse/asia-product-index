@@ -209,3 +209,10 @@
 - 英語名は YesStyle の商品ページの見出し「SOLID IN Lip Essence」をそのまま使った（受賞名は「Solid In Ceramide Lip Essence」）
 - 保留：WAKEMAKE（リニューアル版の定価が確定できない。unpa.meの34,000원は旧版）、ILLIYOON（350mlの定価が確定できない）、UNOVE（米国は320ml、韓国の定価は207mlしか確認できない）
 - 件数：日本45／韓国48、全項目確認済み90
+
+### 2026-12-13 韓国1件を追加（KR-069）
+- 追加：KR-069 WAKEMAKE Soft Blurring Eye Palette（Olive Young Awards 2025 アイシャドウ1位、YesStyle、34,000원）。定価はOlive Young韓国の現行の掲載（34,000원〜）とunpa.meの정가34,000원で一致
+- YesStyle pid.1120649304：tcuc.USD/coc.US で「Shipping to United States」を確認。受賞した色 #08 Candy Coral Blurring が選べることも商品説明で確認。抜き取り監査：6判定すべて一致
+- ILLIYOON セラミド アト ローションは保留のまま：韓国の現行は334ml（Olive Young 18,900원〜）と600ml。YesStyleは「2025 Version 350ml」で容量が合わない
+- 制限：作業の終わりにChrome拡張が応答しなくなった
+- 件数：日本45／韓国49、全項目確認済み91
