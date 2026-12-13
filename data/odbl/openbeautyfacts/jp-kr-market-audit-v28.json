@@ -1,0 +1,687 @@
+{
+  "source": "data/odbl/openbeautyfacts/beauty_candidates.jsonl",
+  "source_blob_sha": "5a531be276e87e8ebedc2f482e718b9afe10156e",
+  "source_snapshot": "2026-12-12",
+  "candidate_rows_scanned": 10081,
+  "exact_market_tags": [
+    "en:japan",
+    "en:south-korea"
+  ],
+  "matched_rows": 19,
+  "unique_gtin": 19,
+  "valid_gtin": 19,
+  "japan": 16,
+  "korea": 12,
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "notes": "Market tags are not origin, availability or trend. Same name with distinct GTIN retained. No images, prices or reviews. Existing proprietary catalogue not joined. No new external rows acquired.",
+  "candidates": [
+    {
+      "gtin": "03145891200508",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "03145891200508",
+          "name": "CHANEL N°5 Extrait Bottle",
+          "brand": "xx:CHANEL",
+          "quantity": "15 ml",
+          "category_tags": [
+            "en:Beauty",
+            "en:Parfum",
+            "en:Women's Fragrance",
+            "en:perfumes"
+          ],
+          "market_tags": [
+            "en:South Korea and other official CHANEL markets",
+            "en:france",
+            "en:japan",
+            "en:singapore",
+            "en:united-kingdom",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "parfum",
+            "perfumes"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "03348900539570",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "03348900539570",
+          "name": "Dior Addict Eau de Parfum",
+          "brand": "xx:Christian Dior",
+          "quantity": "3.4 oz (100 ml)",
+          "category_tags": [
+            "en:Beauty",
+            "en:Eau de Parfum",
+            "en:Women's Fragrance",
+            "en:perfumes"
+          ],
+          "market_tags": [
+            "en:South Korea and other official Dior markets",
+            "en:france",
+            "en:japan",
+            "en:united-kingdom",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "perfumes"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "04897080670461",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "04897080670461",
+          "name": "强根健发修护洗发露",
+          "brand": "xx:sivia-france,xx:仙维娜",
+          "quantity": "650 gr",
+          "category_tags": [
+            "en:hair",
+            "en:shampoos"
+          ],
+          "market_tags": [
+            "en:china",
+            "en:japan"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "shampoos"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "04987072011447",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "04987072011447",
+          "name": "なめらかかとスティック",
+          "brand": "xx:小林製薬",
+          "quantity": "30 g",
+          "category_tags": [
+            "en:body",
+            "en:body-creams",
+            "fr:cremes-pour-les-pieds"
+          ],
+          "market_tags": [
+            "en:japan"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "body-creams"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "06902395979012",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "06902395979012",
+          "name": "3CE Velvet Lip Tint",
+          "brand": "xx:3CE (3 Concept Eyes)",
+          "quantity": "4 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Lip Tint",
+            "en:Matte Lip Tint",
+            "en:Velvet Lip Tint",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Canada and other international 3CE markets",
+            "en:japan",
+            "en:singapore",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "06902395979098",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "06902395979098",
+          "name": "3CE Velvet Lip Tint",
+          "brand": "xx:3CE (3 Concept Eyes)",
+          "quantity": "4 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Lip Tint",
+            "en:Matte Lip Tint",
+            "en:Velvet Lip Tint",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Canada and other international 3CE markets",
+            "en:japan",
+            "en:singapore",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08806358547059",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08806358547059",
+          "name": "Petite Bunny Gloss Bar",
+          "brand": "xx:tony-moly",
+          "quantity": "2 g",
+          "category_tags": [
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:japan"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809416470184",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809416470184",
+          "name": "Cosrx Hyaluronic Acid Hydra Power Essence",
+          "brand": "xx:COSRX",
+          "quantity": "100 ml",
+          "category_tags": [
+            "en:Cosmetics",
+            "en:Face care",
+            "en:Facial essences",
+            "en:Facial serums",
+            "en:Hydrating treatments",
+            "en:Skin care"
+          ],
+          "market_tags": [
+            "en:france",
+            "en:netherlands",
+            "en:south-korea",
+            "en:united-states"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "skin-care"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809416471655",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809416471655",
+          "name": "Two in One Poreless Power Liquid",
+          "brand": "xx:COSRX",
+          "quantity": "100 ml",
+          "category_tags": [
+            "en:Exfoliating liquids",
+            "en:Face care",
+            "en:Facial toners",
+            "en:Pore treatments",
+            "en:Skin care"
+          ],
+          "market_tags": [
+            "en:france",
+            "en:netherlands",
+            "en:south-korea",
+            "en:united-states"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skin-care"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809437396593",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809437396593",
+          "name": "rom&nd Juicy Lasting Tint - Child Like",
+          "brand": "xx:rom&nd",
+          "quantity": "5.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Glossy Lip Tint",
+            "en:Korean Cosmetics",
+            "en:Lip Tint",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809437399990",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809437399990",
+          "name": "3CE Cloud Lip Tint - Active Lady",
+          "brand": "xx:3CE (3 Concept Eyes)",
+          "quantity": "4 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Cloud Lip Tint",
+            "en:Korean Cosmetics",
+            "en:Lip Tint",
+            "en:Matte Lip Tint",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Canada and other international 3CE markets",
+            "en:japan",
+            "en:singapore",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809625246082",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809625246082",
+          "name": "rom&nd Glasting Melting Balm - 01 Coco Nude",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809625246099",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809625246099",
+          "name": "rom&nd Glasting Melting Balm - 02 Lovey Pink",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809625246105",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809625246105",
+          "name": "rom&nd Glasting Melting Balm - 03 Sorbet Balm",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809625246129",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809625246129",
+          "name": "rom&nd Glasting Melting Balm - 05 Nougat Sand",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809625246143",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809625246143",
+          "name": "rom&nd Glasting Melting Balm - 07 Mauve Whip",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809669504728",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809669504728",
+          "name": "DEEP DAMAGE REPAIR SHAMPOO Rosy Aura Experience refreshing scalp comfort and surreal softness with a delightful fresh-floral scent.",
+          "brand": "xx:unove",
+          "quantity": "500 g Net Wt. 17.63 oz.",
+          "category_tags": [
+            "en:hair",
+            "en:shampoos"
+          ],
+          "market_tags": [
+            "en:japan"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "shampoos"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809925136649",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809925136649",
+          "name": "Water Bank Hyaluronique Bleu",
+          "brand": "xx:laneige",
+          "quantity": "20 mL",
+          "category_tags": [
+            "en:body",
+            "en:body-creams",
+            "fr:cremes-hydratantes"
+          ],
+          "market_tags": [
+            "en:japan"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "body-creams"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    },
+    {
+      "gtin": "08809990960200",
+      "gtin_checksum_valid": true,
+      "records": [
+        {
+          "gtin": "08809990960200",
+          "name": "SOOTHAL Baby Moisturizing Cream",
+          "brand": "xx:abooba",
+          "quantity": "180 ml",
+          "category_tags": [
+            "en:Baby creams",
+            "en:Baby moisturizer",
+            "en:body",
+            "en:body-creams"
+          ],
+          "market_tags": [
+            "en:south-korea",
+            "en:united-states"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "body-creams"
+          ]
+        }
+      ],
+      "origin_verified": false,
+      "price_verified": false,
+      "trend_verified": false,
+      "public_eligible": false,
+      "license": "ODbL-1.0",
+      "attribution": "Open Beauty Facts contributors"
+    }
+  ]
+}
