@@ -167,3 +167,6 @@
 - 修正：JP-004→Amazon「Skincare Gel NB」、KR-016→YesStyle・Target（新しいページ）、KR-046→YesStyle・Amazon、KR-030/039/045/050はTargetを外して残りの販売店のページを出典に、KR-041は出典1をGlowpickのランキングに
 - 2回目のリンクチェックでAmazonの3件が404。検索すると3件ともページは残っていた（Amazonは自動アクセスに404を返すことがある）ため、check_links.py でAmazonの404はリンク切れに数えないようにした
 - ただしKR-033 Beauty of JoseonのAmazonページは「Currently unavailable」で、YesStyleは10mlのミニのみ。販売店をWalmart（50ml・SPF50+ PA++++）とOlive Young Globalに変更
+- 公開サイトをChromeで確認：トップ・日本・韓国・Methodology・About・利用規約・プライバシー・CSV・JSON・llms.txt・商品ページがすべて200、存在しないURLは404ページ。OGP・最終更新日・参考価格の表示も確認
+- README をサービス説明に書き直し、誤り報告用の Issue フォーム（.github/ISSUE_TEMPLATE/correction.yml）を追加
+- 制限：GitHubリポジトリの説明欄・ホームページ・トピックの変更は、この環境のプロキシで禁止されていて書き換えられない（必須ではない）

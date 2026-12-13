@@ -1,0 +1,25 @@
+name: Report an error
+description: A wrong price, a dead link, or a product that is no longer sold
+labels: ["correction"]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product page
+      description: The APIX page URL, e.g. https://asia-product-index.pages.dev/p/kr-016.html
+    validations:
+      required: true
+  - type: dropdown
+    id: field
+    attributes:
+      label: What is wrong?
+      options: [Price, Where to buy in the US, Why it's trending, Product name, Dead link, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: Details and a source
+      description: What should it be, and a link that shows it.
+    validations:
+      required: true
