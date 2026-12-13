@@ -1,0 +1,22 @@
+name: obf-image-candidates
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/obf_candidates.py
+      - name: Push candidates to the obf-candidates branch
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -b obf-candidates
+          git add candidates
+          git commit -m "Open Beauty Facts image candidates (not published)"
+          git push -f origin obf-candidates
