@@ -176,3 +176,8 @@
 - KR-046：根拠の出典（pretties.com.hkのブログ）が読めなかったため、themonodistの記事（Olive Young Awards 2025 フェイスマスク部門1位）に変更
 - KR-039：Sephora・Kohl'sの米国版（Niacinamide & Squalane入り）と韓国の2025年リニューアル版が同じ処方か確かめられないため、販売店を韓国版を売るYesStyle（New 70ml EX、pid.1039258910）に変更
 - 注意：KR-050のUltaは在庫切れ（ページは存在）。KR-033のWalmartは他社出品
+
+### 2026-12-13 v1.0.0 として公開
+- CHANGELOG.md を作成し、サイト下部に「v1.0.0」を表示
+- 制限：この環境ではgitタグのpush（HTTP 403）とGitHubリリースの作成（セッションの種類で禁止）ができない。GitHub上のリリースが必要なら山田さんがGitHubの画面で「Draft a new release」→タグ v1.0.0 を作る（CHANGELOG.md の本文をそのまま使える）
+- 次：毎週月曜のリンクチェック結果を見て直す／保留3件の英語名／Google Search Consoleへのサイトマップ登録（山田さんのGoogleアカウントが要る）

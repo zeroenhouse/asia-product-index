@@ -73,7 +73,7 @@ def page(title, body, desc, path, jsonld=None):
 <header><div class="wrap top"><a class="logo" href="/">ASIA <b>PRODUCT</b> INDEX</a>
 <nav><a href="/japan/">Japan</a><a href="/korea/">Korea</a><a href="/methodology/">Methodology</a><a href="/about/">About</a></nav></div></header>
 <main class="wrap">{body}</main>
-<footer class="wrap">{SITE} · Every entry lists its sources and check date. Values we could not confirm are marked "Not yet verified". Data last updated {UPDATED}.<br>
+<footer class="wrap">{SITE} · Every entry lists its sources and check date. Values we could not confirm are marked "Not yet verified". Data last updated {UPDATED}. v1.0.0<br>
 <a href="/about/">About</a> · <a href="/methodology/">Methodology</a> · <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a> · Data: <a href="/products.json">JSON</a> / <a href="/products.csv">CSV</a> · <a href="https://github.com/zeroenhouse/asia-product-index/issues">Report an error</a></footer>
 </body></html>"""
 
