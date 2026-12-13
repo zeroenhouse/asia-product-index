@@ -1,0 +1,23 @@
+name: fetch-current-images
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download every image listed in data/images.csv (for visual check only)
+        run: |
+          mkdir -p current_images
+          tail -n +2 data/images.csv | while IFS=, read id url rest; do
+            curl -sfL -A "ASIA-PRODUCT-INDEX/1.1" -o "current_images/$id.jpg" "$url" || echo "fail $id"
+          done
+          ls -la current_images
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git checkout -b image-check
+          git add current_images
+          git commit -m "Current images for visual check (not published)"
+          git push -f origin image-check
