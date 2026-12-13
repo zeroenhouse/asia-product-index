@@ -21,7 +21,7 @@ def commons(q):
     """Search Wikimedia Commons files (free licenses only) and return candidates with license data."""
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({
         "action": "query", "format": "json", "generator": "search", "gsrsearch": q, "gsrnamespace": 6,
-        "gsrlimit": 3, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 400})
+        "gsrlimit": 6, "prop": "imageinfo", "iiprop": "url|extmetadata", "iiurlwidth": 400})
     pages = json.loads(get(url)).get("query", {}).get("pages", {})
     out = []
     for pg in pages.values():
@@ -42,7 +42,7 @@ for r in rows:
     name = r["product_name_en"] if r["product_name_en"] != "unverified" else r["product_name_local"]
     q = f'{r["brand"]} {name}'
     cm = []
-    for cq in (q, f'{r["brand"]} {r["product_name_local"]}'):
+    for cq in (f'intitle:"{r["brand"]}" filetype:bitmap',):
         try:
             for i, c in enumerate(commons(cq)):
                 if c["image_url"] and all(c["page"] != x["page"] for x in cm):
