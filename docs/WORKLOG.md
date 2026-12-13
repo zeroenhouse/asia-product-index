@@ -170,3 +170,9 @@
 - 公開サイトをChromeで確認：トップ・日本・韓国・Methodology・About・利用規約・プライバシー・CSV・JSON・llms.txt・商品ページがすべて200、存在しないURLは404ページ。OGP・最終更新日・参考価格の表示も確認
 - README をサービス説明に書き直し、誤り報告用の Issue フォーム（.github/ISSUE_TEMPLATE/correction.yml）を追加
 - 制限：GitHubリポジトリの説明欄・ホームページ・トピックの変更は、この環境のプロキシで禁止されていて書き換えられない（必須ではない）
+
+### 2026-12-13 抜き取り監査（9回目・米国販売店を差し替えた9件）
+- 27判定：一致25／不一致0／確認不可2
+- KR-046：根拠の出典（pretties.com.hkのブログ）が読めなかったため、themonodistの記事（Olive Young Awards 2025 フェイスマスク部門1位）に変更
+- KR-039：Sephora・Kohl'sの米国版（Niacinamide & Squalane入り）と韓国の2025年リニューアル版が同じ処方か確かめられないため、販売店を韓国版を売るYesStyle（New 70ml EX、pid.1039258910）に変更
+- 注意：KR-050のUltaは在庫切れ（ページは存在）。KR-033のWalmartは他社出品
