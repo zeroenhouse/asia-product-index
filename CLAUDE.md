@@ -55,4 +55,5 @@
 ## 商品画像（2026-12-13 山田さん指示「商品画像も追加」）
 - 小売店・メーカーの写真は権利があるため使わない。Open Beauty Facts（CC BY-SA 3.0）など自由ライセンスの画像だけを使う。
 - 候補は Actions の obf-image-candidates（手動実行）で集め、obf-candidates ブランチに置く。サムネイルを目で見て、パッケージの文字が商品名・版と合うものだけを data/images.csv（id,image_url,source_page,credit,license,checked_by,checked_date）に入れる。ミニサイズ・旧版・別版の写真は使わない。
+- obf-image-candidates は Wikimedia Commons も検索する（ファイル名にブランド名を含む画像、candidates.json の commons 欄）。店舗・看板・広告・イベントの写真、別商品の写真は使わない。商品そのもの（同じ商品名・同じ版のパッケージ）が写っているものだけを採る。2026-12-13時点ではCommonsに該当なし。
 - 商品ページに撮影者クレジットとライセンス、元ページへのリンクを出す。画像がない商品は現地名のタイルで表示する。
