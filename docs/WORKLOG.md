@@ -196,3 +196,9 @@
 - 保留3件（JP-028・041・064の英語名）を再検索：米国の小売店・ブランドの英語公式には今も無し。保留のまま
 - 件数：日本45／韓国46、全項目確認済み88
 - 次：毎週月曜のリンクチェック結果の確認、Olive Young Awards 2025の残り（JUNGSAEMMOOL・Arencia・Wakemake・Torriden リップ）
+
+### 2026-12-13 韓国1件を追加（KR-067）と見送りの記録
+- 追加：KR-067 too cool for school アートクラス フロッタージュ ペンシル（Olive Young Awards 2025 アイメイク1位、Olive Young US、13,000원＝Glowpick・ムシンサ）。Olive Young US の商品ページはChromeで開いて販売中を確認。抜き取り監査：6判定すべて一致
+- Target の2ページ（A-87718595・A-90840822）はChromeで開くと「Product not found」で、もう無かった
+- 見送り（次に回す）：Torriden ソリッドイン リップ、WAKEMAKE アイパレット（YesStyleは日本向けに発送不可と出て、米国に発送できるかを確かめられない）、ILLIYOON セラミド アト ローション（YesStyleは2025年版350ml。350mlの定価が販売店ごとにばらばらで確定できない）、UNOVE トリートメント（米国の店は320ml、韓国の定価はGlowpickの207mlしか確認できていない）
+- 件数：日本45／韓国47、全項目確認済み89
