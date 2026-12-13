@@ -202,3 +202,10 @@
 - Target の2ページ（A-87718595・A-90840822）はChromeで開くと「Product not found」で、もう無かった
 - 見送り（次に回す）：Torriden ソリッドイン リップ、WAKEMAKE アイパレット（YesStyleは日本向けに発送不可と出て、米国に発送できるかを確かめられない）、ILLIYOON セラミド アト ローション（YesStyleは2025年版350ml。350mlの定価が販売店ごとにばらばらで確定できない）、UNOVE トリートメント（米国の店は320ml、韓国の定価はGlowpickの207mlしか確認できていない）
 - 件数：日本45／韓国47、全項目確認済み89
+
+### 2026-12-13 韓国1件を追加（KR-068）とYesStyleの米国発送の確かめ方
+- YesStyleは日本からの表示だと「発送不可」と出る。URLに tcuc.USD/coc.US を入れると米国向けの表示になる。これで Torriden リップ・WAKEMAKE パレット・ILLIYOON ローション・BANILA CO パウダーの4品とも「Shipping to United States」と出ることを確認した。CLAUDE.mdにルールを追加
+- 追加：KR-068 Torriden SOLID IN Lip Essence（Olive Young Awards 2025 リップケア1位、YesStyle、7,000원）。定価はトリデン公式モールの単品11mlと sungyesa.com で一致。抜き取り監査：6判定すべて一致（unpa.meでは旧ページに「단종」とあるが、公式モールでは今も販売中）
+- 英語名は YesStyle の商品ページの見出し「SOLID IN Lip Essence」をそのまま使った（受賞名は「Solid In Ceramide Lip Essence」）
+- 保留：WAKEMAKE（リニューアル版の定価が確定できない。unpa.meの34,000원は旧版）、ILLIYOON（350mlの定価が確定できない）、UNOVE（米国は320ml、韓国の定価は207mlしか確認できない）
+- 件数：日本45／韓国48、全項目確認済み90
