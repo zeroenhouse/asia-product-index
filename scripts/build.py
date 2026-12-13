@@ -270,7 +270,8 @@ def build():
             "US-reformulated versions (for example a different SPF) are not counted. “Not sold in US” means we searched Ulta, Sephora, Target, Amazon and YesStyle on the date shown.</dd>"
             "<dt>Why it's trending</dt><dd>A 2025–2026 award or ranking: @cosme Best Cosmetics Awards, Olive Young Awards, Glowpick Awards and rankings, YesStyle Awards. "
             "Weekly rankings carry the date we checked them.</dd>"
-            "<dt>Last checked</dt><dd>The date a person or agent last confirmed the row against its sources.</dd></dl>"
+            "<dt>Last checked</dt><dd>The date a person or agent last confirmed the row against its sources.</dd>"
+            "<dt>Photos</dt><dd>Only openly licensed photos from <a href='https://world.openbeautyfacts.org/'>Open Beauty Facts</a> (CC BY-SA 3.0), each checked against the package text before use and credited on the product page. Products without a checked photo show their name in the original script instead.</dd></dl>"
             "<h2>How we check</h2><p>Every new or changed row is re-checked by a separate reviewer who did not create it. "
             "Rows are fixed until the reviewer finds no mismatch. Source links are tested automatically every week.</p>"
             "<p>The full dataset is available as <a href='/products.json'>JSON</a> and <a href='/products.csv'>CSV</a>.</p></div>")
