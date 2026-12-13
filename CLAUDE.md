@@ -49,7 +49,8 @@
 - @cosme の価格を確かめるときは、Chrome で cosme.net を開き、同じサイト内から fetch して TextDecoder('shift_jis') で読み、「容量・税込価格」の欄を取り出す（1回6件まで）。別エージェントや WebFetch では @cosme を開けないことが多い。
 - リンク切れは毎週月曜の weekly-linkcheck で見つかる。結果は Actions のログで読む（docs/LINKS.md の成果物はこの環境から取得できない）。404 と出たら Chrome で開いて本当に消えているか確かめてから直す。Amazon は Chrome で開けないので、amazon.com に絞った検索で確かめる。
 - 商品ページのURLは拡張子なし（/p/jp-001）。Cloudflare Pages は .html 付きを転送するので、サイトマップ・canonical・リンクに .html を付けない。
-- Google Search Console 登録済み（所有権確認ファイル static/googlee088ea65a393c911.html は削除しない）。
+- Google Search Console は山田さんの個人アカウント jaccsgate.likely@gmail.com で登録（所有権確認ファイル static/google0cdc23f1453793cb.html は削除しない）。
+- APIXで使うGoogle・外部サービスのアカウントは必ず個人の jaccsgate.likely@gmail.com。会社の t-yamada@funaisoken.co.jp は使わない（2026-12-13 山田さん指示）。Chromeで操作する前に、右上のアカウント表示でどちらか確かめる（URLに authuser=jaccsgate.likely@gmail.com を付ける）。
 
 ## 商品画像（2026-12-13 山田さん指示「商品画像も追加」）
 - 小売店・メーカーの写真は権利があるため使わない。Open Beauty Facts（CC BY-SA 3.0）など自由ライセンスの画像だけを使う。

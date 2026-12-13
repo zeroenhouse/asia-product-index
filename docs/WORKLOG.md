@@ -226,3 +226,9 @@
 - obf-image-candidates を実行：94件中11件で候補あり（日本は0件）。サムネイルを目で見て、パッケージの文字が商品と合う9件を data/images.csv に登録（KR-002・006・008・023・036・047・052・061・063）。見送り：KR-017（写真が3gミニ）、KR-034（箱の表記が「Serum」に見え、アンプルと言い切れない）
 - 画像は images.openbeautyfacts.org から表示し、商品ページにクレジット（Open Beauty Facts contributors, CC BY-SA 3.0）とOBFの商品ページへのリンクを出す。Methodologyに写真の方針を追記
 - 次：日本の商品はOBFにほぼ無い。商品画像を増やすには、ブランドに掲載許可を取るか、Wikimedia Commons等の自由ライセンス画像を探す必要がある
+
+### 2026-12-13 Search Consoleを個人アカウントで登録し直し
+- 山田さんの指示：会社アカウント（t-yamada@funaisoken.co.jp）ではなく個人の jaccsgate.likely@gmail.com で登録すること
+- 個人アカウントで URLプレフィックスのプロパティを追加し、HTMLファイル（static/google0cdc23f1453793cb.html）で所有権を確認。sitemap.xml を送信
+- 会社アカウント用の確認ファイル（googlee088ea65a393c911.html）の削除と、会社アカウントをユーザーから外す作業は、自動実行の安全チェックで止まった。山田さんの承認待ち
+- CLAUDE.mdに「APIXのアカウントは個人のGmail」とルール化
