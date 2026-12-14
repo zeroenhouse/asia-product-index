@@ -66,3 +66,5 @@
 - YesStyleは、YesStyleのタブから fetch('/en/list.html?q=…') でサーバーが返すHTMLに info.html/pid のリンクが入っている（ページ遷移なしで一括検索できる）。広告枠の dr-reju 商品と bundle は除く。
 - 登録できなかった候補は data/holds.csv に id を「CAND <賞> <部門> <商品名>」、column を「whole product」として理由と試したことを書く。日本・韓国以外のブランド、化粧品でないもの（飲料・口腔用品・道具など）、APIXのカテゴリ外（フレグランス）もここに書く。
 - 別エージェントの監査は WebSearch だけを使うよう指示する（WebFetch は許可待ちで止まる）。WebSearchが本文を返さない日は、価格・順位が「確認不可」になる。その列はClaudeがChromeで元ページから取った値であることを WORKLOG に書く。
+- 別エージェントの監査で価格・順位が「確認不可」になった列は、Claude自身がChromeで元ページ（@cosmeの部門ページ・商品ページ、Olive Young公式、Glowpick・unpa・Kurly、YesStyleのtcucページ）を開き直して全件照合し、結果を WORKLOG に書く（2026-12-14 山田さん指示）。
+- YesStyleの source_url_2 はslug付きの正規URL（/en/<slug>/info.html/pid.N）にする。/en/info.html/pid.N の形は使わない。YesStyleの容量はURLのslugでなく、商品ページの表示（Size・Notice）で確かめる（so naturalはslugが75mlのまま、現行は100ml）。
