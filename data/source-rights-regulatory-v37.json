@@ -1,0 +1,67 @@
+{
+  "version": 37,
+  "checked": "2026-12-15",
+  "sources": [
+    {
+      "name": "K-Beauty Facts",
+      "evidence": "https://kbeautyfacts.com/data/",
+      "license": "CC-BY-4.0",
+      "free": true,
+      "commercial": "conditional attribution",
+      "redistribution": "conditional attribution and change notice",
+      "ai_supply": "licensed dataset only; attribution retained",
+      "transfer": "nonexclusive; downstream license",
+      "scope": "regulatory reference, not product rankings",
+      "endpoints": [
+        "https://kbeautyfacts.com/data/ingredients.json",
+        "https://kbeautyfacts.com/data/preservatives.json",
+        "https://kbeautyfacts.com/data/sources.json"
+      ],
+      "reported_counts": {
+        "uv_filters": 38,
+        "preservatives": 55,
+        "primary_sources": 7
+      },
+      "imported": 0,
+      "publish": false
+    },
+    {
+      "name": "Hwahae",
+      "evidence": "https://static.hwahae.co.kr/docs/terms/app/terms-of-use.html",
+      "free": "viewing only",
+      "commercial": "prior consent required",
+      "redistribution": "prior consent required",
+      "ai_supply": "not cleared",
+      "transfer": "not cleared",
+      "import_allowed": false
+    },
+    {
+      "name": "mschan.ai",
+      "evidence": "https://mschan.ai/en/awards",
+      "reported_matched_award_records": 1553,
+      "free": "viewing",
+      "commercial": "unverified",
+      "redistribution": "unverified",
+      "ai_supply": "unverified",
+      "transfer": "unverified",
+      "import_allowed": false
+    },
+    {
+      "name": "K-Beauty Manufacturers",
+      "evidence": "https://kbeautymanufacturers.com/data/",
+      "license": "CC-BY-4.0 compilation only",
+      "free": true,
+      "commercial": "conditional for compilation",
+      "redistribution": "conditional for compilation",
+      "ai_supply": "underlying records require separate review",
+      "transfer": "nonexclusive compilation license",
+      "reported_manufacturers": 4144,
+      "import_allowed": false
+    }
+  ],
+  "notes": [
+    "No product counts added. Regulatory reference must remain separate from product DB; do not infer regulatory approval from missing values.",
+    "K-Beauty Facts source date 2026-09-12; verify primary rules before public compliance claims.",
+    "No fees or production changes."
+  ]
+}
