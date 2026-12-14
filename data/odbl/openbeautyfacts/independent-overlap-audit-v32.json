@@ -1,0 +1,58 @@
+{
+  "version": 32,
+  "date": "2026-12-14",
+  "inputs": {
+    "independent": "data/products.csv",
+    "external": "data/odbl/openbeautyfacts/jp-kr-union-quality-v31.json",
+    "base_commit": "0e46c1c43e9e17b3fb0d3e82a0ecc42541c707a9"
+  },
+  "license": "ODbL-1.0 for external-derived audit; independent CSV unchanged",
+  "attribution": "Open Beauty Facts contributors",
+  "method": "NFKC casefold punctuation removal; same or contained brand and exact/contained English name. Candidate links only; no GTIN or size in independent CSV, no confirmed SKU merges. CSV input checked for consistent column counts.",
+  "summary": {
+    "independent_rows": 18,
+    "independent_columns": [
+      13
+    ],
+    "external_candidates": 209,
+    "pairs_checked": 3762,
+    "possible_links": 4,
+    "confirmed_merges": 0
+  },
+  "hits": [
+    {
+      "id": "KR-006",
+      "gtin": "08809640738616",
+      "match": "contained_name",
+      "quantity": "30ml",
+      "flags": []
+    },
+    {
+      "id": "KR-008",
+      "gtin": "08800289474989",
+      "match": "contained_name",
+      "quantity": "30ml",
+      "flags": []
+    },
+    {
+      "id": "KR-017",
+      "gtin": "00803319416858",
+      "match": "contained_name",
+      "quantity": null,
+      "flags": [
+        "missing_quantity"
+      ]
+    },
+    {
+      "id": "KR-025",
+      "gtin": "08809615058688",
+      "match": "exact_name",
+      "quantity": "100 pcs",
+      "flags": []
+    }
+  ],
+  "limitations": [
+    "No fuzzy or translated-name matching; absence of match is not proof of uniqueness.",
+    "No publication or copying into independent DB."
+  ]
+}
