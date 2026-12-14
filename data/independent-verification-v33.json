@@ -1,0 +1,1413 @@
+{
+  "version": 33,
+  "created": "2026-12-14",
+  "source": {
+    "path": "data/products.csv",
+    "blob_sha": "134affb9e1d0a800f0b43eafc8ec8bad036480ac"
+  },
+  "policy": {
+    "default": "unverified",
+    "publication": "blocked until field provenance and rights verified",
+    "external_odbl": "separate database; no automatic copying",
+    "rights": [
+      "commercial_use",
+      "redistribution",
+      "ai_supply",
+      "transfer"
+    ],
+    "price": "regular local price for exact SKU; no promotional bundles"
+  },
+  "products": [
+    {
+      "id": "JP-001",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "JP-004",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-001",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-002",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-005",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-006",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-008",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-009",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-016",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-017",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-021",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-022",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-023",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-024",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-025",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "KR-026",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "JP-021",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    },
+    {
+      "id": "JP-022",
+      "fields": {
+        "gtin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "size": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "local_list_price": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "review_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "brand_origin": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        },
+        "trend_evidence": {
+          "value": null,
+          "status": "unverified",
+          "source_url": null,
+          "checked_date": null,
+          "rights": {
+            "commercial_use": "unknown",
+            "redistribution": "unknown",
+            "ai_supply": "unknown",
+            "transfer": "unknown"
+          }
+        }
+      }
+    }
+  ],
+  "next": [
+    "bulk external source license verification",
+    "populate independently verified fields",
+    "resolve four overlap candidates"
+  ]
+}
