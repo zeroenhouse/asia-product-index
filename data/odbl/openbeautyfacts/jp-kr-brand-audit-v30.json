@@ -1,0 +1,2514 @@
+{
+  "source": "data/odbl/openbeautyfacts/beauty_candidates.jsonl",
+  "source_blob_sha": "5a531be276e87e8ebedc2f482e718b9afe10156e",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Open Beauty Facts contributors",
+  "method": "Exact normalized brand token match against manually selected unverified candidate alias list; not proof of brand origin, manufacturing country, market, price or trend. No proprietary join. GTIN checksum required. No new external acquisition.",
+  "alias_list": {
+    "JP": "shiseido|anessa|senka|hada labo|hadalabo|rohto|melano cc|curel|curél|kao|biore|bioré|kanebo|kate tokyo|kose|kosé|softymo|suncut|canmake|cezanne|d program|d program|dhc|fancl|muji|naturie|cow brand|&honey|fino|tsubaki|diane|maro|quality first|saborino|ettusais|excel|shu uemura|sk ii|skii|ipsa|albion|decorte|suqqu|three|orbis|chifure|kiss me|heroine make|dejavu|majolica majorca|kobayashi",
+    "KR": "cosrx|rom&nd|romand|rom nd|mediheal|anua|laneige|innisfree|etude|etude house|missha|tonymoly|tony moly|3ce|clio|peripera|holika holika|the face shop|skin1004|skin 1004|beauty of joseon|round lab|torriden|isntree|some by mi|purito|benton|iunik|iunik|ma:nyo|manyo|dr jart|dr jart+|dr g|dr althea|numbuzin|mixsoon|axis y|abib|haruharu wonder|sulwhasoo|amorepacific|hera|iope|mamonde|banila co|heimish|klairs|dear klairs|neogen|pyunkang yul|celimax|tocobo|goodal|illiyoon|aestura|bioheal boh|espoir|dasique|fwee|laka|wakemake|jung saem mool|hince|tirtir|apieu|a pieu|skinfood|nature republic|the saem|it s skin|its skin|secret key|elizavecca|biodance|medicube|vt cosmetics|vt|isoi"
+  },
+  "summary": {
+    "scanned": 10081,
+    "previous_unique": 200,
+    "matched_unique": 73,
+    "overlap": 64,
+    "new_candidates": 9,
+    "cumulative_unique": 209,
+    "jp": 11,
+    "kr": 62
+  },
+  "candidates": [
+    {
+      "gtin": "00800897233938",
+      "matched_brand_tokens": [
+        "laneige"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "00800897233938",
+          "name": "NYX Professional Makeup 03 My Supermodel Fat Oil Lip Drip Lipolie",
+          "brand": "xx:laneige",
+          "quantity": "4,8ml",
+          "category_tags": [
+            "en:makeup",
+            "nl:beauty",
+            "nl:lipgloss",
+            "nl:lipmake-up"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "00803319416858",
+      "matched_brand_tokens": [
+        "laneige"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "00803319416858",
+          "name": "Lip Sleeping Mask Berry Lip Treatment",
+          "brand": "xx:laneige",
+          "quantity": "",
+          "category_tags": [
+            "en:lip-makeup",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:norway"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "04560119229380",
+      "matched_brand_tokens": [
+        "diane"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "04560119229380",
+          "name": "Diane perfect beauty dry shampoo",
+          "brand": "xx:diane",
+          "quantity": "40g",
+          "category_tags": [
+            "en:dry-shampoos",
+            "en:hair",
+            "en:shampoos"
+          ],
+          "market_tags": [
+            "en:malaysia"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "shampoos"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "04582469490807",
+      "matched_brand_tokens": [
+        "maro"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "04582469490807",
+          "name": "Deo Scalp Medicated Shampoo",
+          "brand": "xx:maro",
+          "quantity": "480 mL",
+          "category_tags": [
+            "en:hair",
+            "en:shampoos"
+          ],
+          "market_tags": [
+            "en:hong-kong"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "shampoos"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "04895186007365",
+      "matched_brand_tokens": [
+        "hada labo"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "04895186007365",
+          "name": "Floral Mask",
+          "brand": "xx:hada-labo",
+          "quantity": "8",
+          "category_tags": [
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:france"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "04901301333384",
+      "matched_brand_tokens": [
+        "curel"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "04901301333384",
+          "name": "Curél UV Protection Essence",
+          "brand": "xx:curel",
+          "quantity": "50 g",
+          "category_tags": [
+            "en:in-sun-protections",
+            "en:suncare",
+            "en:sunscreen"
+          ],
+          "market_tags": [
+            "en:hong-kong"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "suncare",
+            "sunscreen"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "04971710378498",
+      "matched_brand_tokens": [
+        "decorte"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "04971710378498",
+          "name": "Loose powder setting powder",
+          "brand": "xx:decorte",
+          "quantity": "16g",
+          "category_tags": [
+            "en:face-makeup",
+            "en:makeup",
+            "en:setting-powders",
+            "fr:poudres-libres"
+          ],
+          "market_tags": [
+            "en:singapore"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "05017634237080",
+      "matched_brand_tokens": [
+        "biore"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "05017634237080",
+          "name": "1-Minute-Thermomaske Aktivkohle!",
+          "brand": "xx:biore",
+          "quantity": "4 * 7 g",
+          "category_tags": [
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:belgium"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "05017634247843",
+      "matched_brand_tokens": [
+        "biore"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "05017634247843",
+          "name": "Anti-boutons",
+          "brand": "xx:biore",
+          "quantity": "125 ml",
+          "category_tags": [
+            "en:face",
+            "en:facial-creams"
+          ],
+          "market_tags": [
+            "en:france"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "facial-creams"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "05017634256739",
+      "matched_brand_tokens": [
+        "biore"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "05017634256739",
+          "name": "Sebum Control Masque purifiant charbon végétal façon crème fouettée",
+          "brand": "xx:biore",
+          "quantity": "110 ml",
+          "category_tags": [
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:france"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "05017634297497",
+      "matched_brand_tokens": [
+        "biore"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "05017634297497",
+          "name": "Bioré Aqua Rich Uv SPF50 Glowy Weightless Moisturizer",
+          "brand": "xx:Bioré",
+          "quantity": "50ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Gezichtsserum",
+            "nl:Serum",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08800256118977",
+      "matched_brand_tokens": [
+        "medicube"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08800256118977",
+          "name": "Medicube Triple Collagen Cream",
+          "brand": "xx:Medicube",
+          "quantity": "50ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare",
+            "nl:Korean dagcreme"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08800256119066",
+      "matched_brand_tokens": [
+        "medicube"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08800256119066",
+          "name": "Zero Pore Pad",
+          "brand": "xx:Medicube",
+          "quantity": "70 pcs (155 g)",
+          "category_tags": [
+            "en:body",
+            "en:body-scrubs",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08800289474873",
+      "matched_brand_tokens": [
+        "medicube"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08800289474873",
+          "name": "Medicube PDRN Pink Collagen Gel Mask",
+          "brand": "xx:Medicube",
+          "quantity": "4 stuks",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Crèmemaskers",
+            "nl:Gezichtsmaskers",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08800289474972",
+      "matched_brand_tokens": [
+        "medicube"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08800289474972",
+          "name": "Medicube Deep Vita C Pads",
+          "brand": "xx:Medicube",
+          "quantity": "70 pcs (150 g)",
+          "category_tags": [
+            "en:Skincare",
+            "en:body",
+            "en:body-scrubs"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08800289474989",
+      "matched_brand_tokens": [
+        "medicube"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08800289474989",
+          "name": "Medicube PDRN Pink Peptide Serum",
+          "brand": "xx:Medicube",
+          "quantity": "30ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Gezichtsserum",
+            "nl:Serum",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08800290362572",
+      "matched_brand_tokens": [
+        "goodal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08800290362572",
+          "name": "Goodal Vita-C Dark Spot Care Serum",
+          "brand": "xx:Goodal",
+          "quantity": "20ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare",
+            "nl:Korean serum"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08806358547059",
+      "matched_brand_tokens": [
+        "tony moly"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08806358547059",
+          "name": "Petite Bunny Gloss Bar",
+          "brand": "xx:tony-moly",
+          "quantity": "2 g",
+          "category_tags": [
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:japan"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809115025937",
+      "matched_brand_tokens": [
+        "klairs"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809115025937",
+          "name": "Dear, Klairs Gentle Black Deep Cleansing Oil",
+          "brand": "xx:klairs",
+          "quantity": "150 ML",
+          "category_tags": [
+            "nl:beauty",
+            "nl:gezichtsreiniging",
+            "nl:reinigingsolie",
+            "nl:skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809416470184",
+      "matched_brand_tokens": [
+        "cosrx"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809416470184",
+          "name": "Cosrx Hyaluronic Acid Hydra Power Essence",
+          "brand": "xx:COSRX",
+          "quantity": "100 ml",
+          "category_tags": [
+            "en:Cosmetics",
+            "en:Face care",
+            "en:Facial essences",
+            "en:Facial serums",
+            "en:Hydrating treatments",
+            "en:Skin care"
+          ],
+          "market_tags": [
+            "en:france",
+            "en:netherlands",
+            "en:south-korea",
+            "en:united-states"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809416471655",
+      "matched_brand_tokens": [
+        "cosrx"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809416471655",
+          "name": "Two in One Poreless Power Liquid",
+          "brand": "xx:COSRX",
+          "quantity": "100 ml",
+          "category_tags": [
+            "en:Exfoliating liquids",
+            "en:Face care",
+            "en:Facial toners",
+            "en:Pore treatments",
+            "en:Skin care"
+          ],
+          "market_tags": [
+            "en:france",
+            "en:netherlands",
+            "en:south-korea",
+            "en:united-states"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809437396593",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809437396593",
+          "name": "rom&nd Juicy Lasting Tint - Child Like",
+          "brand": "xx:rom&nd",
+          "quantity": "5.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Glossy Lip Tint",
+            "en:Korean Cosmetics",
+            "en:Lip Tint",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809447251363",
+      "matched_brand_tokens": [
+        "dr althea"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809447251363",
+          "name": "Dr.Althea 147 Barrier Cream 50ml",
+          "brand": "xx:dr-althea",
+          "quantity": "50 ML",
+          "category_tags": [
+            "nl:beauty",
+            "nl:korean-beauty",
+            "nl:korean-dagcreme",
+            "nl:korean-skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809504741653",
+      "matched_brand_tokens": [
+        "torriden"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809504741653",
+          "name": "torriden dive in serum",
+          "brand": "xx:torriden",
+          "quantity": "50 ML",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Serum",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809576261059",
+      "matched_brand_tokens": [
+        "skin1004"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809576261059",
+          "name": "SKIN1004 Madagascar Centella Hyalu-Cica Blue Serum",
+          "brand": "xx:SKIN1004",
+          "quantity": "30ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Gezichtsserum",
+            "nl:Serum",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809576261592",
+      "matched_brand_tokens": [
+        "skin1004"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809576261592",
+          "name": "centella sun cream",
+          "brand": "xx:Skin1004",
+          "quantity": "50ml",
+          "category_tags": [
+            "en:in-sun-protections",
+            "en:non-food-products",
+            "en:open-beauty-facts",
+            "en:suncare",
+            "en:sunscreen"
+          ],
+          "market_tags": [
+            "en:iraq",
+            "en:morocco"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "suncare",
+            "sunscreen"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809598455399",
+      "matched_brand_tokens": [
+        "cosrx"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809598455399",
+          "name": "Cosrx AHA BHA Vitamin C Daily Toner",
+          "brand": "xx:Cosrx",
+          "quantity": "150ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare",
+            "nl:Korean gezichtsreiniging",
+            "nl:Korean toner"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809598455658",
+      "matched_brand_tokens": [
+        "cosrx"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809598455658",
+          "name": "Cosrx The 6 Peptide Skin Booster Serum",
+          "brand": "xx:Cosrx",
+          "quantity": "150ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare",
+            "nl:Korean serum"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809615058671",
+      "matched_brand_tokens": [
+        "mediheal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809615058671",
+          "name": "Teatree Trouble Pad",
+          "brand": "xx:Mediheal",
+          "quantity": "100 pcs",
+          "category_tags": [
+            "en:Korean Beauty",
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks",
+            "korean-beauty"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809615058688",
+      "matched_brand_tokens": [
+        "mediheal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809615058688",
+          "name": "Madecassoside Blemish Pad",
+          "brand": "xx:Mediheal",
+          "quantity": "100 pcs",
+          "category_tags": [
+            "en:Korean Beauty",
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks",
+            "korean-beauty"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625242732",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625242732",
+          "name": "rom&nd Juicy Lasting Tint Renkli Dudak Parlatıcısı 20 Dark Coconut",
+          "brand": "xx:rom&nd",
+          "quantity": "",
+          "category_tags": [
+            "en:Cosmetics",
+            "en:Lip glosses",
+            "en:Lip stains",
+            "en:Lip tints",
+            "en:lip-makeup",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Türkiye"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625243135",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625243135",
+          "name": "rom&nd Han All Fix Maskara L01 Long Black",
+          "brand": "xx:rom&nd",
+          "quantity": "",
+          "category_tags": [
+            "en:Cosmetics",
+            "en:Curling mascaras",
+            "en:Lengthening mascaras",
+            "en:Waterproof mascaras",
+            "en:eyes",
+            "en:eyes-makeup",
+            "en:makeup",
+            "en:mascara"
+          ],
+          "market_tags": [
+            "en:Türkiye"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "makeup",
+            "mascara"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625244002",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625244002",
+          "name": "rom&nd Zero Sun Clean SPF50+ PA++++ Güneş Kremi 01 Fresh",
+          "brand": "xx:rom&nd",
+          "quantity": "50 ml",
+          "category_tags": [
+            "en:in-sun-protections",
+            "en:suncare",
+            "en:sunscreen"
+          ],
+          "market_tags": [
+            "en:turkey"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "suncare",
+            "sunscreen"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625246082",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625246082",
+          "name": "rom&nd Glasting Melting Balm - 01 Coco Nude",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625246099",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625246099",
+          "name": "rom&nd Glasting Melting Balm - 02 Lovey Pink",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625246105",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625246105",
+          "name": "rom&nd Glasting Melting Balm - 03 Sorbet Balm",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625246129",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625246129",
+          "name": "rom&nd Glasting Melting Balm - 05 Nougat Sand",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625246143",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625246143",
+          "name": "rom&nd Glasting Melting Balm - 07 Mauve Whip",
+          "brand": "xx:rom&nd",
+          "quantity": "3.5 g",
+          "category_tags": [
+            "en:Beauty",
+            "en:Korean Cosmetics",
+            "en:Tinted Lip Balm",
+            "en:face",
+            "en:lip-balms",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Singapore and other international rom&nd markets",
+            "en:japan",
+            "en:south-korea",
+            "en:united-states",
+            "en:vietnam"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625247997",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625247997",
+          "name": "rom&nd Glasting Water Tint Renkli Dudak Parlatıcısı 17 Woody Sunset",
+          "brand": "xx:rom&nd",
+          "quantity": "",
+          "category_tags": [
+            "en:Cosmetics",
+            "en:Lip glosses",
+            "en:Lip make-up",
+            "en:Lip tints",
+            "en:Lips",
+            "en:Make-up"
+          ],
+          "market_tags": [
+            "en:Türkiye",
+            "en:turkey"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "make-up"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809625248826",
+      "matched_brand_tokens": [
+        "rom&nd"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809625248826",
+          "name": "rom&nd Glasting Color Gloss Dudak Parlatıcısı 04 Grapy Way",
+          "brand": "xx:rom&nd",
+          "quantity": "",
+          "category_tags": [
+            "en:Cosmetics",
+            "en:Lip glosses",
+            "en:face",
+            "en:lip-balms",
+            "en:lip-makeup",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Türkiye"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640734717",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640734717",
+          "name": "Anua Heartleaf 80 + Panthenol Moisture Soothing Ampoule",
+          "brand": "xx:Anua",
+          "quantity": "30mk",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare",
+            "nl:Korean serum"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640734731",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640734731",
+          "name": "Heartleaf 77% Clear Pad",
+          "brand": "xx:Anua",
+          "quantity": "160 ml",
+          "category_tags": [
+            "en:Korean Beauty",
+            "en:cosmetics",
+            "en:facial-cleansing-kits",
+            "en:non-open-products-facts",
+            "en:skin-care"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "korean-beauty",
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640735622",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640735622",
+          "name": "Anua Heartleaf Quercetinol Cleansing Foam",
+          "brand": "xx:anua",
+          "quantity": "150ml",
+          "category_tags": [
+            "nl:beauty",
+            "nl:gezichtsreiniging",
+            "nl:reinigingsmousse",
+            "nl:skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640735790",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640735790",
+          "name": "Anua Heartleaf Pore Control Cleansing Oil",
+          "brand": "xx:Anua",
+          "quantity": "200ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Gezichtsreiniging",
+            "nl:Reinigingsolie",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640736025",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640736025",
+          "name": "Anua Heartleaf 77 Soothing Toner",
+          "brand": "xx:Anua",
+          "quantity": "250ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare",
+            "nl:Korean gezichtsreiniging",
+            "nl:Korean toner"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640736148",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640736148",
+          "name": "Anua Rice Enzyme Brightening Cleansing Powder",
+          "brand": "xx:Anua",
+          "quantity": "40g",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Gezichtsreiniging",
+            "nl:Reinigingsgel",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640738456",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640738456",
+          "name": "Anua Pdrn + Hyaluron Glow Pads",
+          "brand": "xx:Anua",
+          "quantity": "60 pcs",
+          "category_tags": [
+            "en:Skincare",
+            "en:body",
+            "en:body-scrubs"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640738616",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640738616",
+          "name": "Anua PDRN Hyaluronic Acid Capsule 100 Serum",
+          "brand": "xx:Anua",
+          "quantity": "30ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare",
+            "nl:Korean serum"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809640739019",
+      "matched_brand_tokens": [
+        "anua"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809640739019",
+          "name": "Anua Azelaic Acid Hyaluron Redness Soothing Serum",
+          "brand": "xx:Anua",
+          "quantity": "30ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Gezichtsserum",
+            "nl:Serum",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809652580982",
+      "matched_brand_tokens": [
+        "numbuzin"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809652580982",
+          "name": "No.3 Radiance Glowing Jumbo Essence Pad",
+          "brand": "xx:Numbuzin",
+          "quantity": "70",
+          "category_tags": [
+            "en:cosmetics",
+            "en:non-open-products-facts",
+            "en:skin-care"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809653243909",
+      "matched_brand_tokens": [
+        "neogen"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809653243909",
+          "name": "Probiotics Relief Toning Pad",
+          "brand": "xx:Neogen",
+          "quantity": "",
+          "category_tags": [
+            "en:Korean Beauty",
+            "en:cosmetics",
+            "en:facial-cleansing-kits",
+            "en:non-open-products-facts",
+            "en:skin-care"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "korean-beauty",
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809657116544",
+      "matched_brand_tokens": [
+        "round lab"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809657116544",
+          "name": "Round Lab Birch Juice Cleanser",
+          "brand": "xx:Round Lab",
+          "quantity": "150 ML",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Cleanser",
+            "nl:Gezichtsreiniging",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809668022940",
+      "matched_brand_tokens": [
+        "etude"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809668022940",
+          "name": "Etude Dear Darling Water Tint 02 Cherry",
+          "brand": "xx:Etude",
+          "quantity": "",
+          "category_tags": [
+            "en:Cosmetics",
+            "en:Lip stains",
+            "en:Lip tints",
+            "en:lip-makeup",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Türkiye"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809686383559",
+      "matched_brand_tokens": [
+        "isntree"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809686383559",
+          "name": "ISNTREE Hyaluronic Acid Moist Cream",
+          "brand": "xx:ISNTREE",
+          "quantity": "100 ML",
+          "category_tags": [
+            "en:Face care",
+            "en:Face moisturisers",
+            "en:Moisturisers",
+            "en:Skin care",
+            "en:face",
+            "en:facial-creams",
+            "en:open-beauty-facts"
+          ],
+          "market_tags": [
+            "en:Türkiye",
+            "en:bulgaria",
+            "en:france",
+            "en:kuwait",
+            "en:netherlands",
+            "en:north-macedonia",
+            "en:romania",
+            "en:spain",
+            "en:turkey",
+            "en:united-states"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "facial-creams",
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809738316146",
+      "matched_brand_tokens": [
+        "beauty of joseon"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809738316146",
+          "name": "Beauty of Joseon Revive Eye Serum",
+          "brand": "xx:Beauty of Joseon",
+          "quantity": "30ml",
+          "category_tags": [
+            "en:Anti-aging eye care",
+            "en:Cosmetics",
+            "en:Eye care",
+            "en:Eye serums",
+            "en:Face care",
+            "en:Skin care"
+          ],
+          "market_tags": [
+            "en:Türkiye",
+            "en:germany",
+            "en:iraq",
+            "en:morocco",
+            "en:netherlands",
+            "en:north-macedonia",
+            "en:romania",
+            "en:serbia",
+            "en:turkey",
+            "en:united-states"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809783322635",
+      "matched_brand_tokens": [
+        "isntree"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809783322635",
+          "name": "onion gel cream",
+          "brand": "xx:Isntree",
+          "quantity": "50ml",
+          "category_tags": [
+            "en:face",
+            "en:facial-creams"
+          ],
+          "market_tags": [
+            "en:turkey"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "facial-creams"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809784600831",
+      "matched_brand_tokens": [
+        "torriden"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809784600831",
+          "name": "BALANCEFUL Cica Toner Pad",
+          "brand": "xx:Torriden",
+          "quantity": "60 pcs",
+          "category_tags": [
+            "en:cosmetics",
+            "en:facial-cleansing-kits",
+            "en:non-open-products-facts",
+            "en:skin-care"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809820705384",
+      "matched_brand_tokens": [
+        "etude"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809820705384",
+          "name": "Etude Cloud Filter Cushion Fondöten 21 Ivory + Yedekli",
+          "brand": "xx:Etude",
+          "quantity": "",
+          "category_tags": [
+            "en:Compact foundations",
+            "en:Cosmetics",
+            "en:Cushion foundations",
+            "en:Foundations",
+            "en:face-makeup",
+            "en:makeup"
+          ],
+          "market_tags": [
+            "en:Türkiye"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "cosmetics",
+            "makeup"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809843690308",
+      "matched_brand_tokens": [
+        "innisfree"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809843690308",
+          "name": "innisfree",
+          "brand": "xx:innisfree",
+          "quantity": "5ml",
+          "category_tags": [
+            "en:Skin care"
+          ],
+          "market_tags": [
+            "en:india"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skin-care"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809862281235",
+      "matched_brand_tokens": [
+        "goodal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809862281235",
+          "name": "Goodal Vita-C Cleansing Foam",
+          "brand": "xx:Goodal",
+          "quantity": "150ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Gezichtsreiniging",
+            "nl:Reinigingsmousse",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809891184613",
+      "matched_brand_tokens": [
+        "biodance"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809891184613",
+          "name": "Biodance Rejuvenating Caviar PDRN Real Deep Mask Pack (4 stuks)",
+          "brand": "xx:Biodance",
+          "quantity": "4 ea",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Korean Beauty",
+            "nl:Korean Skincare",
+            "nl:Korean gezichtsmaskers"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "korean-beauty",
+            "korean-skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809925136649",
+      "matched_brand_tokens": [
+        "laneige"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809925136649",
+          "name": "Water Bank Hyaluronique Bleu",
+          "brand": "xx:laneige",
+          "quantity": "20 mL",
+          "category_tags": [
+            "en:body",
+            "en:body-creams",
+            "fr:cremes-hydratantes"
+          ],
+          "market_tags": [
+            "en:japan"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "body-creams"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809936740262",
+      "matched_brand_tokens": [
+        "mediheal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809936740262",
+          "name": "Derma Synergy Wrapping Mask Blemish",
+          "brand": "xx:Mediheal",
+          "quantity": "4 x 25 ml",
+          "category_tags": [
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:singapore"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809936741061",
+      "matched_brand_tokens": [
+        "mediheal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809936741061",
+          "name": "Seems Synergy Wrapping Mask Calming",
+          "brand": "xx:Mediheal",
+          "quantity": "4 x 25 ml",
+          "category_tags": [
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:singapore"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809936741092",
+      "matched_brand_tokens": [
+        "mediheal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809936741092",
+          "name": "Derma Synergy Wrapping Mask",
+          "brand": "xx:Mediheal",
+          "quantity": "4 x 25 ml",
+          "category_tags": [
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:singapore"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809936743973",
+      "matched_brand_tokens": [
+        "mediheal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809936743973",
+          "name": "Tester Essentian Mask Calming Moisture",
+          "brand": "xx:Mediheal",
+          "quantity": "10 x 24 ml",
+          "category_tags": [
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:singapore"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809936744031",
+      "matched_brand_tokens": [
+        "mediheal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809936744031",
+          "name": "Vitamin C Essential Mask Clear Toning",
+          "brand": "xx:Mediheal",
+          "quantity": "10 x 24 ml",
+          "category_tags": [
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:singapore"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809936745106",
+      "matched_brand_tokens": [
+        "mediheal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809936745106",
+          "name": "PDRN Lifting Pad",
+          "brand": "xx:Mediheal",
+          "quantity": "100 pcs (170 ml)",
+          "category_tags": [
+            "en:Korean Beauty",
+            "en:face",
+            "en:face-masks"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "face-masks",
+            "korean-beauty"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809970759022",
+      "matched_brand_tokens": [
+        "goodal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809970759022",
+          "name": "Goodal Vita-C Dark Circle Oogcrème",
+          "brand": "xx:Goodal",
+          "quantity": "30ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Oogcreme",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809970759039",
+      "matched_brand_tokens": [
+        "goodal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809970759039",
+          "name": "Goodal Green Tangerine Vita-C Eye Gel Patch",
+          "brand": "xx:Goodal",
+          "quantity": "60 stuks",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Oogcreme",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08809970759060",
+      "matched_brand_tokens": [
+        "goodal"
+      ],
+      "candidate_regions": [
+        "KR"
+      ],
+      "records": [
+        {
+          "gtin": "08809970759060",
+          "name": "Goodal Vita-C Dark Spot Care Cream",
+          "brand": "xx:Goodal",
+          "quantity": "50ml",
+          "category_tags": [
+            "nl:Beauty",
+            "nl:Dagcreme",
+            "nl:Skincare"
+          ],
+          "market_tags": [
+            "en:netherlands"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "skincare"
+          ]
+        }
+      ],
+      "previous_candidate": true,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08934681907568",
+      "matched_brand_tokens": [
+        "biore"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "08934681907568",
+          "name": "Aqua Rich Watery Essence SPF50+ PA++++",
+          "brand": "xx:Bioré",
+          "quantity": "5.5ml",
+          "category_tags": [
+            "en:in-sun-protections",
+            "en:suncare",
+            "en:sunscreen"
+          ],
+          "market_tags": [
+            "en:singapore"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "suncare",
+            "sunscreen"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    },
+    {
+      "gtin": "08934681907650",
+      "matched_brand_tokens": [
+        "biore"
+      ],
+      "candidate_regions": [
+        "JP"
+      ],
+      "records": [
+        {
+          "gtin": "08934681907650",
+          "name": "Aqua Rich Mild Watery Essence SPF50+ PA++++",
+          "brand": "xx:Bioré",
+          "quantity": "5.5g",
+          "category_tags": [
+            "en:in-sun-protections",
+            "en:suncare",
+            "en:sunscreen"
+          ],
+          "market_tags": [
+            "en:singapore"
+          ],
+          "classification": "beauty_candidate",
+          "matched_tags": [
+            "suncare",
+            "sunscreen"
+          ]
+        }
+      ],
+      "previous_candidate": false,
+      "origin_verified": false,
+      "public_eligible": false
+    }
+  ]
+}
