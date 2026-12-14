@@ -1,0 +1,75 @@
+{
+  "version": 34,
+  "checked": "2026-12-14",
+  "previous": "data/independent-verification-v33.json",
+  "policy": "No import of unlicensed fields; ODbL separate from independent catalog; no paid signup; AI supply and transfer conditional on license and third-party rights",
+  "sources": [
+    {
+      "name": "The Kindest Index",
+      "url": "https://thekindestindex.com/data-license",
+      "format": "JSON.gz",
+      "free": true,
+      "commercial": "ODbL conditional",
+      "redistribution": "ODbL conditional",
+      "ai_supply": "conditional; preserve open database access and attribution",
+      "transfer": "nonexclusive ODbL rights only",
+      "scope": "catalogue; exclude images and third-party claims",
+      "status": "license identified; download not yet performed",
+      "dedup": "GTIN against existing OBF; derivative not independent"
+    },
+    {
+      "name": "INCIDB",
+      "url": "https://github.com/INCIDB/cosmetics-skincare-inci-database/blob/master/LICENSE",
+      "format": "CSV/Parquet previews",
+      "free": "preview availability; full export cost unverified",
+      "commercial": "ODbL conditional",
+      "redistribution": "ODbL conditional",
+      "ai_supply": "conditional",
+      "transfer": "nonexclusive ODbL rights only",
+      "status": "license identified; download not yet performed"
+    },
+    {
+      "name": "K-Beauty AI Citation Dataset",
+      "url": "https://huggingface.co/datasets/k-master/k-beauty-ai-citation-dataset/blob/main/LICENSE.txt",
+      "commercial": "CC BY 4.0 editorial mapping only",
+      "redistribution": "CC BY 4.0 editorial mapping only",
+      "ai_supply": "CC BY 4.0 editorial mapping only",
+      "transfer": "nonexclusive licensed editorial material only",
+      "exclude": [
+        "Naver product prices",
+        "image URLs",
+        "third-party text"
+      ],
+      "status": "license identified; inspect files before import"
+    },
+    {
+      "name": "Find Japan Beauty",
+      "url": "https://findjapanbeauty.com/for-agents",
+      "free": "public read access",
+      "commercial": "unknown",
+      "redistribution": "unknown",
+      "ai_supply": "unknown",
+      "transfer": "unknown",
+      "status": "hold"
+    },
+    {
+      "name": "The Beauty API",
+      "url": "https://thebeautyapi.com/terms",
+      "free": false,
+      "commercial": "paid conditional",
+      "redistribution": "restricted",
+      "ai_supply": "not cleared",
+      "transfer": "nontransferable",
+      "status": "excluded"
+    }
+  ],
+  "pending": [
+    "YesStyle/Awin",
+    "Hwahae",
+    "mschan.ai",
+    "K-Beauty Facts",
+    "full history audit",
+    "bulk download and dedup"
+  ],
+  "new_products": 0
+}
