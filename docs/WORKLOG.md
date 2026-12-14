@@ -271,3 +271,11 @@
 
 ### 2026-12-14 会社アカウントをSearch Consoleから外す（山田さん承認）
 - 会社アカウント用の確認ファイル static/googlee088ea65a393c911.html を削除。Search Consoleのユーザーから t-yamada@funaisoken.co.jp を外す
+
+### 2026-12-14 各部門1位の総当たり（Olive Young Awards 2026・@cosme ベストコスメアワード2026 年間）
+- 一覧を保存：data/awards/oliveyoung_awards_2026.tsv（全部門の1位を追記。トレンド・グローバルは順位なし）、data/awards/cosme_bestcosme_2026_category_no1.tsv（年間アイテム別70部門の1位と@cosmeの商品ID）。どちらもChromeで公式ページを読んだ
+- 米国の販売先：YesStyleの検索ページと商品ページ（tcuc.USD/coc.US）をChromeで読み、「Shipping to United States」を確認
+- 価格：@cosmeの商品ページ（Shift_JIS）の「容量・税込価格」をChromeで取得。「編集部調べ」はオープン価格として記録
+- 登録（1〜4回目、20件）：JP-071 ORBIS ザ クレンジング オイル、JP-072 ELIXIR レチノパワー リンクルクリーム ba、JP-073 コスメデコルテ スキンシャドウ デザイニング パレット、JP-074 d program アレルバリア ミスト N、JP-075 コスメデコルテ AQ ブースティング トリートメント ヘアセラム、JP-076 SUQQU モノ ルック アイズ、JP-077 SUQQU ブラーリング カラー ブラッシュ、JP-078 msh ラブ・ライナー R5、JP-079 カネボウ メルティフィール ウェアII、JP-080 エテュセ クイックケアコート、JP-081 BAUM アロマティック ハンドウォッシュ n、JP-082 アスレティア リフレッシング デオドラントミスト、JP-083 アネッサ マルチ コントロールUV ジェル（メンズ）、JP-084 プリオール ヘア ファンデーション、JP-085 ヘビーローテーション カラーリングアイブロウEX、JP-086 ドクターケイ ABC-Gピールウォッシュ（100mL）、JP-087 エリクシール おやすみマスク、JP-088 セザンヌ マスカラリムーバー、JP-089 セザンヌ ブレンドカラーシェーディング、KR-075 so natural 올데이 타이트 메이크업 세팅 픽서
+- 監査（別エージェント2回、20行×6列）：不一致0。ただしこの日は別エージェントのWebSearchがタイトルとURLしか返さず、WebFetchは許可待ちで使えなかったため、価格と@cosmeの順位は「確認不可」が多い。この2列はClaudeがChromeで@cosmeの元ページ（カテゴリ別1位・商品ページの価格）から直接取った値。指摘でJP-082のURLを正しいslug（…cedarwood-scent-100ml）に直した
+- 制限：Chrome拡張が途中で切れた（以降はWebSearchで確認）

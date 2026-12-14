@@ -1,0 +1,72 @@
+# @cosme Best Cosmetics Awards 2026 (annual, announced 2026-11-18): No.1 of each item category. Source: https://www.cosme.net/bestcosme/archive/2026/category/<slug>/ (read in Chrome 2026-12-14). cosme_pid = https://www.cosme.net/products/<pid>/
+slug	cosme_pid	product_ja	brand_ja
+lipstick	10251821	デューイーメルト リップカラー	RMK
+eye-care	10278376	レチノパワー リンクルクリーム ba	エリクシール
+cleansing	10272213	オルビス ザ クレンジング オイル	オルビス
+serum	10263023	PDRN ヒアルロン酸100 セラム	Anua
+face-cream	10276493	カネボウ クリーム イン デイII	KANEBO
+lotion	10279126	モイストケア ローション ＥＸ	d プログラム
+sheet-mask	10270653	PDRN100ヒアルロン酸セラムマスク	Anua
+eyeshadow-palette	10274099	スキンシャドウ デザイニング パレット	コスメデコルテ
+point-makeup-remover	10227343	マスカラリムーバー	セザンヌ
+face-wash	10257456	ABC-Gピールウォッシュ	ドクターケイ
+toner	10135460	ネイチャーコンク 薬用 クリアローション	ナリスアップ
+booster-serum	10259468	ジェニフィック アルティメ セラム	ランコム
+milky-lotion	10260029	AP高保湿先行バリア乳液	ケアセラ
+oil-balm	10195792	ミノン アミノモイスト エイジングケア オイル	ミノン
+overnight-mask	10168282	エリクシール ルフレ バランシング おやすみマスク	エリクシール
+all-in-one-skin-care	10240603	スペシャルジェルクリーム EX （ブライトニング）	アクアレーベル
+mist-type-skincare	10202914	ホワイトトリュフ ファーストスプレーセラム	d'Alba
+toner-pad	10198676	キャロットカロテン カーミングウォーターパッド	SKINFOOD
+exfoliating	10229245	フェイススクラブ	HAP＋R
+eyelash-serum	10256652	ラッシュアディクト アイラッシュ コンディショニング セラム アドバンス	soaddicted
+lip-care	10098857	ダーマパワーX リップエッセンス	オバジ
+sunscreen	10288945	パーフェクトＵＶ スキンケアジェル ＮＢ	アネッサ
+makeup-base	10265318	UVイデア XL プロテクショントーンアップ ローズ+	ラ ロッシュ ポゼ
+powder-foundation	10285915	カネボウ メルティフィール ウェアII	KANEBO
+liquid-foundation	10290890	ディオール フォーエヴァー フルイド スキン グロウ	ディオール
+cream-foundation	10272418	ライブリースキン ウェアII	KANEBO
+cushion-foundation	10266281	ライトリフレクティング セラムクッションファンデーション	NARS
+mesh-cushion-foundation	10266040	プラダ メッシュ クッション	プラダ ビューティ
+bb-cc-cream	10268836	ジェノプティクス CC プライマー	SK-II
+loose-powder	10276467	エッセンス スキンセッティング パウダー	SHISEIDO
+pressed-powder	10013577	ラ プードル オートニュアンス	エレガンス
+concealer	10209394	ダーマシンコンシーラー	23yearsold
+highlighter	10276613	バックステージ グロウ マキシマイザー パレット	ディオール
+shading	10275524	ブレンドカラーシェーディング	セザンヌ
+setting-spray	10201778	アレルバリア ミスト Ｎ	d プログラム
+single-eyeshadow	10273844	モノ ルック アイズ	SUQQU
+eyeliner	10278904	ラブ・ライナー リキッドアイライナーR5	msh
+mascara	10289715	ラッシュエキスパンダー ネオラッシュ	マジョリカ マジョルカ
+eyebrows	10279047	アイブロウペンシルスーパースリム0.8	ケイト
+eyebrow-mascara	10259166	カラーリングアイブロウEX	ヘビーローテーション
+undereye-makeup	10276531	クリーミータッチライナー シアー	キャンメイク
+tinted-lip-care	10289351	ディオール アディクト リップ グロウ オイル	ディオール
+liquid-lipstick	10254107	フィー 3Dボリューミンググロス	fwee
+plumping-lip-makeup	10274050	YSL ラブシャイン グロスプランパー	イヴ・サンローラン
+blush	10256676	ブラーリング カラー ブラッシュ	SUQQU
+multi-use-face-color	10289495	カラー＋グロウ エンハンサー	SHISEIDO
+face-palette	10242392	メリハリマスターパレット	JUDYDOLL
+body-care	10136147	APフェイス＆ボディ乳液	ケアセラ
+body-soap	10214162	ボディウォッシュ BEE HUG	HACCI
+feminine-wash	10252668	アンドフェム フェムケア泡ソープ アロマティックブルームの香り	fem
+deodorant	10222669	リフレッシング デオドラントミスト	athletia
+hand-cream	10095451	プロ・業務用 ハンドクリーム 無香料	プロ・業務用
+hand-soap	10253428	アロマティック ハンドウォッシュ n ウッドランド ウインズ	BAUM
+nails	10111485	クイックケアコート	エテュセ
+fragrance	10200354	キモノ ユイ オードトワレ	コスメデコルテ
+shampoo-conditioner	10263025	スーパーラメラシャンプー EXモイストトリートメント	(brand to confirm)
+in-bath-hair-care	10227673	AQ ブースティング トリートメント ヘアセラム	コスメデコルテ
+out-bath-hair-care	10278161	コンプリートラメラミルク	THE ANSWER
+scalp-care	10242473	ヘッドスクラブ リフレッシング	SABON
+hair-color	10134269	ヘア ファンデーション	プリオール
+hair-styling	10290715	ケープ for Straight	ケープ
+hair-finishing-stick	10249304	ポイントリペア スーパーハード	plus eau
+beauty-tools	10260998	パウダーブラシＥＸ	ロージーローザ
+beauty-appliances	10252345	AGE-Rブースタープロ	MEDICUBE
+daily-goods	10161713	アレルスクリーン EX	イハダ
+inner-care	2892308	温泉水99	エスオーシー
+oral-care	10273732	ザ・ブレスコ オーラルリンス マイルドミント	ザ・ブレスコ
+bath-soaks	10195132	蓬香草湯α	アユーラ
+feminine-goods	10248655	エリスショーツ 昼･夜 長時間用	エリス
+mens-cosmetics	10292403	アネッサ マルチ コントロールUV ジェル	アネッサ
