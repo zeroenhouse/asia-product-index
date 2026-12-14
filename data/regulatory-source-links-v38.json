@@ -1,0 +1,48 @@
+{
+  "version": 38,
+  "publisher": "K-Beauty Facts",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source": "https://kbeautyfacts.com/data/",
+  "checked": "2026-12-15",
+  "scope": "regulatory source links only; no product compliance claims",
+  "publish": false,
+  "changes": "Extracted URLs and publisher verification dates; labels omitted.",
+  "sources": [
+    {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/omuf/order/supportDoc/OTC000039/Final_Administrative_Order.pdf",
+      "publisher_verified_on": "2026-09-12",
+      "apix_primary_verified": false
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/2026/06/10/2026-11578/amending-over-the-counter-monograph-m020-sunscreen-drug-products-for-over-the-counter-human-use-and",
+      "publisher_verified_on": "2026-09-12",
+      "apix_primary_verified": false
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20250901",
+      "publisher_verified_on": "2026-09-12",
+      "apix_primary_verified": false
+    },
+    {
+      "url": "https://www.law.go.kr/행정규칙/화장품안전기준등에관한규정",
+      "publisher_verified_on": "2026-09-12",
+      "apix_primary_verified": false
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02009R1223-20190813",
+      "publisher_verified_on": "2026-09-12",
+      "apix_primary_verified": false
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R0996",
+      "publisher_verified_on": "2026-09-12",
+      "apix_primary_verified": false
+    },
+    {
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32026R0909",
+      "publisher_verified_on": "2026-09-12",
+      "apix_primary_verified": false
+    }
+  ],
+  "product_count": 0
+}
