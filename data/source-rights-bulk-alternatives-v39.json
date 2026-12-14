@@ -1,0 +1,52 @@
+{
+  "version": 39,
+  "checked": "2026-12-15",
+  "sources": [
+    {
+      "name": "CompoAtlas",
+      "url": "https://compoatlas.com/en/data",
+      "scope": "Open Beauty Facts derived cosmetics CSV only",
+      "license": "ODbL-1.0",
+      "free": true,
+      "commercial": "conditional",
+      "redistribution": "attribution and share alike",
+      "ai": "conditional; separate original tables excluded",
+      "transfer": "nonexclusive subject to license",
+      "status": "download pending",
+      "attribution": "Open Beauty Facts and its contributors"
+    },
+    {
+      "name": "MFDS functional cosmetics reports",
+      "url": "https://www.data.go.kr/data/15095680/openapi.do",
+      "metadata": "https://www.data.go.kr/catalog/15095680/openapi.json",
+      "endpoint": "https://apis.data.go.kr/1471000/FtnltCosmRptPrdlstInfoService01",
+      "free": true,
+      "license": "portal metadata states unrestricted use",
+      "commercial": "provisional pending portal terms",
+      "redistribution": "provisional",
+      "ai": "unverified",
+      "transfer": "unverified",
+      "status": "authentication and terms verification pending",
+      "scope": "reported product names and manufacturers; not retail prices or reviews"
+    },
+    {
+      "name": "Open Beauty Facts direct export",
+      "url": "https://support.openfoodfacts.org/help/en-gb/11-open-beauty-facts/70-where-can-i-download-open-beauty-facts-data",
+      "download": "https://fr.openbeautyfacts.org/data/fr.openbeautyfacts.org.products.csv",
+      "license": "ODbL-1.0",
+      "free": true,
+      "status": "download pending",
+      "commercial": "conditional",
+      "redistribution": "share alike and attribution",
+      "ai": "conditional",
+      "transfer": "nonexclusive"
+    }
+  ],
+  "rules": [
+    "Do not combine ODbL records with proprietary master",
+    "No images imported",
+    "Country of sale is not brand origin",
+    "No candidate counts as verified product without independent checks"
+  ],
+  "new_products": 0
+}
