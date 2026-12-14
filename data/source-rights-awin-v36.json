@@ -1,0 +1,31 @@
+{
+  "version": 36,
+  "checked": "2026-12-15",
+  "source": "YesStyle / Awin",
+  "advertiser_id": 63156,
+  "evidence": [
+    "https://ui.awin.com/merchant-profile/63156?setLocale=en_GB",
+    "https://help.awin.com/developers/docs/downloading-a-list-of-your-product-feeds",
+    "https://www.yesstyle.com/en/terms-of-use/help/section.html/hsi.804"
+  ],
+  "feed": "CSV; publisher ID and data feed key required",
+  "free": "unverified; no signup performed",
+  "commercial": "affiliate promotion subject to approval and agreement",
+  "redistribution": "not cleared",
+  "ai_supply": "not cleared",
+  "transfer": "not cleared",
+  "public_site_extraction": "prohibited without prior express written consent under site terms",
+  "import_allowed": false,
+  "publish": false,
+  "product_count": 0,
+  "steps": [
+    "Verify signup cost and publisher terms before registration",
+    "Obtain advertiser approval and written permission for API/MCP, redistribution and transfer separately",
+    "Use Toolbox > Create-a-Feed; keep key outside repository",
+    "Store authorized affiliate data separately from independent and open-license datasets"
+  ],
+  "previous_import": {
+    "script": "scripts/import_kbeauty_citations_v35.py",
+    "status": "raw TSV alternate web route inaccessible; no data imported"
+  }
+}
