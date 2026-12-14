@@ -1,0 +1,50 @@
+# APIX v41 — one-shot free runner
+# Public repository only; no artifacts, cache, secrets or paid runners.
+name: APIX v41 ODbL import
+on:
+  push:
+    branches: [apix-open-data-v10]
+    paths: ['.github/workflows/apix-odbl-v41.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.event.repository.private == false && github.repository == 'zeroenhouse/asia-product-index'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download licensed table and inspect schema
+        run: |
+          curl --fail --location --max-time 120 --max-filesize 50000000 --retry 1 https://compoatlas.com/donnees/cosmetiques-produits.csv -o /tmp/apix.csv
+          python - <<'PY'
+          import csv, json, hashlib, pathlib, sys
+          sys.path.insert(0,'scripts')
+          from import_odbl_candidates_v40 import normalize
+          p=pathlib.Path('/tmp/apix.csv')
+          with p.open(encoding='utf-8-sig',newline='') as f:
+              dialect=csv.Sniffer().sniff(f.read(8192), delimiters=',;\t|')
+              f.seek(0)
+              cols=next(csv.reader(f,dialect))
+          print('Columns:',cols)
+          def pick(options):
+              return next((c for c in cols if c.strip().casefold() in options),None)
+          code=pick({'barcode','code','gtin','ean','code_barres','code-barres'})
+          name=pick({'name','product_name','nom','nom_produit','produit','product'})
+          brand=pick({'brand','brands','marque','marques'})
+          if not all((code,name,brand)):
+              raise SystemExit('Unrecognized schema; no data committed')
+          result=normalize(p,code,name,brand,dialect.delimiter)
+          if not result['records']:
+              raise SystemExit('No valid records')
+          result.update(license='ODbL-1.0',license_url='https://opendatacommons.org/licenses/odbl/1-0/',attribution='Open Beauty Facts and its contributors; via CompoAtlas',source='https://compoatlas.com/donnees/cosmetiques-produits.csv',sha256=hashlib.sha256(p.read_bytes()).hexdigest(),modifications='GTIN normalization, field selection, duplicate and conflict filtering',publication_status='quarantine_pending_origin_review')
+          out=pathlib.Path('data/external-odbl/compoatlas-v41.json')
+          out.parent.mkdir(parents=True,exist_ok=True)
+          out.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
+          print('Candidates:',len(result['records']))
+          PY
+          git config user.name 'APIX import'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/external-odbl/compoatlas-v41.json
+          git commit -m 'APIX v41: isolated ODbL candidate snapshot'
+          git push origin HEAD:apix-open-data-v10
