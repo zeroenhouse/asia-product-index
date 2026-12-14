@@ -1,0 +1,543 @@
+{
+  "conflicting_gtins": [],
+  "rejected_rows": 154630,
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Open Beauty Facts and its contributors; via CompoAtlas",
+  "source": "https://compoatlas.com/donnees/cosmetiques-produits.csv",
+  "sha256": "31aecb25695f72c8b20492fdb5ab2f030820de0b47721c778f390478827f1b9e",
+  "modifications": "GTIN normalization, field selection, duplicate and conflict filtering; exact normalized brand seed matching",
+  "publication_status": "quarantine_pending_origin_review",
+  "parent_blob": "e3d5255b1268becb6294fb0c874ffb2901d0202b",
+  "brand_evidence": [
+    "https://corp.shiseido.com/jp/brands/",
+    "https://www.jetro.go.jp/ext_images/_Reports/02/2016/0d50ec97763a76a8/shanhai_cosme_report_201603.pdf",
+    "https://www.shiseido.co.jp/wp/brand/index.html"
+  ],
+  "counts": {
+    "JP": 13,
+    "KR": 52
+  },
+  "records": [
+    {
+      "gtin14": "00689551299240",
+      "name": "Complete Cleansing Microfoam",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00689551708537",
+      "name": "Clarifying Cleansing Foam",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00695637151555",
+      "name": "Egg White Perfect Pore Cleansing Foam",
+      "brand": "skinfood",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "00729238102057",
+      "name": "Bénéfiance NutriPerfect - Lotion Adoucissante Pro-reconstituante",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00729238119895",
+      "name": "Perfect Cleansing Oil",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00729238125551",
+      "name": "Lait Réparateur Intensif Après Soleil",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00729238139237",
+      "name": "Future Solution LX Sérum Intensif Contours Fermeté Shiseido",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00730852167094",
+      "name": "Pureness Gel-Crème hydratant Shiseido",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00768614126119",
+      "name": "Lait Bronzant SPF 6",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00768614138129",
+      "name": "Benefiance mousse nettoyante confort absolu",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00768614191100",
+      "name": "Benefiance NutriPerfect Crème de Jour SPF15 Shiseido",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00800897233938",
+      "name": "NYX Professional Makeup 03 My Supermodel Fat Oil Lip Drip Lipolie",
+      "brand": "laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "00803954313772",
+      "name": "Rice Water Bright Vegan Cleansing Facial Wipes",
+      "brand": "THE FACE SHOP",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "03474630699533",
+      "name": "Wonder Worker",
+      "brand": "Shu Uemura",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "04511413519479",
+      "name": "Face Wash Powder",
+      "brand": "DHC",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "04931449438191",
+      "name": "Skin fragrance gel 01 Morning Dew Garden",
+      "brand": "IPSA",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "08800283676761",
+      "name": "First care activating serum VI",
+      "brand": "Sulwhasoo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08800307373157",
+      "name": "Anua Azelaic Acid Cica skin soothing moisturizer",
+      "brand": "Anua",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08800307377391",
+      "name": "Eternal Honmoon Brightening Collagen Mask",
+      "brand": "Anua",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08800335738904",
+      "name": "Honey Face Mask",
+      "brand": "THE FACE SHOP",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08800366244511",
+      "name": "Zero Pore Pad",
+      "brand": "Medicube",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08806182591532",
+      "name": "Smooth Foot Peel",
+      "brand": "The Face shop",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809153100634",
+      "name": "Black sugar mask wash off",
+      "brand": "skin-food",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809327940059",
+      "name": "Egg White Pore Foam",
+      "brand": "skinfood",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809380649814",
+      "name": "Dermaclear micro farm",
+      "brand": "Dr.Jart+",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809427864293",
+      "name": "Black Sugar Perfect Cleansing Oil",
+      "brand": "skinfood",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809437396593",
+      "name": "rom&nd Juicy Lasting Tint - Child Like",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809504741653",
+      "name": "torriden dive in serum",
+      "brand": "torriden",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809576261592",
+      "name": "centella sun cream",
+      "brand": "Skin1004",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809581454804",
+      "name": "Masca de față orez MISSHA",
+      "brand": "missha",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809598453661",
+      "name": "salicylic acid daily gentle cleanser",
+      "brand": "cosrx",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625243135",
+      "name": "rom&nd Han All Fix Maskara L01 Long Black",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625244002",
+      "name": "rom&nd Zero Sun Clean SPF50+ PA++++ Güneş Kremi 01 Fresh",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246082",
+      "name": "rom&nd Glasting Melting Balm - 01 Coco Nude",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246099",
+      "name": "rom&nd Glasting Melting Balm - 02 Lovey Pink",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246105",
+      "name": "rom&nd Glasting Melting Balm - 03 Sorbet Balm",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246129",
+      "name": "rom&nd Glasting Melting Balm - 05 Nougat Sand",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246143",
+      "name": "rom&nd Glasting Melting Balm - 07 Mauve Whip",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625247997",
+      "name": "rom&nd Glasting Water Tint Renkli Dudak Parlatıcısı 17 Woody Sunset",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625248826",
+      "name": "rom&nd Glasting Color Gloss Dudak Parlatıcısı 04 Grapy Way",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809632523879",
+      "name": "Lemon Moisture Hand Cream",
+      "brand": "THE FACE SHOP",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809640734342",
+      "name": "Peach 77 niacin conditioning milk",
+      "brand": "Anua",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809640737190",
+      "name": "Azelaic Acid 10+ Hyaluron",
+      "brand": "Anua",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809643053273",
+      "name": "Laneige Lip sleeping mask",
+      "brand": "laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809657116544",
+      "name": "Round Lab Birch Juice Cleanser",
+      "brand": "Round Lab",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809738316146",
+      "name": "Beauty of Joseon Revive Eye Serum",
+      "brand": "Beauty of Joseon",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809747963775",
+      "name": "Cucumber Water Essence",
+      "brand": "Missha",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809782551814",
+      "name": "Round Lab Birch Juice Moisturizing Sun Cream SPF50+ PA++++ 50ml",
+      "brand": "Round Lab",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809784603016",
+      "name": "Torriden DIVE In Multi Pad",
+      "brand": "Torriden",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809803573733",
+      "name": "Water Bank Cream Moisturizer",
+      "brand": "Laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809843673431",
+      "name": "Innisfree Green Tea Balancing Skin Toner",
+      "brand": "innisfree",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809844997604",
+      "name": "Skin Barrier Moisturizing Milky Lotion",
+      "brand": "dr-jart",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809913830450",
+      "name": "Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF 50+",
+      "brand": "SKIN1004",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809925134126",
+      "name": "Lip Glowy Balm Mango",
+      "brand": "Laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809925136649",
+      "name": "Water Bank Hyaluronique Bleu",
+      "brand": "laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809925175303",
+      "name": "Concentrated Ginseng Rejuvenating Cream",
+      "brand": "sulwhasoo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809925175372",
+      "name": "Concentrated Ginseng Rejuvenating Cream Rich",
+      "brand": "sulwhasoo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936740262",
+      "name": "Derma Synergy Wrapping Mask Blemish",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936741061",
+      "name": "Seems Synergy Wrapping Mask Calming",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936741092",
+      "name": "Derma Synergy Wrapping Mask",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936743973",
+      "name": "Tester Essentian Mask Calming Moisture",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936744031",
+      "name": "Vitamin C Essential Mask Clear Toning",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936747469",
+      "name": "Vitamin C Bright Toning Pad",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936748510",
+      "name": "Collagen Capsule Patch Vitamin C Firm Brightening X",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809968136361",
+      "name": "Green Plum Refreshing Toner AHA + BHA Set",
+      "brand": "Beauty of Joseon",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    }
+  ]
+}
