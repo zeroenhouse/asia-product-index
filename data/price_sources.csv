@@ -156,7 +156,7 @@ JP-086,3300,100ml,https://www.cosme.net/products/10257456/,claude,"@cosme 100mL�
 JP-087,2420,90g,https://www.cosme.net/products/10168282/,claude,"オープン価格。@cosme「編集部調べ」90g・2,420円"
 JP-088,528,-,https://www.cosme.net/products/10227343/,claude,@cosme 税込価格528円（1サイト）
 JP-089,781,-,https://www.cosme.net/products/10275524/,claude,@cosme 税込価格781円（1サイト）
-KR-075,18000,75ml,https://www.glowpick.com/products/77394,claude,"unpa.me reviews/451324 も75ml・18,000원"
+KR-075,18000,100ml,https://www.glowpick.com/products/77394,claude,"YesStyleの現行は2025年版100ml。unpa（reviews/478781・447056）で100ml・18,000원、Glowpickは75ml表記で同額18,000원（2026-12-14 Chromeで再確認）"
 KR-076,16900,350ml,https://www.glowpick.com/products/178721,claude,"Glowpick 3世代リニューアル品 350ml・16,900원（unpaの旧版ページは17,900/19,900、1サイト）"
 KR-077,12000,50ml,https://www.glowpick.com/products/117515,claude,"unpa reviews 12,000원・Kurly goods/5112645 定価12,000원（50ml）"
 KR-078,18000,5.3g,https://www.glowpick.com/products/171082,claude,"unpa products/148929 も定価18,000원"
@@ -167,3 +167,10 @@ KR-081,4000,23ml x 1 sheet,https://unpa.me/reviews/396427,claude,"unpa 1枚4,000
 KR-082,24000,400ml,https://www.glowpick.com/products/131689,claude,"Glowpick 400ml・24,000원（Glowpickの評価団イベントページも同額、1サイト）"
 KR-083,19500,5g,https://www.glowpick.com/brands/2,claude,"unpa brands/3343 も5ml・19,500원"
 KR-084,19000,170ml,https://www.glowpick.com/products/152372,claude,"Glowpick 170ml・19,000원（1サイト。Kurlyは250ml品）"
+JP-091,13200,8.8g,https://www.cosme.net/products/10013577/,claude,"@cosme 8.8g・13,200円（Chromeで確認、1サイト）"
+JP-092,715,-,https://www.cosme.net/products/10276531/,claude,@cosme 税込価格715円（1サイト）
+JP-093,6600,385ml,https://www.cosme.net/products/10214162/,claude,"@cosme 385ml・6,600円（1サイト）"
+JP-094,1210,10ml,https://www.cosme.net/products/10249304/,claude,"@cosme 10ml・1,210円（1サイト）"
+JP-095,2200,100g,https://www.cosme.net/products/10229245/,claude,"@cosme 100g・2,200円（1サイト）"
+JP-096,1980,40g x 8,https://www.cosme.net/products/10195132/,claude,"@cosme 40g×8包入・1,980円（旧品の8包2,420円は除外、1サイト）"
+JP-097,1650,20ml,https://www.cosme.net/products/10195792/,claude,"オープン価格。@cosme「編集部調べ」20ml・1,650円。YesStyleは一時在庫切れ表示（ページは有効）"
