@@ -59,3 +59,10 @@
 - 商品ページに撮影者クレジットとライセンス、元ページへのリンクを出す。
 - 画像がない商品は、商品の種類から決めた容器のイラスト（scripts/illos.py：ボトル・スポイト・ポンプ・スプレー・チューブ・ジャー・コンパクト・パレット・リップ・マスカラ・ペンシル・シートマスク）にブランド名を入れて表示し、「Illustration」と明記する。実物のパッケージのデザインは真似しない。形が商品と合わないときは illos.py の RULES に語を足す。写真が読み込めないときもイラストを出す。
 - Open Beauty Facts の画像でも、白背景の正面画像や色見本つきの画像など、メーカー・小売店の商品写真を転載したものは使わない（2026-12-13、KR-006・008・047・052・061を外した）。人が撮った写真だけを使う。
+
+## 2026-12-14 追加した作業ルール（受賞品の総当たり）
+- 受賞の一覧は data/awards/ に保存してから当たる（oliveyoung_awards_2026.tsv、cosme_bestcosme_2026_category_no1.tsv）。@cosme年間のアイテム別ページは https://www.cosme.net/bestcosme/archive/2026/category/<slug>/ で、slugの一覧は /grand/ のリンクから取れる（70部門）。
+- @cosmeの部門ページ・商品ページは、Chromeでcosme.netを開いて同じサイト内から fetch し TextDecoder('shift_jis') で読む。結果に「?」「&」「=」が混ざると拡張が出力をブロックするので、置き換えてから返す。
+- YesStyleは、YesStyleのタブから fetch('/en/list.html?q=…') でサーバーが返すHTMLに info.html/pid のリンクが入っている（ページ遷移なしで一括検索できる）。広告枠の dr-reju 商品と bundle は除く。
+- 登録できなかった候補は data/holds.csv に id を「CAND <賞> <部門> <商品名>」、column を「whole product」として理由と試したことを書く。日本・韓国以外のブランド、化粧品でないもの（飲料・口腔用品・道具など）、APIXのカテゴリ外（フレグランス）もここに書く。
+- 別エージェントの監査は WebSearch だけを使うよう指示する（WebFetch は許可待ちで止まる）。WebSearchが本文を返さない日は、価格・順位が「確認不可」になる。その列はClaudeがChromeで元ページから取った値であることを WORKLOG に書く。
