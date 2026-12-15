@@ -1,0 +1,472 @@
+{
+  "version": 49,
+  "date": "2026-12-15",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Open Beauty Facts and its contributors; via CompoAtlas",
+  "input_blob": "a1e21b6c5ee14a416bffaaf1eb5b1166ddf2adcb",
+  "source_urls": [
+    "https://openbeautyfacts.org",
+    "https://compoatlas.com/en/data"
+  ],
+  "summary": {
+    "JP:flagged": 25,
+    "KR:flagged": 42,
+    "unknown:flagged": 79,
+    "unknown:clean": 101,
+    "JP:clean": 6,
+    "KR:clean": 18
+  },
+  "queue": [
+    {
+      "gtin14": "04582469490807",
+      "brands": [
+        "maro"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "05017634237080",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "05017634247843",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "05017634256739",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809437396593",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809504741653",
+      "brands": [
+        "torriden"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809576261592",
+      "brands": [
+        "skin1004"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625244002",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246082",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246099",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246105",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246129",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246143",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809657116544",
+      "brands": [
+        "roundlab"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809738316146",
+      "brands": [
+        "beautyofjoseon"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809803520331",
+      "brands": [
+        "ryo"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809925136649",
+      "brands": [
+        "laneige"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936740262",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936741061",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936741092",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936743973",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936744031",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08934681907568",
+      "brands": [
+        "bioré"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08934681907650",
+      "brands": [
+        "bioré"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://kbeautyfacts.com/data/",
+      "license": "CC BY 4.0",
+      "scope": "ingredient regulatory reference only; commercial reuse with attribution; not product count",
+      "download": "https://kbeautyfacts.com/data/ingredients.json"
+    },
+    {
+      "url": "https://kbeautymanufacturers.com/data/",
+      "license": "CC BY 4.0 compilation only; upstream terms retained",
+      "scope": "manufacturer and brand reference; no ranking feed; upstream rights review before import"
+    },
+    {
+      "url": "https://thekindestindex.com/data-license",
+      "license": "ODbL 1.0",
+      "scope": "derived OBF catalogue; deduplicate against existing; images excluded"
+    }
+  ]
+}
