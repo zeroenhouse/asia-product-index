@@ -28,3 +28,15 @@ CAND oya26 body-wash 바이오가 등드름 바디워시,whole product,米国の
 CAND oya26 hair-styling 나르카 코어 리빌드 헤어 마스카라,whole product,受賞名が種類（Hard Fix/Hype Fit）を特定しておらず、どちらを登録するか決められない,2026-12-14 Glowpick・YesStyle
 CAND oya26 mens 아이디얼 포 맨 퍼펙트 올인원,whole product,米国の販売ページが見つからない,2026-12-14 YesStyle（Chrome）
 CAND oya26 out-of-scope fragrance/health/food/patch/oral/razor/lashes,whole product,化粧品ではない、または日本・韓国のブランドではない（スナッグル・オーソモル・ジレットなど）,2026-12-14 -
+CAND glowpick2026 moisturizing-cream belif Aqua Bomb Frozen Cream,whole product,"price conflict: Glowpick 33,000 vs unpa 32,000 (50ml)",Glowpick/unpa/YesStyle pid.1136606399 2026-12-15
+CAND glowpick2026 sleeping-mask belif Super Knights Multi Vitamin Mask,whole product,"price conflict: Glowpick 40,000 vs unpa 39,000 (75ml)",Glowpick/unpa/YesStyle pid.1129394340 2026-12-15
+CAND glowpick2026 eye-cream AHC Pro Shot Colla-Juvenation Eye Cream For Face,whole product,"price conflict: Glowpick 31,000 vs unpa 38,000 (30ml)",Glowpick/unpa/YesStyle pid.1137745609 2026-12-15
+CAND glowpick2026 wrapping-mask medicube Collagen Night Wrapping Mask,whole product,"price conflict: Glowpick 37,900 vs unpa 25,000 (75ml); US shipping not yet checked",Glowpick/unpa 2026-12-15
+CAND glowpick2026 moisturizing-shampoo BEYOND Argan Therapy Repairing Shampoo,whole product,"price conflict: Glowpick 34,000 vs unpa 33,000 (500ml)",Glowpick/unpa 2026-12-15
+CAND glowpick2026 lash-serum COSNORI Eyelash Tinting Serum,whole product,"price conflict: Glowpick 22,000 vs unpa 16,000 (9g)",Glowpick/unpa/YesStyle pid.1128718698 2026-12-15
+CAND glowpick2026 cream-toner TONYMOLY Wonder Ceramide Mochi Toner,whole product,"price conflict: Glowpick 18,000 vs unpa 19,800 (500ml)",Glowpick/unpa/YesStyle pid.1064101663 2026-12-15
+CAND glowpick2026 watery-toner TONYMOLY Green Tea Moisturizing Toner,whole product,"YesStyle search returned only the mist, no toner page",Glowpick/YesStyle 2026-12-15
+CAND glowpick2026 anti-aging-cream Sulwhasoo Concentrated Ginseng Rejuvenating Cream,whole product,YesStyle search returned only an eye cream sachet,YesStyle 2026-12-15
+CAND glowpick2026 pore-primer Bonamedusa Orange Skin Delete Original,whole product,no YesStyle result,YesStyle 2026-12-15
+CAND glowpick2026 hair-mascara narka Core Rebuild Hard Fix Hair Mascara,whole product,YesStyle shows other narka hair mascaras only,YesStyle 2026-12-15
+"CAND glowpick2026 rest (sun cream AHC, MEDIHEAL Teatree mask, Cell Fusion C cooling mask, Torhop, MERZY, colorgram, BBIA, peripera, CLIO, ETUDE x3, JAVIN x2, HERA, BOM, b. by banila, LANEIGE, TOCOBO x2, AROMATICA, laundryou, MOEV, espoir brow pencil, ABOUT TONE x2, I'M MEME, TFS BB)",whole product,YesStyle US check blocked by Cloudflare bot check on 2026-12-15; Glowpick/unpa prices already read,Glowpick/unpa 2026-12-15

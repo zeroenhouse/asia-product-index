@@ -305,3 +305,12 @@
 - KR-078・080・081・083 は韓国ブランドだが根拠が@cosme（日本）の年間1位。CLAUDE.mdの基準（2025・2026年の受賞）の範囲内として維持
 - 公開ページ確認（Chrome）：トップ137品、/p/jp-097・/p/jp-090（Not sold in US 表示）を確認
 - 件数：日本73・韓国64、合計137（全項目確認済み133：日本69・韓国64）。CAND（未登録の受賞候補）24行
+
+### 2026-12-15 GLOWPICK Awards 2026 の部門1位を登録
+- 一覧：Glowpick公式（/awards/v2/38）の埋め込みJSONから rankLabel=1 の商品と部門名をChromeで抽出。英語の部門名は YesStyle ブログ（data/awards/glowpick_awards_2026.tsv）。総合大賞は1位（TWO SLASH FOUR）だけ採用し、2〜10位は部門1位ではないので除外
+- 価格：Glowpick商品ページの price・volume と unpa（search→/products/ の og:description「용량・가격」）を照合。食い違い7品は CAND に保留
+- 米国：YesStyle の list.html 検索→tcuc.USD/coc.US で米国発送を確認
+- 登録：KR-085〜109（25品）。LAGOM、Dr.G、Anua クレンジングオイル、THE FACE SHOP 미감수 폼、ROUND LAB 自作パッド、innisfree、Re:dence、ZEROID、COSNORI エマルジョン、NOMADIA 2品、TWO SLASH FOUR、narka シャンプー、MENOKIN、mixsoon 2品、CKD 2品、fwee、The Saem、espoir フィクサー、ISOI、WELLAGE、ongredients、TONYMOLY ショッキングリップ
+- 監査（別エージェント2回、KR-085〜094）：価格・受賞は検索本文が出ず確認不可（ClaudeがChromeでGlowpick・unpaを読んだ値）。指摘への判断：KR-088 の150mlは米国版、韓国の定価はGlowpick・unpaとも160ml・13,000원なので維持。KR-090・088 の韓国語名はGlowpickの表記どおり。KR-094 の英語名は YesStyle の表記「Gold Jojoba」（米国販売ページ優先の規則）。KR-085・091 のpidは tcuc ページのタイトルで確認済み
+- 制限：YesStyle が途中から Cloudflare のボット確認（チェックボックス）を出し、以降の米国発送確認が止まった。チェックは代わりに押せない。KR-102〜104（fwee・The Saem・espoir）の米国発送表示と、KR-095〜109 の監査が残り
+- 次：YesStyleのボット確認が解けたら、KR-102〜104の tcuc 確認と CAND「glowpick2026 rest」の米国確認→登録
