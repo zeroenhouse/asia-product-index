@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-16",
+  "input": "data/external-odbl/verification-evidence-v60.json",
+  "input_sha": "66d24c937c88a79ff0e53e921e030a567e4aa85a",
+  "license": "ODbL-1.0",
+  "attribution": "Open Beauty Facts and its contributors; via CompoAtlas",
+  "counts": {
+    "rows": 24,
+    "unique_gtin": 24,
+    "valid_gtin": 24,
+    "eligible": 0,
+    "partial": 11
+  },
+  "invalid_gtin": [],
+  "queue": [
+    {
+      "gtin14": "04582469490807",
+      "brand": [
+        "maro"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 1
+    },
+    {
+      "gtin14": "08809504741653",
+      "brand": [
+        "torriden"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 1
+    },
+    {
+      "gtin14": "08809576261592",
+      "brand": [
+        "skin1004"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 1
+    },
+    {
+      "gtin14": "08809625246082",
+      "brand": [
+        "romnd"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": "romnd-glasting-melting-balm-original",
+      "priority": 1
+    },
+    {
+      "gtin14": "08809625246099",
+      "brand": [
+        "romnd"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": "romnd-glasting-melting-balm-original",
+      "priority": 1
+    },
+    {
+      "gtin14": "08809625246105",
+      "brand": [
+        "romnd"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": "romnd-glasting-melting-balm-original",
+      "priority": 1
+    },
+    {
+      "gtin14": "08809625246129",
+      "brand": [
+        "romnd"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": "romnd-glasting-melting-balm-original",
+      "priority": 1
+    },
+    {
+      "gtin14": "08809625246143",
+      "brand": [
+        "romnd"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": "romnd-glasting-melting-balm-original",
+      "priority": 1
+    },
+    {
+      "gtin14": "08809657116544",
+      "brand": [
+        "roundlab"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 1
+    },
+    {
+      "gtin14": "08809738316146",
+      "brand": [
+        "beautyofjoseon"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 1
+    },
+    {
+      "gtin14": "08809925136649",
+      "brand": [
+        "laneige"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 1
+    },
+    {
+      "gtin14": "05017634237080",
+      "brand": [
+        "biore"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "05017634247843",
+      "brand": [
+        "biore"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "05017634256739",
+      "brand": [
+        "biore"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08809437396593",
+      "brand": [
+        "romnd"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08809625244002",
+      "brand": [
+        "romnd"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08809803520331",
+      "brand": [
+        "ryo"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08809936740262",
+      "brand": [
+        "mediheal"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08809936741061",
+      "brand": [
+        "mediheal"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08809936741092",
+      "brand": [
+        "mediheal"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08809936743973",
+      "brand": [
+        "mediheal"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08809936744031",
+      "brand": [
+        "mediheal"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08934681907568",
+      "brand": [
+        "bioré"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    },
+    {
+      "gtin14": "08934681907650",
+      "brand": [
+        "bioré"
+      ],
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "family_id": null,
+      "priority": 2
+    }
+  ],
+  "notes": "Internal verification queue; no publication approval or new product claims."
+}
