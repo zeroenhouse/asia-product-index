@@ -1,0 +1,865 @@
+{
+  "version": 56,
+  "date": "2026-12-15",
+  "license": "ODbL-1.0",
+  "attribution": "Open Beauty Facts and its contributors; via CompoAtlas",
+  "source_urls": [
+    "https://openbeautyfacts.org",
+    "https://compoatlas.com/en/data"
+  ],
+  "input": "data/external-odbl/verification-evidence-v55.json",
+  "rows": [
+    {
+      "gtin14": "04582469490807",
+      "brands": [
+        "maro"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "JP",
+        "url": "https://store.naturelab.co.jp/pages/brand-list",
+        "status": "origin_supported",
+        "scope": "brand owner context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "05017634237080",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "JP",
+        "url": "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/",
+        "urls": [
+          "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "05017634247843",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "JP",
+        "url": "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/",
+        "urls": [
+          "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "05017634256739",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "JP",
+        "url": "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/",
+        "urls": [
+          "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809437396593",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.ifamily.co.kr/company/romand_eng",
+        "urls": [
+          "https://www.ifamily.co.kr/company/romand_eng",
+          "https://en.romand.co.kr/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809504741653",
+      "brands": [
+        "torriden"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "url": "https://maruman.co.jp/news/info_2026_0824.html",
+        "status": "origin_supported",
+        "country": "KR",
+        "scope": "brand only; distributor explicitly identifies Korean origin"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809576261592",
+      "brands": [
+        "skin1004"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "url": "https://develop.goodai-global.co.jp/brand",
+        "status": "origin_supported",
+        "country": "KR",
+        "scope": "brand group identifies K-beauty portfolio"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625244002",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.ifamily.co.kr/company/romand_eng",
+        "urls": [
+          "https://www.ifamily.co.kr/company/romand_eng",
+          "https://en.romand.co.kr/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246082",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.ifamily.co.kr/company/romand_eng",
+        "urls": [
+          "https://www.ifamily.co.kr/company/romand_eng",
+          "https://en.romand.co.kr/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246099",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.ifamily.co.kr/company/romand_eng",
+        "urls": [
+          "https://www.ifamily.co.kr/company/romand_eng",
+          "https://en.romand.co.kr/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246105",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.ifamily.co.kr/company/romand_eng",
+        "urls": [
+          "https://www.ifamily.co.kr/company/romand_eng",
+          "https://en.romand.co.kr/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246129",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.ifamily.co.kr/company/romand_eng",
+        "urls": [
+          "https://www.ifamily.co.kr/company/romand_eng",
+          "https://en.romand.co.kr/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809625246143",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.ifamily.co.kr/company/romand_eng",
+        "urls": [
+          "https://www.ifamily.co.kr/company/romand_eng",
+          "https://en.romand.co.kr/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809657116544",
+      "brands": [
+        "roundlab"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "status": "origin_supported",
+        "url": "https://roundlab.co.kr/",
+        "urls": [
+          "https://roundlab.co.kr/",
+          "https://www.yesstyle.com/en/round-lab/list.html/bpt.299_bid.323239?bcc=15544&pn=1"
+        ],
+        "scope": "Korean official storefront and authorized retailer explicitly identifying Korean brand; not SKU identity or manufacturing origin",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809738316146",
+      "brands": [
+        "beautyofjoseon"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "url": "https://develop.goodai-global.co.jp/brand",
+        "status": "origin_supported",
+        "country": "KR",
+        "scope": "brand group identifies K-beauty portfolio"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809803520331",
+      "brands": [
+        "ryo"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.apgroup.com/jp/ja/commitments/sustainability/sustainability-reports/__icsFiles/afieldfile/2022/10/26/2021_AMOREPACIFIC.pdf#page=7",
+        "status": "origin_supported",
+        "scope": "brand owner context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809925136649",
+      "brands": [
+        "laneige"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://www.apgroup.com/int/en/about-us/amorepacific/our-history/our-history.html",
+        "urls": [
+          "https://www.apgroup.com/int/en/about-us/amorepacific/our-history/our-history.html"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936740262",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://m.mediheal.jp/brand.html",
+        "status": "origin_supported",
+        "scope": "brand owner context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936741061",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://m.mediheal.jp/brand.html",
+        "status": "origin_supported",
+        "scope": "brand owner context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936741092",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://m.mediheal.jp/brand.html",
+        "status": "origin_supported",
+        "scope": "brand owner context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936743973",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://m.mediheal.jp/brand.html",
+        "status": "origin_supported",
+        "scope": "brand owner context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08809936744031",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "KR",
+        "url": "https://m.mediheal.jp/brand.html",
+        "status": "origin_supported",
+        "scope": "brand owner context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08934681907568",
+      "brands": [
+        "bioré"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "JP",
+        "url": "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/",
+        "urls": [
+          "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    },
+    {
+      "gtin14": "08934681907650",
+      "brands": [
+        "bioré"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false,
+      "required": [
+        "brand_origin_evidence",
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ],
+      "brand_evidence": {
+        "country": "JP",
+        "url": "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/",
+        "urls": [
+          "https://www.kao.com/global/en/newsroom/news/release/2026/20260319-001/"
+        ],
+        "status": "origin_supported",
+        "scope": "brand owner and origin context only; not SKU or manufacture country",
+        "checked_date": "2026-12-15"
+      },
+      "remaining": [
+        "official_product_identity",
+        "local_price",
+        "us_retailer",
+        "trend_evidence",
+        "review_evidence",
+        "rights_review"
+      ]
+    }
+  ],
+  "summary": {
+    "rows": 24,
+    "brand_evidence_added": 1,
+    "brand_evidence_total": 24,
+    "public_eligible": 0
+  },
+  "new_source": {
+    "url": "https://incidb.dataengineered.io/",
+    "status": "excluded paid delivery; OBF-derived, not independent",
+    "license": "ODbL product data; CosIng attribution; no purchase"
+  },
+  "notes": "Brand evidence does not establish SKU identity, manufacture country, price or review. No promotion.",
+  "input_blob": "a65a2d8fccdbc6ae042878893e006fb9cbea5775"
+}
