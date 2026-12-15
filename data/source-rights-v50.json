@@ -1,0 +1,55 @@
+{
+  "version": 50,
+  "date": "2026-12-15",
+  "previous": "data/external-odbl/verification-queue-v49.json",
+  "sources": [
+    {
+      "name": "K-Beauty Answers",
+      "url": "https://kbeautyanswers.com/dataset/",
+      "license": "CC BY 4.0 editorial only",
+      "allowed": [
+        "editorial reuse with attribution"
+      ],
+      "blocked": [
+        "bulk product metadata",
+        "seller images",
+        "prices until upstream permission"
+      ],
+      "api": "https://kbeautyanswers.com/api/products.json",
+      "status": "endpoint retrieval failed; no import"
+    },
+    {
+      "name": "K-Beauty Manufacturers",
+      "url": "https://kbeautymanufacturers.com/data/",
+      "license": "CC BY 4.0 compilation only",
+      "published_rows": {
+        "manufacturers": 4144,
+        "buyer_facts": 556,
+        "olive_young_maker_labels": 745
+      },
+      "status": "upstream rights review required before importing product rows",
+      "ranking": "not published"
+    },
+    {
+      "name": "K-Beauty Facts",
+      "url": "https://kbeautyfacts.com/data/",
+      "license": "CC BY 4.0",
+      "endpoint": "https://kbeautyfacts.com/data/ingredients.json",
+      "scope": "regulatory reference, separate from products",
+      "status": "download pending"
+    },
+    {
+      "name": "KBeauty Verified",
+      "url": "https://kbeautyverified.com/developers",
+      "status": "excluded",
+      "reason": "free tier noncommercial; bulk redistribution and AI training prohibited under standard plans"
+    }
+  ],
+  "policy": {
+    "commercial": "field-specific",
+    "redistribution": "preserve upstream rights",
+    "ai": "no seller metadata without permission",
+    "sale": "nonexclusive licensed data only",
+    "product_count_added": 0
+  }
+}
