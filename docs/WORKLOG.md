@@ -322,3 +322,4 @@
 - 保留に追加：ETUDE 3品（YesStyleのページがトップへ飛ぶ）、colorgram・Cell Fusion C・MEDIHEAL・AHC 日焼け止め・laundryou（YesStyleに出ない）
 - 規則：YesStyleが短時間に続けて fetch するとCloudflareのボット確認を出す。間隔は1.5秒以上あける。ボット確認のチェックはClaudeが押さない（山田さんに頼む）
 - 次：Glowpick受賞ページで、YesStyleブログに載っていない部門の1位（Glowpick公式JSONの rankLabel=1、約100部門）を当たる
+- 監査（別エージェント、KR-110〜129）：価格・受賞は確認不可。pidの指摘（KR-113・117・122・126・128）はChromeのtcucでタイトル・米国発送を確認済みなので維持。KR-124 の4g（Stylevana）は米国向け表記、韓国はGlowpick・unpaとも5g。KR-127 は指摘を受けてunpaを開き直し、fmgt現行は20g・14,500원でGlowpickの50g・29,000원と食い違う→価格を unverified にして holds に記録
