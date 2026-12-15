@@ -1,0 +1,27 @@
+name: APIX regulatory import
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    if: github.ref == 'refs/heads/apix-open-data-v10'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/import_kbeautyfacts_v51.py
+      - run: |
+          python3 - <<'PY'
+          import json, pathlib, hashlib
+          p=pathlib.Path('data/external-ccby/kbeautyfacts')
+          m=json.loads((p/'manifest.json').read_text())
+          for name,meta in m['files'].items():
+              assert hashlib.sha256((p/(name+'.json')).read_bytes()).hexdigest()==meta['sha256']
+          print(m)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: apix-regulatory-reference
+          path: data/external-ccby/kbeautyfacts/
+          retention-days: 3
