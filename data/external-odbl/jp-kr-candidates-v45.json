@@ -1,0 +1,1281 @@
+{
+  "conflicting_gtins": [],
+  "rejected_rows": 154630,
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Open Beauty Facts and its contributors; via CompoAtlas",
+  "source": "https://compoatlas.com/donnees/cosmetiques-produits.csv",
+  "sha256": "31aecb25695f72c8b20492fdb5ab2f030820de0b47721c778f390478827f1b9e",
+  "modifications": "GTIN normalization, field selection, duplicate and conflict filtering; exact normalized brand seed matching; expanded exact brand matching, isolated explicit NYX/Laneige mismatch; v45 corporate portfolio and IR exact alias matching",
+  "publication_status": "quarantine_pending_origin_review",
+  "parent_blob": "fcb50fac064ded54a19c2d56c65ff6bbcf1518dc",
+  "brand_evidence": [
+    "https://corp.shiseido.com/jp/brands/",
+    "https://www.jetro.go.jp/ext_images/_Reports/02/2016/0d50ec97763a76a8/shanhai_cosme_report_201603.pdf",
+    "https://www.shiseido.co.jp/wp/brand/index.html"
+  ],
+  "counts": {
+    "JP": 31,
+    "KR": 60
+  },
+  "records": [
+    {
+      "gtin14": "00689551299240",
+      "name": "Complete Cleansing Microfoam",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00689551708537",
+      "name": "Clarifying Cleansing Foam",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00695637151555",
+      "name": "Egg White Perfect Pore Cleansing Foam",
+      "brand": "skinfood",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "00729238102057",
+      "name": "Bénéfiance NutriPerfect - Lotion Adoucissante Pro-reconstituante",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00729238119895",
+      "name": "Perfect Cleansing Oil",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00729238125551",
+      "name": "Lait Réparateur Intensif Après Soleil",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00729238139237",
+      "name": "Future Solution LX Sérum Intensif Contours Fermeté Shiseido",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00730852167094",
+      "name": "Pureness Gel-Crème hydratant Shiseido",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00768614126119",
+      "name": "Lait Bronzant SPF 6",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00768614138129",
+      "name": "Benefiance mousse nettoyante confort absolu",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00768614191100",
+      "name": "Benefiance NutriPerfect Crème de Jour SPF15 Shiseido",
+      "brand": "shiseido",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "00803954313772",
+      "name": "Rice Water Bright Vegan Cleansing Facial Wipes",
+      "brand": "THE FACE SHOP",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "03474630699533",
+      "name": "Wonder Worker",
+      "brand": "Shu Uemura",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "04511413519479",
+      "name": "Face Wash Powder",
+      "brand": "DHC",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "04931449438191",
+      "name": "Skin fragrance gel 01 Morning Dew Garden",
+      "brand": "IPSA",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP"
+    },
+    {
+      "gtin14": "08800283676761",
+      "name": "First care activating serum VI",
+      "brand": "Sulwhasoo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08800307373157",
+      "name": "Anua Azelaic Acid Cica skin soothing moisturizer",
+      "brand": "Anua",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08800307377391",
+      "name": "Eternal Honmoon Brightening Collagen Mask",
+      "brand": "Anua",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08800335738904",
+      "name": "Honey Face Mask",
+      "brand": "THE FACE SHOP",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08800366244511",
+      "name": "Zero Pore Pad",
+      "brand": "Medicube",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08806182591532",
+      "name": "Smooth Foot Peel",
+      "brand": "The Face shop",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809153100634",
+      "name": "Black sugar mask wash off",
+      "brand": "skin-food",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809327940059",
+      "name": "Egg White Pore Foam",
+      "brand": "skinfood",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809380649814",
+      "name": "Dermaclear micro farm",
+      "brand": "Dr.Jart+",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809427864293",
+      "name": "Black Sugar Perfect Cleansing Oil",
+      "brand": "skinfood",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809437396593",
+      "name": "rom&nd Juicy Lasting Tint - Child Like",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809504741653",
+      "name": "torriden dive in serum",
+      "brand": "torriden",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809576261592",
+      "name": "centella sun cream",
+      "brand": "Skin1004",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809581454804",
+      "name": "Masca de față orez MISSHA",
+      "brand": "missha",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809598453661",
+      "name": "salicylic acid daily gentle cleanser",
+      "brand": "cosrx",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625243135",
+      "name": "rom&nd Han All Fix Maskara L01 Long Black",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625244002",
+      "name": "rom&nd Zero Sun Clean SPF50+ PA++++ Güneş Kremi 01 Fresh",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246082",
+      "name": "rom&nd Glasting Melting Balm - 01 Coco Nude",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246099",
+      "name": "rom&nd Glasting Melting Balm - 02 Lovey Pink",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246105",
+      "name": "rom&nd Glasting Melting Balm - 03 Sorbet Balm",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246129",
+      "name": "rom&nd Glasting Melting Balm - 05 Nougat Sand",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625246143",
+      "name": "rom&nd Glasting Melting Balm - 07 Mauve Whip",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625247997",
+      "name": "rom&nd Glasting Water Tint Renkli Dudak Parlatıcısı 17 Woody Sunset",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809625248826",
+      "name": "rom&nd Glasting Color Gloss Dudak Parlatıcısı 04 Grapy Way",
+      "brand": "rom&nd",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809632523879",
+      "name": "Lemon Moisture Hand Cream",
+      "brand": "THE FACE SHOP",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809640734342",
+      "name": "Peach 77 niacin conditioning milk",
+      "brand": "Anua",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809640737190",
+      "name": "Azelaic Acid 10+ Hyaluron",
+      "brand": "Anua",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809643053273",
+      "name": "Laneige Lip sleeping mask",
+      "brand": "laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809657116544",
+      "name": "Round Lab Birch Juice Cleanser",
+      "brand": "Round Lab",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809738316146",
+      "name": "Beauty of Joseon Revive Eye Serum",
+      "brand": "Beauty of Joseon",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809747963775",
+      "name": "Cucumber Water Essence",
+      "brand": "Missha",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809782551814",
+      "name": "Round Lab Birch Juice Moisturizing Sun Cream SPF50+ PA++++ 50ml",
+      "brand": "Round Lab",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809784603016",
+      "name": "Torriden DIVE In Multi Pad",
+      "brand": "Torriden",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809803573733",
+      "name": "Water Bank Cream Moisturizer",
+      "brand": "Laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809843673431",
+      "name": "Innisfree Green Tea Balancing Skin Toner",
+      "brand": "innisfree",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809844997604",
+      "name": "Skin Barrier Moisturizing Milky Lotion",
+      "brand": "dr-jart",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809913830450",
+      "name": "Madagascar Centella Hyalu-Cica Water-Fit Sun Serum SPF 50+",
+      "brand": "SKIN1004",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809925134126",
+      "name": "Lip Glowy Balm Mango",
+      "brand": "Laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809925136649",
+      "name": "Water Bank Hyaluronique Bleu",
+      "brand": "laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809925175303",
+      "name": "Concentrated Ginseng Rejuvenating Cream",
+      "brand": "sulwhasoo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809925175372",
+      "name": "Concentrated Ginseng Rejuvenating Cream Rich",
+      "brand": "sulwhasoo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936740262",
+      "name": "Derma Synergy Wrapping Mask Blemish",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936741061",
+      "name": "Seems Synergy Wrapping Mask Calming",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936741092",
+      "name": "Derma Synergy Wrapping Mask",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936743973",
+      "name": "Tester Essentian Mask Calming Moisture",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936744031",
+      "name": "Vitamin C Essential Mask Clear Toning",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936747469",
+      "name": "Vitamin C Bright Toning Pad",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809936748510",
+      "name": "Collagen Capsule Patch Vitamin C Firm Brightening X",
+      "brand": "Mediheal",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "08809968136361",
+      "name": "Green Plum Refreshing Toner AHA + BHA Set",
+      "brand": "Beauty of Joseon",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    },
+    {
+      "gtin14": "00761571362200",
+      "name": "Natural Perfection Double Shield Sun Stick 50+ SPF PA++++",
+      "brand": "ahc",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15"
+    },
+    {
+      "gtin14": "00785923017518",
+      "name": "Foaming Facial Wash",
+      "brand": "curel",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "04582469490807",
+      "name": "Deo Scalp Medicated Shampoo",
+      "brand": "maro",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36"
+    },
+    {
+      "gtin14": "04901301269348",
+      "name": "Foaming Facial Wash",
+      "brand": "curel",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "04901301405340",
+      "name": "Curèl Intensive Moisturizer",
+      "brand": "curel",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "04901301464545",
+      "name": "Men’s body sheets Extreme Cool",
+      "brand": "Bioré",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "04973167079850",
+      "name": "Beauty Clear Gold Powder Wash",
+      "brand": "suisai",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "05017634237080",
+      "name": "1-Minute-Thermomaske Aktivkohle!",
+      "brand": "biore",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "05017634238483",
+      "name": "Gel nettoyant en profondeur au charbon",
+      "brand": "biore",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "05017634247843",
+      "name": "Anti-boutons",
+      "brand": "biore",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "05017634256739",
+      "name": "Sebum Control Masque purifiant charbon végétal façon crème fouettée",
+      "brand": "biore",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "05017634283551",
+      "name": "Gel nettoyant doux",
+      "brand": "biore",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "05017634293277",
+      "name": "Spot Control Mousse nettoyante",
+      "brand": "biore",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "05017636643612",
+      "name": "Anti-Pickel Klärendes Waschgel",
+      "brand": "biore",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "06917246006502",
+      "name": "Goku Jyun Hydrating Lotion Rich",
+      "brand": "Hada Labo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36"
+    },
+    {
+      "gtin14": "06917246013326",
+      "name": "Deep Clean & Blemish Control Face Wash",
+      "brand": "Hada Labo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36"
+    },
+    {
+      "gtin14": "08806173450350",
+      "name": "Soothing & Moisture Aloe Vera 92% Soothing Gel",
+      "brand": "nature-republic",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence": "https://www.jetro.go.jp/ext_images/_Reports/02/2016/0d50ec97763a76a8/shanhai_cosme_report_201603.pdf#page=177"
+    },
+    {
+      "gtin14": "08806173478873",
+      "name": "Vitapair C Mask Sheet",
+      "brand": "nature-republic",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence": "https://www.jetro.go.jp/ext_images/_Reports/02/2016/0d50ec97763a76a8/shanhai_cosme_report_201603.pdf#page=177"
+    },
+    {
+      "gtin14": "08934681907568",
+      "name": "Aqua Rich Watery Essence SPF50+ PA++++",
+      "brand": "Bioré",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "08934681907650",
+      "name": "Aqua Rich Mild Watery Essence SPF50+ PA++++",
+      "brand": "Bioré",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "08992727003858",
+      "name": "Biore guard antibacterial body foam",
+      "brand": "biore",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "JP",
+      "brand_evidence": "https://www.kao.com/global/en/brands/"
+    },
+    {
+      "gtin14": "08809668022940",
+      "name": "Etude Dear Darling Water Tint 02 Cherry",
+      "brand": "Etude",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence_url": "https://prd-en-int.apgroup.com/int/en/news/brand/brand.html"
+    },
+    {
+      "gtin14": "08809803520331",
+      "name": "Ryo beautiful aging Scalp & Hair Pack Hair Loss Care",
+      "brand": "Ryo",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence_url": "https://prd-en-int.apgroup.com/int/en/news/brand/brand.html"
+    },
+    {
+      "gtin14": "08809803548496",
+      "name": "Perfect Serum Shampoo",
+      "brand": "Mise en Scène",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence_url": "https://prd-en-int.apgroup.com/int/en/news/brand/brand.html"
+    },
+    {
+      "gtin14": "08809820705384",
+      "name": "Etude Cloud Filter Cushion Fondöten 21 Ivory + Yedekli",
+      "brand": "Etude",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence_url": "https://prd-en-int.apgroup.com/int/en/news/brand/brand.html"
+    },
+    {
+      "gtin14": "08809925134911",
+      "name": "Ceramide ato concentrate cream",
+      "brand": "Illiyoon",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence_url": "https://prd-en-int.apgroup.com/int/en/news/brand/brand.html"
+    },
+    {
+      "gtin14": "08809925193406",
+      "name": "Ceramide Ato Gentle Skin Toner",
+      "brand": "Illiyoon",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR",
+      "brand_evidence_url": "https://prd-en-int.apgroup.com/int/en/news/brand/brand.html"
+    }
+  ],
+  "prior_candidate_blob": "e1ad23f747508a85088561eb446dd7ef038b21f0",
+  "brand_seed_additions": [
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Biore"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Biore UV"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Mens Biore"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Biore u"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Blaune"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Cape"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Essential"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "ines"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Liese"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "melt"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "merit"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Segreta"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "The Answer"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "ALBLANC"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "athletia"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "est"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Kanebo"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Lunasol"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "RMK"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Sensai"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "SUQQU"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Allie"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Curel"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "freeplus"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Kate"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Sofina iP"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "Primavista"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.kao.com/global/en/brands/",
+      "brand": "suisai"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Elixir"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Maquillage"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Benefique"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "HAKU"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Prior"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Cle de Peau Beaute"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Revital"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "d program"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Aqualabel"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Integrate"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Gracy"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Majolica Majorca"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Anessa"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Baum"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "Inoui"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "IHADA"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.shiseido.co.jp/wp/brand/index.html",
+      "brand": "The Ginza"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "24h Cosme"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Chifure"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Clayge"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Clear Turn"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Dolly Wink"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Dr.Ci:Labo"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Hada Labo"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Himawari"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Ichikami"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Kose Cosmeport"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Kracie"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Labo Labo"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Lits"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Maikohan"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Maro"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Mellsavon"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Menturm"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Moisture Mild"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Naive"
+    },
+    {
+      "country": "JP",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2020/c5fa6dbdacf93ba8/JTR_Cosme_2020.pdf#page=36",
+      "brand": "Flowfushi"
+    },
+    {
+      "country": "KR",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2016/0d50ec97763a76a8/shanhai_cosme_report_201603.pdf#page=177",
+      "brand": "Charmzone"
+    },
+    {
+      "country": "KR",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2016/0d50ec97763a76a8/shanhai_cosme_report_201603.pdf#page=177",
+      "brand": "Nature Republic"
+    },
+    {
+      "country": "KR",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2016/0d50ec97763a76a8/shanhai_cosme_report_201603.pdf#page=177",
+      "brand": "Mamonde"
+    },
+    {
+      "country": "KR",
+      "url": "https://www.jetro.go.jp/ext_images/_Reports/02/2016/0d50ec97763a76a8/shanhai_cosme_report_201603.pdf#page=177",
+      "brand": "Whoo"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "CNP Laboratory"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "Clio"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "AHC"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "Jung Saem Mool"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "Amuse"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "Dr.G"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "d'Alba"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "rom&nd"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "Round Lab"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "Donginbi"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "Dr.Jart+"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "Kahi"
+    },
+    {
+      "country": "KR",
+      "url": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+      "brand": "VT Cosmetics"
+    }
+  ],
+  "quarantined_conflicts": [
+    {
+      "gtin14": "00800897233938",
+      "name": "NYX Professional Makeup 03 My Supermodel Fat Oil Lip Drip Lipolie",
+      "brand": "laneige",
+      "brand_origin": null,
+      "verification": "unverified_brand_match",
+      "origin_candidate": "KR"
+    }
+  ],
+  "audit": {
+    "input": 27726,
+    "added": {
+      "JP": 18,
+      "KR": 3
+    },
+    "prior": 65,
+    "excluded": 1,
+    "unique_gtins": 85
+  },
+  "v45": {
+    "checked_date": "2026-12-15",
+    "source_blob": "e3d5255b1268becb6294fb0c874ffb2901d0202b",
+    "alias_keys": 44,
+    "added": 6,
+    "brand_evidence": [
+      {
+        "country": "KR",
+        "source": "https://prd-en-int.apgroup.com/int/en/news/brand/brand.html",
+        "aliases": [
+          "HERA",
+          "Primera",
+          "IOPE",
+          "Mamonde",
+          "HANYUL",
+          "espoir",
+          "ETUDE",
+          "ODYSSEY",
+          "BE READY",
+          "HOLITUAL",
+          "AESTURA",
+          "RYO",
+          "Mise-en-Scène",
+          "LABO-H",
+          "AYUNCHE",
+          "AMOS PROFESSIONAL",
+          "Longtake",
+          "ILLIYOON",
+          "HAPPY BATH",
+          "SKIN U",
+          "설화수",
+          "라네즈",
+          "이니스프리",
+          "에스트라",
+          "아이오페",
+          "한율"
+        ]
+      },
+      {
+        "country": "KR",
+        "source": "https://file.alphasquare.co.kr/media/pdfs/company-ir/20250515%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84_2025%EB%85%84_1%EB%B6%84%EA%B8%B0_%EA%B2%BD%EC%98%81%EC%8B%A4%EC%A0%81_%EC%84%A4%EB%AA%85.pdf#page=15",
+        "aliases": [
+          "CNP Laboratory",
+          "CLIO",
+          "CLIO PROFESSIONAL",
+          "JUNG SAEM MOOL",
+          "AMUSE",
+          "Dr.G",
+          "d’Alba",
+          "d’Alba piedmont",
+          "KAHI",
+          "VT COSMETICS",
+          "DONGINBI",
+          "조선미녀"
+        ]
+      },
+      {
+        "country": "KR",
+        "source": "https://files-scs.pstatic.net/2023/11/15/tqAhQvUTy7/%ED%8E%8C%ED%85%8D%EC%BD%94%EB%A6%AC%EC%95%84%20IR%20BOOK_23Y3Q_v1.pdf#page=15",
+        "aliases": [
+          "ETUDE HOUSE",
+          "APRILSKIN",
+          "VIDIVICI",
+          "3CE",
+          "3 CONCEPT EYES",
+          "MODA MODA"
+        ]
+      }
+    ]
+  }
+}
