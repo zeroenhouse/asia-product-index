@@ -1,0 +1,2658 @@
+{
+  "version": 48,
+  "date": "2026-12-15",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Open Beauty Facts and its contributors; via CompoAtlas",
+  "source_urls": [
+    "https://openbeautyfacts.org",
+    "https://compoatlas.com/en/data"
+  ],
+  "input": "data/external-odbl/cross-source-union-v47.json",
+  "input_blob": "4f5a817629b3e3fbab9ee2cf684faed80875e2fe",
+  "method": "NFKC brand normalization, punctuation removal, inherited flags, missing quantity/name/brand checks. Disagreements are review flags, not proof of error.",
+  "summary": {
+    "total": 271,
+    "flag_counts": {
+      "missing_quantity": 103,
+      "known_name_brand_mismatch": 1,
+      "missing_brand": 57
+    },
+    "flagged": 146,
+    "public_eligible": 0
+  },
+  "rows": [
+    {
+      "gtin14": "00689551299240",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00689551708537",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00695637151555",
+      "brands": [
+        "skinfood"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00729238102057",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00729238119895",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00729238125551",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00729238139237",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00730852167094",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00761571362200",
+      "brands": [
+        "ahc"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00768614126119",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00768614138129",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00768614191100",
+      "brands": [
+        "shiseido"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00785923017518",
+      "brands": [
+        "curel"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00800897233938",
+      "brands": [
+        "laneige"
+      ],
+      "flags": [
+        "known_name_brand_mismatch"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00803319416858",
+      "brands": [
+        "laneige"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "00803954313772",
+      "brands": [
+        "thefaceshop"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "03145891200508",
+      "brands": [
+        "chanel"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "03348900539570",
+      "brands": [
+        "christiandior"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "03474630699533",
+      "brands": [
+        "shuuemura"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04511413519479",
+      "brands": [
+        "dhc"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04530107250009",
+      "brands": [
+        "bodyfantasies"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04550668265885",
+      "brands": [
+        "retinol"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04560119229380",
+      "brands": [
+        "diane"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04560401461436",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04562323640104",
+      "brands": [
+        "vanedo"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04580546017268",
+      "brands": [
+        "drvitamin"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04582469490807",
+      "brands": [
+        "maro"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04895186007365",
+      "brands": [
+        "hadalabo"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04897080670461",
+      "brands": [
+        "siviafrancexx仙维娜"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04901301269348",
+      "brands": [
+        "curel"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04901301333384",
+      "brands": [
+        "curel"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04901301405340",
+      "brands": [
+        "curel"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04901301464545",
+      "brands": [
+        "bioré"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04902430333597",
+      "brands": [
+        "proctergamble"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04902430345927",
+      "brands": [
+        "headshouldersxxpg"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04902430856492",
+      "brands": [
+        "headshoulders"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04907532018816",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04908474775881",
+      "brands": [
+        "foxtale"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04931449438191",
+      "brands": [
+        "ipsa"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04954835113908",
+      "brands": [
+        "milbon"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04969527168685",
+      "brands": [
+        "annasui"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04971710378498",
+      "brands": [
+        "decorte"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04973167079850",
+      "brands": [
+        "suisai"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04973167928585",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987072011447",
+      "brands": [
+        "小林製薬"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176038388",
+      "brands": [
+        "headsandshoulders"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176038630",
+      "brands": [
+        "headshoulders"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176073099",
+      "brands": [
+        "headshoulders"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176162168",
+      "brands": [
+        "herbalessences"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176162700",
+      "brands": [
+        "herbalessences"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176172426",
+      "brands": [
+        "gillete"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176174543",
+      "brands": [
+        "headshouldersxxproctergamble"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176174567",
+      "brands": [
+        "headshouldersxxproctergamble"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04987176230751",
+      "brands": [
+        "pg"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04988190016017",
+      "brands": [
+        "saniderm"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "04999929734102",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "05017634237080",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "05017634238483",
+      "brands": [
+        "biore"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "05017634247843",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "05017634256739",
+      "brands": [
+        "biore"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "05017634283551",
+      "brands": [
+        "biore"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "05017634293277",
+      "brands": [
+        "biore"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "05017634297497",
+      "brands": [
+        "bioré"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "05017636643612",
+      "brands": [
+        "biore"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "06902395979012",
+      "brands": [
+        "3ce3concepteyes"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "06902395979098",
+      "brands": [
+        "3ce3concepteyes"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "06917246006502",
+      "brands": [
+        "hadalabo"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "06917246013326",
+      "brands": [
+        "hadalabo"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800256112227",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800256118977",
+      "brands": [
+        "medicube"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800256119066",
+      "brands": [
+        "medicube"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800283676761",
+      "brands": [
+        "sulwhasoo"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800289474873",
+      "brands": [
+        "medicube"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800289474897",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800289474972",
+      "brands": [
+        "medicube"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800289474989",
+      "brands": [
+        "medicube"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800290362572",
+      "brands": [
+        "goodal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800307373157",
+      "brands": [
+        "anua"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800307377391",
+      "brands": [
+        "anua"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800335738904",
+      "brands": [
+        "thefaceshop"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800366244511",
+      "brands": [
+        "medicube"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08800375070033",
+      "brands": [
+        "epii"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08801051478280",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08801055707522",
+      "brands": [
+        "nescafe"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08801619052037",
+      "brands": [
+        "unileverxxvaseline"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08801619052051",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08806133615317",
+      "brands": [
+        "drceuracle"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08806173450350",
+      "brands": [
+        "naturerepublic"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08806173478873",
+      "brands": [
+        "naturerepublic"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08806182509728",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08806182582998",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08806182591532",
+      "brands": [
+        "thefaceshop"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08806358547059",
+      "brands": [
+        "tonymoly"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809093097100",
+      "brands": [
+        "mielle"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809109680913",
+      "brands": [
+        "glamfox"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809115025937",
+      "brands": [
+        "klairs"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809153100634",
+      "brands": [
+        "skinfood"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809238963031",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809255780376",
+      "brands": [
+        "erborian"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809301767566",
+      "brands": [
+        "ariul"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809302966760",
+      "brands": [
+        "glossyblossom"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809302966784",
+      "brands": [
+        "glossyblossom"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809302966791",
+      "brands": [
+        "glossyblossom"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809327940059",
+      "brands": [
+        "skinfood"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809328326098",
+      "brands": [
+        "kocostar"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809348600734",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809375145598",
+      "brands": [
+        "thinknature"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809380649814",
+      "brands": [
+        "drjart"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809381448577",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809389032150",
+      "brands": [
+        "beauugreen"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809414192170",
+      "brands": [
+        "bergamo"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809416470184",
+      "brands": [
+        "cosrx"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809416471655",
+      "brands": [
+        "cosrx"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809427864293",
+      "brands": [
+        "skinfood"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809429951502",
+      "brands": [
+        "9wishes"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809437396593",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809437399990",
+      "brands": [
+        "3ce3concepteyes"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809440684403",
+      "brands": [
+        "purekorean"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809440684410",
+      "brands": [
+        "purekorean"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809440684434",
+      "brands": [
+        "purekorean"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809440686490",
+      "brands": [
+        "purekorean"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809447251363",
+      "brands": [
+        "dralthea"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809447251394",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809454980133",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809472905712",
+      "brands": [
+        "atomy"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809483319935",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809486680087",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809504741653",
+      "brands": [
+        "torriden"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809505032101",
+      "brands": [
+        "samu"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809505542204",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809525246014",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809532221523",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809532221707",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809536452343",
+      "brands": [
+        "glossyblossom"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809563065448",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809563100316",
+      "brands": [
+        "puritoseoul"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809563103430",
+      "brands": [
+        "puritoseoul"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809576260601",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809576261059",
+      "brands": [
+        "skin1004"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809576261226",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809576261387",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809576261592",
+      "brands": [
+        "skin1004"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809576261769",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809581074767",
+      "brands": [
+        "imfrom"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809581454804",
+      "brands": [
+        "missha"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809598453661",
+      "brands": [
+        "cosrx"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809598455399",
+      "brands": [
+        "cosrx"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809598455658",
+      "brands": [
+        "cosrx"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809598456242",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809615058671",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809615058688",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625242732",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625243135",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625244002",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625246082",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625246099",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625246105",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625246129",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625246143",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625247997",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625248826",
+      "brands": [
+        "romnd"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809625870096",
+      "brands": [
+        "hayejin"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809632523879",
+      "brands": [
+        "thefaceshop"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640734342",
+      "brands": [
+        "anua"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640734717",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640734731",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640735622",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640735790",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640736025",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640736148",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640737190",
+      "brands": [
+        "anua"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640738456",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640738616",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809640739019",
+      "brands": [
+        "anua"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809643053273",
+      "brands": [
+        "laneige"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809647110538",
+      "brands": [
+        "dermal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809647390091",
+      "brands": [
+        "somebymi"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809647390114",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809652580982",
+      "brands": [
+        "numbuzin"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653240588",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653241172",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653242759",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653242971",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653243909",
+      "brands": [
+        "neogen"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653244272",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653245491",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653246696",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809653246955",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809655950898",
+      "brands": [
+        "jumiso"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809657114632",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809657114731",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809657114960",
+      "brands": [
+        "beauty"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809657116544",
+      "brands": [
+        "roundlab"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809658121349",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809668022940",
+      "brands": [
+        "etude"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809669504728",
+      "brands": [
+        "unove"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809669507187",
+      "brands": [
+        "drforhair"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809670680961",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809670682033",
+      "brands": [
+        "marymay"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809674690720",
+      "brands": [
+        "anjo"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809674694568",
+      "brands": [
+        "sunx"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809686383559",
+      "brands": [
+        "isntree"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809689376640",
+      "brands": [
+        "eshumi"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809694627232",
+      "brands": [
+        "cmslabincxxcellfusionc"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809728080316",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809728080576",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809729430707",
+      "brands": [
+        "jkosmec"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738316139",
+      "brands": [
+        "beauty"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738316146",
+      "brands": [
+        "beautyofjoseon"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738316412",
+      "brands": [
+        "beauty"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738316993",
+      "brands": [
+        "beauty"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738600214",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738600221",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738600245",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738605714",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809738608364",
+      "brands": [
+        "1025"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809747963775",
+      "brands": [
+        "missha"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809777421788",
+      "brands": [
+        "cathydoll"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809782551814",
+      "brands": [
+        "roundlab"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809783322635",
+      "brands": [
+        "isntree"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809784600404",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809784600831",
+      "brands": [
+        "torriden"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809784601340",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809784603016",
+      "brands": [
+        "torriden"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809803520331",
+      "brands": [
+        "ryo"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809803548496",
+      "brands": [
+        "miseenscène"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809803563079",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809803573733",
+      "brands": [
+        "laneige"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809820705384",
+      "brands": [
+        "etude"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809840602038",
+      "brands": [
+        "odid"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809843673431",
+      "brands": [
+        "innisfree"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809843690308",
+      "brands": [
+        "innisfree"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809844997604",
+      "brands": [
+        "drjart"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809852547600",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809862281235",
+      "brands": [
+        "goodal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809891184583",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809891184613",
+      "brands": [
+        "biodance"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809896482653",
+      "brands": [
+        "losykim"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809913830047",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809913830177",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809913830214",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809913830450",
+      "brands": [
+        "skin1004"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809925134126",
+      "brands": [
+        "laneige"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809925134911",
+      "brands": [
+        "illiyoon"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809925136649",
+      "brands": [
+        "laneige"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809925175303",
+      "brands": [
+        "sulwhasoo"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809925175372",
+      "brands": [
+        "sulwhasoo"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809925193406",
+      "brands": [
+        "illiyoon"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809936740262",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809936741061",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809936741092",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809936743973",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809936744031",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809936745106",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809936747469",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809936748510",
+      "brands": [
+        "mediheal"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809964171243",
+      "brands": [
+        "anaze"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809968130239",
+      "brands": [
+        "beauty"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809968130277",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809968132516",
+      "brands": [],
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809968136361",
+      "brands": [
+        "beautyofjoseon"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "KR",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809970759022",
+      "brands": [
+        "goodal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809970759039",
+      "brands": [
+        "goodal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809970759060",
+      "brands": [
+        "goodal"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809982769828",
+      "brands": [],
+      "flags": [
+        "missing_brand"
+      ],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809982983057",
+      "brands": [
+        "lador"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809990942121",
+      "brands": [
+        "overthemoonglobalcoltdxxtokkionthemoon"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08809990960200",
+      "brands": [
+        "abooba"
+      ],
+      "flags": [],
+      "origin_candidate": null,
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08934681907568",
+      "brands": [
+        "bioré"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08934681907650",
+      "brands": [
+        "bioré"
+      ],
+      "flags": [],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    },
+    {
+      "gtin14": "08992727003858",
+      "brands": [
+        "biore"
+      ],
+      "flags": [
+        "missing_quantity"
+      ],
+      "origin_candidate": "JP",
+      "public_eligible": false
+    }
+  ]
+}
