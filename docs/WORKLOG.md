@@ -323,3 +323,6 @@
 - 規則：YesStyleが短時間に続けて fetch するとCloudflareのボット確認を出す。間隔は1.5秒以上あける。ボット確認のチェックはClaudeが押さない（山田さんに頼む）
 - 次：Glowpick受賞ページで、YesStyleブログに載っていない部門の1位（Glowpick公式JSONの rankLabel=1、約100部門）を当たる
 - 監査（別エージェント、KR-110〜129）：価格・受賞は確認不可。pidの指摘（KR-113・117・122・126・128）はChromeのtcucでタイトル・米国発送を確認済みなので維持。KR-124 の4g（Stylevana）は米国向け表記、韓国はGlowpick・unpaとも5g。KR-127 は指摘を受けてunpaを開き直し、fmgt現行は20g・14,500원でGlowpickの50g・29,000원と食い違う→価格を unverified にして holds に記録
+- YesStyleブログに載っていない公式の部門1位（96件）を当たった：海外ブランド・香水・生理用品・歯みがき等を除いた韓国ブランド約50件をYesStyleで検索し、米国発送のある7品を登録（KR-130〜136：VT PDRNグローアンプル、Anua PDRNミスト、ongredients ミスト、ONE THING ホホバオイル、UNOVE シャンプー・ヘアマスク、ATOPALM パンテノールクリーム）。残りは YesStyle に該当ページなし→CAND 1行にまとめた（Ulta・Amazonなどは未確認）
+- 件数：日本73・韓国116、合計189（全項目確認済み184）
+- 次：CANDの公式のみの受賞品を Amazon・Ulta・Olive Young Global で当たる。日本ブランドのGlowpick受賞（スイサイ、ビフェスタ、キスミー、キャンメイク、ビオレ、キレイキレイ、TSUBAKI）は日本の定価を@cosmeで取って根拠を追記するか検討
