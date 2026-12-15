@@ -68,3 +68,5 @@
 - 別エージェントの監査は WebSearch だけを使うよう指示する（WebFetch は許可待ちで止まる）。WebSearchが本文を返さない日は、価格・順位が「確認不可」になる。その列はClaudeがChromeで元ページから取った値であることを WORKLOG に書く。
 - 別エージェントの監査で価格・順位が「確認不可」になった列は、Claude自身がChromeで元ページ（@cosmeの部門ページ・商品ページ、Olive Young公式、Glowpick・unpa・Kurly、YesStyleのtcucページ）を開き直して全件照合し、結果を WORKLOG に書く（2026-12-14 山田さん指示）。
 - YesStyleの source_url_2 はslug付きの正規URL（/en/<slug>/info.html/pid.N）にする。/en/info.html/pid.N の形は使わない。YesStyleの容量はURLのslugでなく、商品ページの表示（Size・Notice）で確かめる（so naturalはslugが75mlのまま、現行は100ml）。
+- Glowpick Awards は公式 /awards/v2/<回>（2026年＝38）のHTMLに埋め込まれたJSONで読む。`"rankLabel":"1"` の直後の product（idProduct・productTitle）と、その後に出る最初の `"categoryText"` が部門名。総合大賞は1位だけを部門1位として扱う。価格・容量は /products/<id> の price・volume、unpa は /search/result?q=<韓国語名> → /products/<id> の og:description「용량・가격」で照合
+- YesStyle への fetch は1.5秒以上あける。Cloudflareのボット確認が出たら、Claudeはチェックを押さず山田さんに頼む（2026-12-15）

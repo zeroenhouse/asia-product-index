@@ -314,3 +314,11 @@
 - 監査（別エージェント2回、KR-085〜094）：価格・受賞は検索本文が出ず確認不可（ClaudeがChromeでGlowpick・unpaを読んだ値）。指摘への判断：KR-088 の150mlは米国版、韓国の定価はGlowpick・unpaとも160ml・13,000원なので維持。KR-090・088 の韓国語名はGlowpickの表記どおり。KR-094 の英語名は YesStyle の表記「Gold Jojoba」（米国販売ページ優先の規則）。KR-085・091 のpidは tcuc ページのタイトルで確認済み
 - 制限：YesStyle が途中から Cloudflare のボット確認（チェックボックス）を出し、以降の米国発送確認が止まった。チェックは代わりに押せない。KR-102〜104（fwee・The Saem・espoir）の米国発送表示と、KR-095〜109 の監査が残り
 - 次：YesStyleのボット確認が解けたら、KR-102〜104の tcuc 確認と CAND「glowpick2026 rest」の米国確認→登録
+
+### 2026-12-15 昼 GLOWPICK Awards 2026 の続き
+- YesStyleのボット確認を山田さんが解除→tcucで米国発送を確認再開。KR-102〜104（fwee・The Saem・espoir）も米国発送あり
+- 監査（別エージェント、KR-095〜109）：価格・受賞は本文が出ず確認不可。pidが検索に出ないという指摘（KR-095・099・103・105・106）は、ChromeでYesStyleのtcucページのタイトルと米国発送を開いて確認済みなので維持。韓国語名（KR-102「…톤업 베이스」・KR-106「리얼 히알루로닉 수딩 크림」）はGlowpick受賞ページの表記どおり
+- 登録：KR-110〜129（20品）。I'M MEME、CLIO キルラッシュ、BBIA、Torhop、espoir ブロウペンシル、peripera、JAVIN DE SEOUL 2品、b. by banila、MOEV、HERA、LANEIGE、MERZY、TOCOBO 2品、ABOUT_TONE 2品、BOM、THE FACE SHOP BB、AROMATICA ボディオイル
+- 保留に追加：ETUDE 3品（YesStyleのページがトップへ飛ぶ）、colorgram・Cell Fusion C・MEDIHEAL・AHC 日焼け止め・laundryou（YesStyleに出ない）
+- 規則：YesStyleが短時間に続けて fetch するとCloudflareのボット確認を出す。間隔は1.5秒以上あける。ボット確認のチェックはClaudeが押さない（山田さんに頼む）
+- 次：Glowpick受賞ページで、YesStyleブログに載っていない部門の1位（Glowpick公式JSONの rankLabel=1、約100部門）を当たる
