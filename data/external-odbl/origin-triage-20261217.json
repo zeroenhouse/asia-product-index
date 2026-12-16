@@ -1,0 +1,923 @@
+{
+  "date": "2026-12-17",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Open Beauty Facts and its contributors; via CompoAtlas",
+  "source_urls": [
+    "https://openbeautyfacts.org",
+    "https://compoatlas.com/en/data"
+  ],
+  "method": "Exact normalized brand aliases; heuristic triage only, not evidence of origin or manufacture. All rows remain unpublished; verify brand ownership/origin independently. Other means deprioritize, not exclude definitively.",
+  "inputs": [
+    "master-match-20261216.json",
+    "cross-source-union-v47.json"
+  ],
+  "counts": {
+    "other": 15,
+    "JP": 7,
+    "unknown": 26,
+    "KR": 52
+  },
+  "rows": [
+    {
+      "gtin14": "03145891200508",
+      "brands": [
+        "xx:CHANEL"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "03348900539570",
+      "brands": [
+        "xx:Christian Dior"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04530107250009",
+      "brands": [
+        "xx:body-fantasies"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04560119229380",
+      "brands": [
+        "xx:diane"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04562323640104",
+      "brands": [
+        "xx:vanedo"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04580546017268",
+      "brands": [
+        "xx:dr-vitamin"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04895186007365",
+      "brands": [
+        "xx:hada-labo"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04897080670461",
+      "brands": [
+        "xx:sivia-france,xx:仙维娜"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04901301333384",
+      "brands": [
+        "xx:curel"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04902430333597",
+      "brands": [
+        "xx:procter-gamble"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04902430856492",
+      "brands": [
+        "xx:Head & Shoulders"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04908474775881",
+      "brands": [
+        "xx:foxtale"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04954835113908",
+      "brands": [
+        "xx:Milbon"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04969527168685",
+      "brands": [
+        "xx:anna-sui"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04971710378498",
+      "brands": [
+        "xx:decorte"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04987072011447",
+      "brands": [
+        "xx:小林製薬"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04987176038388",
+      "brands": [
+        "xx:heads-and-shoulders"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04987176038630",
+      "brands": [
+        "xx:Head & Shoulders"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04987176073099",
+      "brands": [
+        "xx:head-shoulders"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04987176162168",
+      "brands": [
+        "xx:herbal-essences"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04987176162700",
+      "brands": [
+        "xx:Herbal Essences"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04987176174543",
+      "brands": [
+        "xx:Head & Shoulders,xx:Procter & Gamble"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04987176174567",
+      "brands": [
+        "xx:Head & Shoulders,xx:Procter & Gamble"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "04988190016017",
+      "brands": [
+        "xx:saniderm"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "05017634297497",
+      "brands": [
+        "xx:Bioré"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "06902395979012",
+      "brands": [
+        "xx:3CE (3 Concept Eyes)"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "06902395979098",
+      "brands": [
+        "xx:3CE (3 Concept Eyes)"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800256118977",
+      "brands": [
+        "xx:Medicube"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800256119066",
+      "brands": [
+        "xx:Medicube"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800289474873",
+      "brands": [
+        "xx:Medicube"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800289474972",
+      "brands": [
+        "xx:Medicube"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800289474989",
+      "brands": [
+        "xx:Medicube"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800290362572",
+      "brands": [
+        "xx:Goodal"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800375070033",
+      "brands": [
+        "xx:epii"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08801619052037",
+      "brands": [
+        "xx:unilever,xx:vaseline"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08806133615317",
+      "brands": [
+        "xx:dr-ceuracle"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08806358547059",
+      "brands": [
+        "xx:tony-moly"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809115025937",
+      "brands": [
+        "xx:klairs"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809255780376",
+      "brands": [
+        "xx:erborian"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809301767566",
+      "brands": [
+        "xx:ariul"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809328326098",
+      "brands": [
+        "xx:Kocostar"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809414192170",
+      "brands": [
+        "xx:bergamo"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809416470184",
+      "brands": [
+        "xx:COSRX"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809416471655",
+      "brands": [
+        "xx:COSRX"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809437399990",
+      "brands": [
+        "xx:3CE (3 Concept Eyes)"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809440686490",
+      "brands": [
+        "xx:Pure Korean"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809447251363",
+      "brands": [
+        "xx:dr-althea"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809472905712",
+      "brands": [
+        "xx:Atomy"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809505032101",
+      "brands": [
+        "xx:Sam'U"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809563100316",
+      "brands": [
+        "xx:Purito Seoul"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809563103430",
+      "brands": [
+        "xx:Purito Seoul"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809576261059",
+      "brands": [
+        "xx:SKIN1004"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809581074767",
+      "brands": [
+        "xx:I'm from"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809598455399",
+      "brands": [
+        "xx:Cosrx"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809598455658",
+      "brands": [
+        "xx:Cosrx"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809615058671",
+      "brands": [
+        "xx:Mediheal"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809625870096",
+      "brands": [
+        "xx:hayejin"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640734717",
+      "brands": [
+        "xx:Anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640734731",
+      "brands": [
+        "xx:Anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640735622",
+      "brands": [
+        "xx:anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640735790",
+      "brands": [
+        "xx:Anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640736025",
+      "brands": [
+        "xx:Anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640736148",
+      "brands": [
+        "xx:Anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640738456",
+      "brands": [
+        "xx:Anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640738616",
+      "brands": [
+        "xx:Anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640739019",
+      "brands": [
+        "xx:Anua"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809647110538",
+      "brands": [
+        "xx:Dermal"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809647390091",
+      "brands": [
+        "xx:somebymi"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809652580982",
+      "brands": [
+        "xx:Numbuzin"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809655950898",
+      "brands": [
+        "xx:Jumiso"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809657114960",
+      "brands": [
+        "xx:Beauty"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809669504728",
+      "brands": [
+        "xx:unove"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809669507187",
+      "brands": [
+        "xx:Dr.FORHAIR"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809670682033",
+      "brands": [
+        "xx:Mary & May"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809674690720",
+      "brands": [
+        "xx:ANJO"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809674694568",
+      "brands": [
+        "xx:Sun X"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809686383559",
+      "brands": [
+        "xx:ISNTREE"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809689376640",
+      "brands": [
+        "xx:Eshumi"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809694627232",
+      "brands": [
+        "xx:CMS Lab Inc.,xx:Cell Fusion C"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809729430707",
+      "brands": [
+        "xx:JKosmec"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809738316139",
+      "brands": [
+        "xx:Beauty"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809738316412",
+      "brands": [
+        "xx:Beauty"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809738608364",
+      "brands": [
+        "xx:1025"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809777421788",
+      "brands": [
+        "xx:Cathy Doll"
+      ],
+      "origin_hint": "other",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809783322635",
+      "brands": [
+        "xx:Isntree"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809784600831",
+      "brands": [
+        "xx:Torriden"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809840602038",
+      "brands": [
+        "xx:odiD"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809843690308",
+      "brands": [
+        "xx:innisfree"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809862281235",
+      "brands": [
+        "xx:Goodal"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809891184613",
+      "brands": [
+        "xx:Biodance"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809896482653",
+      "brands": [
+        "xx:Losy Kim"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809936745106",
+      "brands": [
+        "xx:Mediheal"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809964171243",
+      "brands": [
+        "xx:Anaze"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809968130239",
+      "brands": [
+        "xx:Beauty"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809970759022",
+      "brands": [
+        "xx:Goodal"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809970759039",
+      "brands": [
+        "xx:Goodal"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809970759060",
+      "brands": [
+        "xx:Goodal"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809982983057",
+      "brands": [
+        "xx:L’ador"
+      ],
+      "origin_hint": "KR",
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809990942121",
+      "brands": [
+        "xx:Over The Moon Global Co. Ltd.,xx:tokki on the moon"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809990960200",
+      "brands": [
+        "xx:abooba"
+      ],
+      "origin_hint": null,
+      "verified": false,
+      "publish": false
+    }
+  ]
+}
