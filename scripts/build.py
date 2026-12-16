@@ -203,7 +203,18 @@ def product_ld(r):
           "countryOfOrigin": COUNTRY[r["country"]], "url": f'{BASE}/p/{r["id"].lower()}'}
     if r["product_name_local"] != UNV:
         ld["alternateName"] = r["product_name_local"]
-    return ld
+    im = IMAGES.get(r["id"])
+    if im:
+        ld["image"] = im["image_url"]
+    if r["price_local"].isdigit():
+        # Google の商品スニペットは offers / review / aggregateRating のどれかを必須にする
+        ld["offers"] = {"@type": "Offer", "price": r["price_local"], "priceCurrency": r["currency"],
+                        "url": f'{BASE}/p/{r["id"].lower()}',
+                        "description": "Reference list price in the home market (not sold by this site)."}
+        return ld
+    # 価格が未確認の商品は Product の必須項目を満たせないので、ただの説明ページとして出す
+    return {"@context": "https://schema.org", "@type": "WebPage", "name": ld["name"], "url": ld["url"],
+            "about": {"@type": "Thing", "name": ld["name"]}}
 
 
 def write(path, text):
