@@ -336,3 +336,13 @@
 - 構造化データ（台帳 T-20261216-07）：商品ページの Product に offers・review・aggregateRating のどれも無く、Googleの商品スニペットの必須条件を満たしていなかった。価格がわかる188品に offers（現地の定価・通貨、「このサイトでは販売しない参考価格」と明記）を入れ、写真がある商品は image も入れた。価格が未確認の1品は Product をやめて WebPage にした。Search Consoleの指摘の文面は、Chromeにつながらず未確認（次回、Search Consoleで「修正を検証」を押す）
 - 定期タスク「APIX 商品拡充の定期実行」（毎日13:17・21:17）を作成。今の設定はクラウドだけで動き、Chromeを使う作業（@cosme・YesStyle）はできない。山田さんがデスクトップアプリでこのタスクの「このコンピュータを必須にする」をオンにすると動く
 - 件数：日本73・韓国116、合計189（全項目確認済み184）。今回は商品の追加なし（Chromeにつながらなかったため）
+
+### 2026-12-16 午後（定期実行・クラウド） GLOWPICK カテゴリ別ランキングから韓国194品を登録
+- 差分：前回以降のコミットは ChatGPT（zeroenhouse）の調査ファイル2件（data/research/：TONYMOLY モチトナーとCOSNORI まつげ美容液の定価の照合、medicube ラッピングマスクの米国発送）。apix-open-data-v10 は 12/16 05:58 以降の新コミットなし。台帳の APIX 行に ChatGPT の新しい行なし
+- 方法：このセッションはクラウド実行で Chrome がない。WebFetch で Glowpick のカテゴリ別ランキング（/categories/<id>、更新日 2026-10-04〜2026-12-13 の表示）が読めることを確認し、23部門から日本・韓国以外のブランド、日本ブランド（価格が韓国の価格のため）、ダイソーの道具類、コラボ・限定版、価格未定の商品を除いて登録
+- 登録：KR-137〜330（194品）。現地名・価格・容量は Glowpick の表示。英語名・米国販売先・米国ページは unverified（次に Chrome で YesStyle を当たる）。price_sources.csv には「Glowpick only (1 site)」と記録
+- 保留から登録へ：TONYMOLY 세라마이드 모찌 토너（KR-140、Glowpick と TONYMOLY 公式が 500ml・18,000원）、COSNORI 아이래쉬 틴팅 세럼（KR-295、Glowpick と COSNORI 公式の定価 22,000원）。ChatGPT の調査ファイルを根拠に使った
+- 監査：別エージェント（WebSearchのみ）2回・23件。ブランド表記・容量は一致、価格とランキング掲載は検索が本文を返さず確認不可。指摘のあった KR-137・170・178・238・247・262 と ほか6件は、Claude が WebFetch で Glowpick の商品ページ（/products/<id> の「가격 및 용량」・ブランド英字・原産国）を開いて照合し全件一致。表記を SIDMOOL に直した。KR-283（espoir アイパレット）は色で 7.4g〜8g と違う
+- 制限：@cosme は WebFetch で開けない（client_error、日本は今回追加なし）。YesStyle も WebFetch で開けない。Glowpick の WebFetch はキャッシュの写し（取得日 2026-09〜10）を返すことがあり、ランキング順位はページに出た更新日の時点の値
+- 件数：取得候補（ランキング行）約460／登録済み 383（日本73・韓国310）／公開済み 383（Actions 成功、/p/kr-330 表示を確認）／全13列確認済み 184（日本69・韓国115）
+- 次：Chrome が使える回で KR-137〜330 の英語名と YesStyle の米国発送（tcuc）を確認。Glowpick の残りの部門（日焼け止め・マスク・ヘア・ボディ、/categories/33 以降）を同じ方法で登録。日本は @cosme のカテゴリ別ランキングを Chrome で
