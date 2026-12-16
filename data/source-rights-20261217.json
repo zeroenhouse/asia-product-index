@@ -1,0 +1,44 @@
+{
+  "checked": "2026-12-17",
+  "default_publish": false,
+  "sources": [
+    {
+      "name": "K-Beauty Answers",
+      "url": "https://kbeautyanswers.com/dataset/",
+      "endpoint": "https://kbeautyanswers.com/api/products.json",
+      "editorial": {
+        "license": "CC-BY-4.0",
+        "commercial": true,
+        "redistribution": true,
+        "ai_delivery": "with attribution",
+        "transfer": "nonexclusive with attribution"
+      },
+      "product_prices_images": {
+        "status": "third-party rights reserved; exclude from import"
+      },
+      "downloaded": false
+    },
+    {
+      "name": "K-Beauty Manufacturers",
+      "url": "https://kbeautymanufacturers.com/data/",
+      "compilation": {
+        "license": "CC-BY-4.0",
+        "commercial": true,
+        "redistribution": true,
+        "ai_delivery": "with attribution",
+        "transfer": "nonexclusive with attribution"
+      },
+      "underlying_records": {
+        "status": "separate MFDS/OpenDART/retailer terms; hold pending verification"
+      },
+      "reported_rows": {
+        "manufacturers": 4144,
+        "filings_by_year": 19,
+        "buyer_facts": 556,
+        "olive_young_maker_labels": 745
+      },
+      "downloaded": false
+    }
+  ],
+  "policy": "Do not import mixed-rights product metadata into proprietary master; retain source and field-level license; unknown rights fail closed."
+}
