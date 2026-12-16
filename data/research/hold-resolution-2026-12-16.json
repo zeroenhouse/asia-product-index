@@ -1,0 +1,39 @@
+{
+  "checked_date": "2026-12-16",
+  "status_source": "docs/STATUS.md",
+  "catalog_blob": "46933866a628760e9a468252ba5d45d4a32e30b8",
+  "records": [
+    {
+      "candidate": "CAND glowpick2026 cream-toner TONYMOLY Wonder Ceramide Mochi Toner",
+      "country": "KR",
+      "size_ml": 500,
+      "price_local": 18000,
+      "currency": "KRW",
+      "price_type": "seller suggested retail",
+      "price_source": "https://tonymoly.com/products/ceramide-mochi-toner-500ml.do?i_sProductcd=TM20260320000152821",
+      "remaining": [
+        "confirm US listing matches current Korean formulation",
+        "confirm trend evidence"
+      ],
+      "status": "price_conflict_resolved_for_current_Korean_listing"
+    },
+    {
+      "candidate": "CAND glowpick2026 wrapping-mask medicube Collagen Night Wrapping Mask",
+      "country": "KR",
+      "size_ml": 75,
+      "us_retailer": "YesStyle",
+      "us_regular_price": 36,
+      "us_sale_price": 21.9,
+      "us_currency": "USD",
+      "us_source": "https://www.yesstyle.com/en/medicube-%D9%82%D9%86%D8%A7%D8%B9-%D8%A7%D9%84%D8%AA%D8%BA%D9%84%D9%8A%D9%81/info.html/pid.1124066780",
+      "us_shipping_confirmed": true,
+      "trend_evidence": "YesStyle Awards 2026 Favorite Face Mask",
+      "remaining": [
+        "resolve Korean regular price"
+      ],
+      "status": "US_shipping_and_trend_verified"
+    }
+  ],
+  "rights": "Individual factual observations and source links only; no copied reviews, images or bulk third-party database; no blanket reuse permission asserted.",
+  "publication": "research only; do not count as registered products"
+}
