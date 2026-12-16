@@ -1,0 +1,3311 @@
+{
+  "date": "2026-12-17",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "Open Beauty Facts and its contributors; via CompoAtlas",
+  "source_urls": [
+    "https://openbeautyfacts.org",
+    "https://compoatlas.com/en/data"
+  ],
+  "input_blob": "6143b14fc7953e716c89976872f63d9df1d931c5",
+  "method": "GS1 modulo 10 checksum; no identity or origin verification. All rows remain unpublished.",
+  "standard": "https://support.gs1.org/support/solutions/articles/43000734188",
+  "counts": {
+    "total": 271,
+    "valid": 271,
+    "duplicate": 0,
+    "priority": 24
+  },
+  "rows": [
+    {
+      "gtin14": "00689551299240",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00689551708537",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00695637151555",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00729238102057",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00729238119895",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00729238125551",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00729238139237",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00730852167094",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00761571362200",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00768614126119",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00768614138129",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00768614191100",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00785923017518",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00800897233938",
+      "origin_candidate": null,
+      "flags": [
+        "known_name_brand_mismatch"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00803319416858",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "00803954313772",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "03145891200508",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "03348900539570",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "03474630699533",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04511413519479",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04530107250009",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04550668265885",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04560119229380",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04560401461436",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04562323640104",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04580546017268",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04582469490807",
+      "origin_candidate": "JP",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04895186007365",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04897080670461",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04901301269348",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04901301333384",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04901301405340",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04901301464545",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04902430333597",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04902430345927",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04902430856492",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04907532018816",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04908474775881",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04931449438191",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04954835113908",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04969527168685",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04971710378498",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04973167079850",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04973167928585",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987072011447",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176038388",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176038630",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176073099",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176162168",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176162700",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176172426",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176174543",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176174567",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04987176230751",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04988190016017",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "04999929734102",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "05017634237080",
+      "origin_candidate": "JP",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "05017634238483",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "05017634247843",
+      "origin_candidate": "JP",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "05017634256739",
+      "origin_candidate": "JP",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "05017634283551",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "05017634293277",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "05017634297497",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "05017636643612",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "06902395979012",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "06902395979098",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "06917246006502",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "06917246013326",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800256112227",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800256118977",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800256119066",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800283676761",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800289474873",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800289474897",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800289474972",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800289474989",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800290362572",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800307373157",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800307377391",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800335738904",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800366244511",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08800375070033",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08801051478280",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08801055707522",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08801619052037",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08801619052051",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08806133615317",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08806173450350",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08806173478873",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08806182509728",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08806182582998",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08806182591532",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08806358547059",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809093097100",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809109680913",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809115025937",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809153100634",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809238963031",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809255780376",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809301767566",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809302966760",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809302966784",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809302966791",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809327940059",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809328326098",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809348600734",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809375145598",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809380649814",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809381448577",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809389032150",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809414192170",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809416470184",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809416471655",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809427864293",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809429951502",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809437396593",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809437399990",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809440684403",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809440684410",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809440684434",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809440686490",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809447251363",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809447251394",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809454980133",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809472905712",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809483319935",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809486680087",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809504741653",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809505032101",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809505542204",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809525246014",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809532221523",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809532221707",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809536452343",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809563065448",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809563100316",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809563103430",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809576260601",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809576261059",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809576261226",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809576261387",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809576261592",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809576261769",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809581074767",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809581454804",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809598453661",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809598455399",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809598455658",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809598456242",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809615058671",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809615058688",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [
+        "KR-025"
+      ],
+      "status": "review_possible_duplicate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625242732",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625243135",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625244002",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625246082",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625246099",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625246105",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625246129",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625246143",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625247997",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625248826",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809625870096",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809632523879",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640734342",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640734717",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640734731",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640735622",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640735790",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640736025",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640736148",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640737190",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640738456",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640738616",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809640739019",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809643053273",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809647110538",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809647390091",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809647390114",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809652580982",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653240588",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653241172",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653242759",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653242971",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653243909",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653244272",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653245491",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653246696",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809653246955",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809655950898",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809657114632",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809657114731",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809657114960",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809657116544",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809658121349",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809668022940",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809669504728",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809669507187",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809670680961",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809670682033",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809674690720",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809674694568",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809686383559",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809689376640",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809694627232",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809728080316",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809728080576",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809729430707",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738316139",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738316146",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738316412",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738316993",
+      "origin_candidate": null,
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738600214",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738600221",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738600245",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738605714",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809738608364",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809747963775",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809777421788",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809782551814",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809783322635",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809784600404",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809784600831",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809784601340",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809784603016",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809803520331",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809803548496",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809803563079",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809803573733",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809820705384",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809840602038",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809843673431",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809843690308",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809844997604",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809852547600",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809862281235",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809891184583",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809891184613",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809896482653",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809913830047",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809913830177",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809913830214",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809913830450",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809925134126",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809925134911",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809925136649",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809925175303",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809925175372",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809925193406",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809936740262",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809936741061",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809936741092",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809936743973",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809936744031",
+      "origin_candidate": "KR",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809936745106",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809936747469",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809936748510",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809964171243",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809968130239",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809968130277",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809968132516",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand",
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809968136361",
+      "origin_candidate": "KR",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809970759022",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809970759039",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809970759060",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809982769828",
+      "origin_candidate": null,
+      "flags": [
+        "missing_brand"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809982983057",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809990942121",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08809990960200",
+      "origin_candidate": null,
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_origin",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08934681907568",
+      "origin_candidate": "JP",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08934681907650",
+      "origin_candidate": "JP",
+      "flags": [],
+      "matched_ids": [],
+      "status": "review_new_candidate",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    },
+    {
+      "gtin14": "08992727003858",
+      "origin_candidate": "JP",
+      "flags": [
+        "missing_quantity"
+      ],
+      "matched_ids": [],
+      "status": "review_quality",
+      "publish": false,
+      "gtin_checksum_valid": true,
+      "duplicate_gtin": false,
+      "origin_verified": false
+    }
+  ]
+}
