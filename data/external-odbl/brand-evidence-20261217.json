@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-17",
+  "license": "ODbL-1.0",
+  "attribution": "Open Beauty Facts and contributors; via CompoAtlas",
+  "source": "origin-triage-20261217.json",
+  "note": "Brand-level evidence only; not manufacturing origin, ownership nationality or GTIN identity. No source prose or images copied. No public master changes.",
+  "count": 18,
+  "rows": [
+    {
+      "gtin14": "08800256118977",
+      "brand": "xx:Medicube",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: APR"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800256119066",
+      "brand": "xx:Medicube",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: APR"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800289474873",
+      "brand": "xx:Medicube",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: APR"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800289474972",
+      "brand": "xx:Medicube",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: APR"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08800289474989",
+      "brand": "xx:Medicube",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: APR"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809416470184",
+      "brand": "xx:COSRX",
+      "evidence": [
+        "https://www.cosrx.com/pages/about-us-old",
+        "brand self-identifies as K-beauty"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809416471655",
+      "brand": "xx:COSRX",
+      "evidence": [
+        "https://www.cosrx.com/pages/about-us-old",
+        "brand self-identifies as K-beauty"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809598455399",
+      "brand": "xx:Cosrx",
+      "evidence": [
+        "https://www.cosrx.com/pages/about-us-old",
+        "brand self-identifies as K-beauty"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809598455658",
+      "brand": "xx:Cosrx",
+      "evidence": [
+        "https://www.cosrx.com/pages/about-us-old",
+        "brand self-identifies as K-beauty"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640734717",
+      "brand": "xx:Anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640734731",
+      "brand": "xx:Anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640735622",
+      "brand": "xx:anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640735790",
+      "brand": "xx:Anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640736025",
+      "brand": "xx:Anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640736148",
+      "brand": "xx:Anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640738456",
+      "brand": "xx:Anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640738616",
+      "brand": "xx:Anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    },
+    {
+      "gtin14": "08809640739019",
+      "brand": "xx:Anua",
+      "evidence": [
+        "https://kind.krx.co.kr/external/dst/irReference/18158/%EC%97%90%EC%8A%A4%EC%97%A0%EC%94%A8%EC%A7%80%20IR%20Book%20%28%EC%98%A8%EA%B8%B0%2020260304%29.pdf#page=29",
+        "Korean domestic customer reference: The Founders"
+      ],
+      "brand_market_evidence": "KR",
+      "product_verified": false,
+      "publish": false
+    }
+  ]
+}
