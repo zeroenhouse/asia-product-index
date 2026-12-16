@@ -1,0 +1,37 @@
+{
+  "checked_date": "2026-12-16",
+  "brand": "COSNORI",
+  "product": "Eyelash Tinting Serum Deep Black",
+  "size": "9g",
+  "currency": "KRW",
+  "manufacturer_list_price": 22000,
+  "manufacturer_sale_price": 16000,
+  "retailer_list_price": 18000,
+  "retailer_sale_price": 14400,
+  "sources": [
+    {
+      "url": "https://cosnori.com/",
+      "fields": [
+        "manufacturer_list_price",
+        "manufacturer_sale_price"
+      ]
+    },
+    {
+      "url": "https://www.glowpick.com/brands/6618",
+      "fields": [
+        "size",
+        "manufacturer_list_price"
+      ]
+    },
+    {
+      "url": "https://m.oliveyoung.co.kr/m/mtn/brand/A001681",
+      "fields": [
+        "size",
+        "retailer_list_price",
+        "retailer_sale_price"
+      ]
+    }
+  ],
+  "status": "price_conflict_resolved; US listing and variant match pending",
+  "rights": "Individual factual observations only; no bulk reuse permission asserted; no review text or images copied."
+}
