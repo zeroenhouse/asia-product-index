@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-17",
+  "license": "ODbL-1.0",
+  "attribution": "Open Beauty Facts and contributors; via CompoAtlas",
+  "source": "origin-triage-20261217.json",
+  "note": "Operator evidence only; no manufacturing origin or SKU identity verified.",
+  "rows": [
+    {
+      "gtin14": "04901301333384",
+      "brands": [
+        "xx:curel"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false,
+      "brand_operator": "Kao Corporation",
+      "operator_country": "JP",
+      "evidence": "https://www.kao.com/global/en/newsroom/news/release/2026/20260825-001/",
+      "product_verified": false
+    },
+    {
+      "gtin14": "05017634297497",
+      "brands": [
+        "xx:Bioré"
+      ],
+      "origin_hint": "JP",
+      "verified": false,
+      "publish": false,
+      "brand_operator": "Kao Corporation",
+      "operator_country": "JP",
+      "evidence": "https://www.kao.com/global/en/newsroom/news/release/2026/20260825-001/",
+      "product_verified": false
+    }
+  ],
+  "source_registry": [
+    {
+      "url": "https://kbeautymanufacturers.com/data/",
+      "dataset": "olive_young_maker_labels.csv",
+      "reported_rows": 745,
+      "license": "CC BY 4.0 compilation only",
+      "commercial": "conditional",
+      "redistribution": "conditional; underlying rights pending",
+      "ai": "conditional; underlying rights pending",
+      "transfer": "nonexclusive; retain attribution",
+      "status": "not downloaded; hold public reuse"
+    },
+    {
+      "url": "https://kbeautyanswers.com/dataset/",
+      "dataset": "API product catalog and brand profiles",
+      "license": "CC BY 4.0 stated for citation dataset; endpoint scope pending",
+      "status": "hold pending endpoint terms"
+    }
+  ]
+}
