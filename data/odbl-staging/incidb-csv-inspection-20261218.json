@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-18",
+  "archive_blob": "fb6ac807c93378d7a58abc5a82c1d2780c854c57",
+  "method": "Decoded saved base64 ZIP in memory; inflated seven CSV entries and checked uncompressed sizes and parsed field counts.",
+  "rows": {
+    "products": 200,
+    "brands": 152,
+    "ingredients": 1123,
+    "product_ingredients": 4089,
+    "ingredient_name_map": 1467,
+    "fragrance_allergens": 51,
+    "regulatory_status": 195
+  },
+  "malformed_field_count_rows": 0,
+  "brand_review": {
+    "candidate": "belif",
+    "country_verification": "pending",
+    "note": "Sample dominated by non-target brands; not a trend ranking."
+  },
+  "license": "ODbL-1.0",
+  "attribution": "Open Beauty Facts contributors; INCIDB; European Commission CosIng where applicable",
+  "license_url": "https://github.com/INCIDB/cosmetics-skincare-inci-database/blob/master/LICENSE",
+  "limitations": [
+    "CRC comparison not performed",
+    "Python audit not executed",
+    "Foreign keys and GTIN not verified",
+    "Master deduplication pending",
+    "No product publication"
+  ],
+  "publish": false
+}
