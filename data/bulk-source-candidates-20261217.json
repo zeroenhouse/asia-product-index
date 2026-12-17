@@ -1,0 +1,56 @@
+{
+  "checked": "2026-12-17",
+  "publish": false,
+  "sources": [
+    {
+      "name": "EduDevCommons/global-cosmetics",
+      "url": "https://huggingface.co/datasets/EduDevCommons/global-cosmetics",
+      "file": "cosmetics.csv",
+      "reported_products": 3913,
+      "license": "ODbL-1.0",
+      "free": true,
+      "commercial": true,
+      "redistribution": "ODbL attribution/share-alike",
+      "ai_delivery": "ODbL conditions apply to database delivery; training not separately assessed",
+      "transfer": "nonexclusive; ODbL retained",
+      "status": "candidate_not_downloaded",
+      "limits": "category sample; not representative; origin and trend unverified"
+    },
+    {
+      "name": "INCIDB",
+      "url": "https://github.com/INCIDB/cosmetics-skincare-inci-database",
+      "file": "samples/incidb_free_samples.zip",
+      "reported_free_products": 200,
+      "reported_full_products": 20435,
+      "license": "ODbL-1.0 for product tables",
+      "free": "sample only",
+      "commercial": true,
+      "redistribution": "attribution/share-alike; review enrichment separately",
+      "ai_delivery": "conditional on applicable license",
+      "transfer": "nonexclusive",
+      "status": "candidate_not_downloaded",
+      "limits": "biased sample; paid full export excluded"
+    },
+    {
+      "name": "The Kindest Index",
+      "url": "https://thekindestindex.com/en/data-license",
+      "license": "ODbL-1.0",
+      "free": true,
+      "commercial": true,
+      "redistribution": "credit both providers; share alike",
+      "ai_delivery": "conditional",
+      "transfer": "nonexclusive",
+      "status": "candidate_not_downloaded"
+    },
+    {
+      "name": "K Beauty Window",
+      "url": "https://kbeautywindow.com/en/data/",
+      "reported_award_placements": 74,
+      "reported_brands": 55,
+      "license": null,
+      "status": "hold_pending_permission",
+      "source_updated": "2026-12-15"
+    }
+  ],
+  "policy": "Separate ODbL storage; no automatic merge or publication; do not infer origin from brand or trend from presence."
+}
