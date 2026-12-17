@@ -29,7 +29,9 @@ def audit(path):
         ingredients = ids("ingredients","ingredient_id")
         p = tables["products"][1]
         links = tables["product_ingredients"][1]
-        codes = Counter(gtin(r.get("ean","")) for r in p)
+        if "barcode_ean" not in tables["products"][0]:
+            raise ValueError("Missing required barcode_ean column")
+        codes = Counter(gtin(r.get("barcode_ean","")) for r in p)
         return {"archive_sha256":hashlib.sha256(raw).hexdigest(),
                 "tables":{k:{"columns":v[0],"rows":len(v[1])} for k,v in tables.items()},
                 "orphan_brand_links":sum(bool(r.get("brand_id")) and r["brand_id"] not in brands for r in p),
