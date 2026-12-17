@@ -357,3 +357,14 @@
 - 制限：WebSearch の1回あたりの上限（200回）に達したため、KR-511〜574 の監査は次回に回す。Glowpick の WebFetch はキャッシュの写し（取得日 2026-10）を返すことがあり、順位はページに出た更新日の時点の値。@cosme・YesStyle は今回も Chrome がなく手つかず
 - 件数：取得候補（読んだランキング行）約500／登録済み 627（日本73・韓国554）／公開済み 627（push後のActionsで確認）／全13列確認済み 184（日本69・韓国115）
 - 次：①KR-511〜574 の監査（WebSearch）②Chrome が使える回で KR-137〜574 の英語名と YesStyle の米国発送（tcuc）を確認 ③日本は @cosme のカテゴリ別ランキングを Chrome で ④韓国の価格の2サイト目（unpa）照合
+
+### 2026-12-17 昼（定期実行・クラウド） 米国販売先21品を確認、GLOWPICK カテゴリ別ランキングから韓国99品を追加
+- 差分：前回以降の main のコミットは ChatGPT（zeroenhouse）の tools/audit_olive_young_candidates.py（容量の食い違いの検出、全候補は非公開のまま）1件。apix-open-data-v10 に新コミット7件（12/16 23:59〜12/17 11:57：ODbL候補271件と商品マスタの照合、GTINチェックディジット監査、ブランド原産国の仕分け100件、花王の事業者根拠、韓国データ源の項目別の再利用範囲、K-Beauty Facts のUV成分識別子38件 CC BY）。いずれも公開可の商品データではないため main には取り込まず。台帳の APIX 行に ChatGPT の新しい行なし
+- 米国側（KR-137〜574）：別エージェント3体（WebSearchのみ）が米国の商品ページ候補を探し、ClaudeがWebFetchで商品ページを開いて商品名・容量を照合。一致した21品（KR-140・141・148・150・164・171・172・177・295・306・307・318・319・323・329・373・440・447・466・477・491）に英語名・米国販売先・source_url_2 を入れ、全13列確認済みにした（data/claude_us_retailer_check.csv に記録）。Soko Glam の3品は確認時「Sold out」
+- 容量違いで入れなかったもの：KR-145（Sephora 150g／韓国300ml）、KR-167（Ulta 40ml／50ml）、KR-324（Soko Glam 120ml／150ml）、KR-325（150ml／150g）、KR-293（6g／6ml）、KR-376（4枚パック）、KR-296（米国はマスカラで別商品）、KR-501（米国は Broad Spectrum 表記・PA なし＝米国版の可能性）、KR-292（Ulta は「Unavailable to ship」）
+- WebFetch で開けたのは Sephora・Ulta・Soko Glam・Olive Young US（us.oliveyoung.com）と Target の一部。Amazon・Target の多く（robots）、YesStyle・Vitacost（client_error）は開けない。Olive Young Global（global.oliveyoung.com）は「This site does not ship to the U.S.」と表示（2026-12-17）→ 米国販売先として使わない
+- 追加：KR-575〜673（99品）。GLOWPICK のカテゴリ別ランキング（トップのタブ、23部門：ローション・セラム・ミスト・フェイスオイル・ファンデ・パウダー・コンシーラー・ベース・BB・フィクサー・リップペンシル・グロス・リップケア・アイライナー・マスカラ・アイプライマー・ブラッシャー・コントゥア・メイク落とし・角質ケア・シートマスク・フェイスマスク・ボディ・ヘア・ハンド・日焼け止め・サンスティック・サンセラム）の順位（更新日 2026-10-04〜2026-12-13）。既登録との重複（約320行）、日本・韓国以外のブランド、価格未定、ダイソー、コラボ・限定版、同じ商品の香り違い・色違い・容量違い、英語ブランド名がAPIXに無いブランド（디웨더・큐어코드・무무키・디노이즈・후시덤・티핏・드롭비 컬러즈・셀리맥스 ほか約50）は除外。現地名・価格・容量は Glowpick の表示（price_sources は「Glowpick only (1 site)」）、英語商品名・米国側は unverified
+- 監査：別エージェント（WebFetch で Glowpick のカテゴリページを読み直し）13件（KR-575〜671 から8件おき）：順位・現地名・容量・価格・ブランドとも不一致0。DermaB の英字表記は Glowpick 上で表記揺れ（Dermabee 等）あり、既存行と同じ DermaB のまま。KR-511〜574 の抜き取り16件（WebSearchのみ）：ブランド・品名・容量の不一致0、価格・順位は検索が本文を返さず確認不可
+- 制限：このセッションの WebSearch の上限（200回）に、米国ページ探しの別エージェント3体で達した（KR-193〜291・KR-377〜436・KR-504〜574 は米国側の検索が未実施）。WebFetch は検索結果や会話に出たURLしか開けず、Glowpick の下位カテゴリ（?ids=）の新しいURLは開けない。Chrome なし（@cosme・YesStyle は手つかず、日本は今回も追加なし）
+- 件数：取得候補（読んだランキング行）約420／登録済み 726（日本73・韓国653）／公開済み 726（push後のActionsで確認）／全13列確認済み 205（日本69・韓国136）
+- 次：①米国側の検索の続き（KR-193〜291・377〜436・504〜673、Sephora・Ulta・Soko Glam・Olive Young US は WebFetch で照合できる）②Chrome が使える回で YesStyle の tcuc 確認（米国側の大半）と日本の @cosme カテゴリ別ランキング ③韓国価格の2サイト目（unpa）照合 ④Glowpick の残りの部門（ネイル・メンズ・ベビー・デオドラント・ヘアスタイリング等）は URL を検索で出してから

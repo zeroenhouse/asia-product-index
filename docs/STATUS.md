@@ -1,7 +1,7 @@
 # APIX STATUS
 
-- 全項目確認済み：日本 69 件 / 韓国 115 件（目標 各40件以上）
-- 未確認セル：582（保留 5）
+- 全項目確認済み：日本 69 件 / 韓国 136 件（目標 各40件以上）
+- 未確認セル：1548（保留 5）
 
 ## 未確認セル（上から順に進める）
 
@@ -16,12 +16,6 @@
 | KR-139 | LANEIGE | product_name_en | 未着手 |
 | KR-139 | LANEIGE | us_retailers | 未着手 |
 | KR-139 | LANEIGE | source_url_2 | 未着手 |
-| KR-140 | TONYMOLY | product_name_en | 未着手 |
-| KR-140 | TONYMOLY | us_retailers | 未着手 |
-| KR-140 | TONYMOLY | source_url_2 | 未着手 |
-| KR-141 | MEDIHEAL | product_name_en | 未着手 |
-| KR-141 | MEDIHEAL | us_retailers | 未着手 |
-| KR-141 | MEDIHEAL | source_url_2 | 未着手 |
 | KR-142 | VT Cosmetics | product_name_en | 未着手 |
 | KR-142 | VT Cosmetics | us_retailers | 未着手 |
 | KR-142 | VT Cosmetics | source_url_2 | 未着手 |
@@ -40,15 +34,9 @@
 | KR-147 | Mamonde | product_name_en | 未着手 |
 | KR-147 | Mamonde | us_retailers | 未着手 |
 | KR-147 | Mamonde | source_url_2 | 未着手 |
-| KR-148 | AESTURA | product_name_en | 未着手 |
-| KR-148 | AESTURA | us_retailers | 未着手 |
-| KR-148 | AESTURA | source_url_2 | 未着手 |
 | KR-149 | ongredients | product_name_en | 未着手 |
 | KR-149 | ongredients | us_retailers | 未着手 |
 | KR-149 | ongredients | source_url_2 | 未着手 |
-| KR-150 | ROUND LAB | product_name_en | 未着手 |
-| KR-150 | ROUND LAB | us_retailers | 未着手 |
-| KR-150 | ROUND LAB | source_url_2 | 未着手 |
 | KR-151 | ongredients | product_name_en | 未着手 |
 | KR-151 | ongredients | us_retailers | 未着手 |
 | KR-151 | ongredients | source_url_2 | 未着手 |
@@ -88,9 +76,6 @@
 | KR-163 | Re:dence | product_name_en | 未着手 |
 | KR-163 | Re:dence | us_retailers | 未着手 |
 | KR-163 | Re:dence | source_url_2 | 未着手 |
-| KR-164 | COSRX | product_name_en | 未着手 |
-| KR-164 | COSRX | us_retailers | 未着手 |
-| KR-164 | COSRX | source_url_2 | 未着手 |
 | KR-165 | ROUND LAB | product_name_en | 未着手 |
 | KR-165 | ROUND LAB | us_retailers | 未着手 |
 | KR-165 | ROUND LAB | source_url_2 | 未着手 |
@@ -109,12 +94,6 @@
 | KR-170 | ILLIYOON | product_name_en | 未着手 |
 | KR-170 | ILLIYOON | us_retailers | 未着手 |
 | KR-170 | ILLIYOON | source_url_2 | 未着手 |
-| KR-171 | Torriden | product_name_en | 未着手 |
-| KR-171 | Torriden | us_retailers | 未着手 |
-| KR-171 | Torriden | source_url_2 | 未着手 |
-| KR-172 | AESTURA | product_name_en | 未着手 |
-| KR-172 | AESTURA | us_retailers | 未着手 |
-| KR-172 | AESTURA | source_url_2 | 未着手 |
 | KR-173 | CNP | product_name_en | 未着手 |
 | KR-173 | CNP | us_retailers | 未着手 |
 | KR-173 | CNP | source_url_2 | 未着手 |
@@ -127,9 +106,6 @@
 | KR-176 | JUNGSAEMMOOL | product_name_en | 未着手 |
 | KR-176 | JUNGSAEMMOOL | us_retailers | 未着手 |
 | KR-176 | JUNGSAEMMOOL | source_url_2 | 未着手 |
-| KR-177 | Biodance | product_name_en | 未着手 |
-| KR-177 | Biodance | us_retailers | 未着手 |
-| KR-177 | Biodance | source_url_2 | 未着手 |
 | KR-178 | HANYUL | product_name_en | 未着手 |
 | KR-178 | HANYUL | us_retailers | 未着手 |
 | KR-178 | HANYUL | source_url_2 | 未着手 |
@@ -481,9 +457,6 @@
 | KR-294 | ETUDE | product_name_en | 未着手 |
 | KR-294 | ETUDE | us_retailers | 未着手 |
 | KR-294 | ETUDE | source_url_2 | 未着手 |
-| KR-295 | COSNORI | product_name_en | 未着手 |
-| KR-295 | COSNORI | us_retailers | 未着手 |
-| KR-295 | COSNORI | source_url_2 | 未着手 |
 | KR-296 | Holika Holika | product_name_en | 未着手 |
 | KR-296 | Holika Holika | us_retailers | 未着手 |
 | KR-296 | Holika Holika | source_url_2 | 未着手 |
@@ -514,12 +487,6 @@
 | KR-305 | TWO SLASH FOUR | product_name_en | 未着手 |
 | KR-305 | TWO SLASH FOUR | us_retailers | 未着手 |
 | KR-305 | TWO SLASH FOUR | source_url_2 | 未着手 |
-| KR-306 | CLIO | product_name_en | 未着手 |
-| KR-306 | CLIO | us_retailers | 未着手 |
-| KR-306 | CLIO | source_url_2 | 未着手 |
-| KR-307 | espoir | product_name_en | 未着手 |
-| KR-307 | espoir | us_retailers | 未着手 |
-| KR-307 | espoir | source_url_2 | 未着手 |
 | KR-308 | colorgram | product_name_en | 未着手 |
 | KR-308 | colorgram | us_retailers | 未着手 |
 | KR-308 | colorgram | source_url_2 | 未着手 |
@@ -550,12 +517,6 @@
 | KR-317 | BBIA | product_name_en | 未着手 |
 | KR-317 | BBIA | us_retailers | 未着手 |
 | KR-317 | BBIA | source_url_2 | 未着手 |
-| KR-318 | Dear Dahlia | product_name_en | 未着手 |
-| KR-318 | Dear Dahlia | us_retailers | 未着手 |
-| KR-318 | Dear Dahlia | source_url_2 | 未着手 |
-| KR-319 | espoir | product_name_en | 未着手 |
-| KR-319 | espoir | us_retailers | 未着手 |
-| KR-319 | espoir | source_url_2 | 未着手 |
 | KR-320 | rom&nd | product_name_en | 未着手 |
 | KR-320 | rom&nd | us_retailers | 未着手 |
 | KR-320 | rom&nd | source_url_2 | 未着手 |
@@ -565,9 +526,6 @@
 | KR-322 | too cool for school | product_name_en | 未着手 |
 | KR-322 | too cool for school | us_retailers | 未着手 |
 | KR-322 | too cool for school | source_url_2 | 未着手 |
-| KR-323 | espoir | product_name_en | 未着手 |
-| KR-323 | espoir | us_retailers | 未着手 |
-| KR-323 | espoir | source_url_2 | 未着手 |
 | KR-324 | LAGOM | product_name_en | 未着手 |
 | KR-324 | LAGOM | us_retailers | 未着手 |
 | KR-324 | LAGOM | source_url_2 | 未着手 |
@@ -583,12 +541,1020 @@
 | KR-328 | Torriden | product_name_en | 未着手 |
 | KR-328 | Torriden | us_retailers | 未着手 |
 | KR-328 | Torriden | source_url_2 | 未着手 |
-| KR-329 | Sulwhasoo | product_name_en | 未着手 |
-| KR-329 | Sulwhasoo | us_retailers | 未着手 |
-| KR-329 | Sulwhasoo | source_url_2 | 未着手 |
 | KR-330 | WHIPPED | product_name_en | 未着手 |
 | KR-330 | WHIPPED | us_retailers | 未着手 |
 | KR-330 | WHIPPED | source_url_2 | 未着手 |
+| KR-331 | VT Cosmetics | product_name_en | 未着手 |
+| KR-331 | VT Cosmetics | us_retailers | 未着手 |
+| KR-331 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-332 | CHASIN' RABBITS | product_name_en | 未着手 |
+| KR-332 | CHASIN' RABBITS | us_retailers | 未着手 |
+| KR-332 | CHASIN' RABBITS | source_url_2 | 未着手 |
+| KR-333 | AHC | product_name_en | 未着手 |
+| KR-333 | AHC | us_retailers | 未着手 |
+| KR-333 | AHC | source_url_2 | 未着手 |
+| KR-334 | d'Alba | product_name_en | 未着手 |
+| KR-334 | d'Alba | us_retailers | 未着手 |
+| KR-334 | d'Alba | source_url_2 | 未着手 |
+| KR-335 | I-LENOL | product_name_en | 未着手 |
+| KR-335 | I-LENOL | us_retailers | 未着手 |
+| KR-335 | I-LENOL | source_url_2 | 未着手 |
+| KR-336 | innisfree | product_name_en | 未着手 |
+| KR-336 | innisfree | us_retailers | 未着手 |
+| KR-336 | innisfree | source_url_2 | 未着手 |
+| KR-337 | athé | product_name_en | 未着手 |
+| KR-337 | athé | us_retailers | 未着手 |
+| KR-337 | athé | source_url_2 | 未着手 |
+| KR-338 | Torriden | product_name_en | 未着手 |
+| KR-338 | Torriden | us_retailers | 未着手 |
+| KR-338 | Torriden | source_url_2 | 未着手 |
+| KR-339 | beplain | product_name_en | 未着手 |
+| KR-339 | beplain | us_retailers | 未着手 |
+| KR-339 | beplain | source_url_2 | 未着手 |
+| KR-340 | HERA | product_name_en | 未着手 |
+| KR-340 | HERA | us_retailers | 未着手 |
+| KR-340 | HERA | source_url_2 | 未着手 |
+| KR-341 | AESTURA | product_name_en | 未着手 |
+| KR-341 | AESTURA | us_retailers | 未着手 |
+| KR-341 | AESTURA | source_url_2 | 未着手 |
+| KR-342 | Dr.G | product_name_en | 未着手 |
+| KR-342 | Dr.G | us_retailers | 未着手 |
+| KR-342 | Dr.G | source_url_2 | 未着手 |
+| KR-343 | Cell Fusion C | product_name_en | 未着手 |
+| KR-343 | Cell Fusion C | us_retailers | 未着手 |
+| KR-343 | Cell Fusion C | source_url_2 | 未着手 |
+| KR-344 | Dr.G | product_name_en | 未着手 |
+| KR-344 | Dr.G | us_retailers | 未着手 |
+| KR-344 | Dr.G | source_url_2 | 未着手 |
+| KR-345 | SHINGMULNARA | product_name_en | 未着手 |
+| KR-345 | SHINGMULNARA | us_retailers | 未着手 |
+| KR-345 | SHINGMULNARA | source_url_2 | 未着手 |
+| KR-346 | numbuzin | product_name_en | 未着手 |
+| KR-346 | numbuzin | us_retailers | 未着手 |
+| KR-346 | numbuzin | source_url_2 | 未着手 |
+| KR-347 | KIMJEONGMOON | product_name_en | 未着手 |
+| KR-347 | KIMJEONGMOON | us_retailers | 未着手 |
+| KR-347 | KIMJEONGMOON | source_url_2 | 未着手 |
+| KR-348 | AHC | product_name_en | 未着手 |
+| KR-348 | AHC | us_retailers | 未着手 |
+| KR-348 | AHC | source_url_2 | 未着手 |
+| KR-349 | TOCOBO | product_name_en | 未着手 |
+| KR-349 | TOCOBO | us_retailers | 未着手 |
+| KR-349 | TOCOBO | source_url_2 | 未着手 |
+| KR-350 | SHINGMULNARA | product_name_en | 未着手 |
+| KR-350 | SHINGMULNARA | us_retailers | 未着手 |
+| KR-350 | SHINGMULNARA | source_url_2 | 未着手 |
+| KR-351 | AHC | product_name_en | 未着手 |
+| KR-351 | AHC | us_retailers | 未着手 |
+| KR-351 | AHC | source_url_2 | 未着手 |
+| KR-352 | LAGOM | product_name_en | 未着手 |
+| KR-352 | LAGOM | us_retailers | 未着手 |
+| KR-352 | LAGOM | source_url_2 | 未着手 |
+| KR-353 | AHC | product_name_en | 未着手 |
+| KR-353 | AHC | us_retailers | 未着手 |
+| KR-353 | AHC | source_url_2 | 未着手 |
+| KR-354 | VT Cosmetics | product_name_en | 未着手 |
+| KR-354 | VT Cosmetics | us_retailers | 未着手 |
+| KR-354 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-355 | Dermablock | product_name_en | 未着手 |
+| KR-355 | Dermablock | us_retailers | 未着手 |
+| KR-355 | Dermablock | source_url_2 | 未着手 |
+| KR-356 | Goodal | product_name_en | 未着手 |
+| KR-356 | Goodal | us_retailers | 未着手 |
+| KR-356 | Goodal | source_url_2 | 未着手 |
+| KR-357 | LA ROSEE | product_name_en | 未着手 |
+| KR-357 | LA ROSEE | us_retailers | 未着手 |
+| KR-357 | LA ROSEE | source_url_2 | 未着手 |
+| KR-358 | UIQ | product_name_en | 未着手 |
+| KR-358 | UIQ | us_retailers | 未着手 |
+| KR-358 | UIQ | source_url_2 | 未着手 |
+| KR-359 | NATURE REPUBLIC | product_name_en | 未着手 |
+| KR-359 | NATURE REPUBLIC | us_retailers | 未着手 |
+| KR-359 | NATURE REPUBLIC | source_url_2 | 未着手 |
+| KR-360 | SCINIC | product_name_en | 未着手 |
+| KR-360 | SCINIC | us_retailers | 未着手 |
+| KR-360 | SCINIC | source_url_2 | 未着手 |
+| KR-361 | Beauty of Joseon | product_name_en | 未着手 |
+| KR-361 | Beauty of Joseon | us_retailers | 未着手 |
+| KR-361 | Beauty of Joseon | source_url_2 | 未着手 |
+| KR-362 | 4B:face | product_name_en | 未着手 |
+| KR-362 | 4B:face | us_retailers | 未着手 |
+| KR-362 | 4B:face | source_url_2 | 未着手 |
+| KR-363 | FREBITS | product_name_en | 未着手 |
+| KR-363 | FREBITS | us_retailers | 未着手 |
+| KR-363 | FREBITS | source_url_2 | 未着手 |
+| KR-364 | TOCOBO | product_name_en | 未着手 |
+| KR-364 | TOCOBO | us_retailers | 未着手 |
+| KR-364 | TOCOBO | source_url_2 | 未着手 |
+| KR-365 | MEDIHEAL | product_name_en | 未着手 |
+| KR-365 | MEDIHEAL | us_retailers | 未着手 |
+| KR-365 | MEDIHEAL | source_url_2 | 未着手 |
+| KR-366 | VT Cosmetics | product_name_en | 未着手 |
+| KR-366 | VT Cosmetics | us_retailers | 未着手 |
+| KR-366 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-367 | AROCELL | product_name_en | 未着手 |
+| KR-367 | AROCELL | us_retailers | 未着手 |
+| KR-367 | AROCELL | source_url_2 | 未着手 |
+| KR-368 | MEDIHEAL | product_name_en | 未着手 |
+| KR-368 | MEDIHEAL | us_retailers | 未着手 |
+| KR-368 | MEDIHEAL | source_url_2 | 未着手 |
+| KR-369 | Abib | product_name_en | 未着手 |
+| KR-369 | Abib | us_retailers | 未着手 |
+| KR-369 | Abib | source_url_2 | 未着手 |
+| KR-370 | IOPE | product_name_en | 未着手 |
+| KR-370 | IOPE | us_retailers | 未着手 |
+| KR-370 | IOPE | source_url_2 | 未着手 |
+| KR-371 | KIMJEONGMOON | product_name_en | 未着手 |
+| KR-371 | KIMJEONGMOON | us_retailers | 未着手 |
+| KR-371 | KIMJEONGMOON | source_url_2 | 未着手 |
+| KR-372 | MEDIHEAL | product_name_en | 未着手 |
+| KR-372 | MEDIHEAL | us_retailers | 未着手 |
+| KR-372 | MEDIHEAL | source_url_2 | 未着手 |
+| KR-374 | BRING GREEN | product_name_en | 未着手 |
+| KR-374 | BRING GREEN | us_retailers | 未着手 |
+| KR-374 | BRING GREEN | source_url_2 | 未着手 |
+| KR-375 | numbuzin | product_name_en | 未着手 |
+| KR-375 | numbuzin | us_retailers | 未着手 |
+| KR-375 | numbuzin | source_url_2 | 未着手 |
+| KR-376 | Biodance | product_name_en | 未着手 |
+| KR-376 | Biodance | us_retailers | 未着手 |
+| KR-376 | Biodance | source_url_2 | 未着手 |
+| KR-377 | SKINFOOD | product_name_en | 未着手 |
+| KR-377 | SKINFOOD | us_retailers | 未着手 |
+| KR-377 | SKINFOOD | source_url_2 | 未着手 |
+| KR-378 | DEWYTREE | product_name_en | 未着手 |
+| KR-378 | DEWYTREE | us_retailers | 未着手 |
+| KR-378 | DEWYTREE | source_url_2 | 未着手 |
+| KR-379 | Dr.FORHAIR | product_name_en | 未着手 |
+| KR-379 | Dr.FORHAIR | us_retailers | 未着手 |
+| KR-379 | Dr.FORHAIR | source_url_2 | 未着手 |
+| KR-380 | toun28 | product_name_en | 未着手 |
+| KR-380 | toun28 | us_retailers | 未着手 |
+| KR-380 | toun28 | source_url_2 | 未着手 |
+| KR-381 | BEYOND | product_name_en | 未着手 |
+| KR-381 | BEYOND | us_retailers | 未着手 |
+| KR-381 | BEYOND | source_url_2 | 未着手 |
+| KR-382 | Ryo | product_name_en | 未着手 |
+| KR-382 | Ryo | us_retailers | 未着手 |
+| KR-382 | Ryo | source_url_2 | 未着手 |
+| KR-383 | Dr.FORHAIR | product_name_en | 未着手 |
+| KR-383 | Dr.FORHAIR | us_retailers | 未着手 |
+| KR-383 | Dr.FORHAIR | source_url_2 | 未着手 |
+| KR-384 | LABO-H | product_name_en | 未着手 |
+| KR-384 | LABO-H | us_retailers | 未着手 |
+| KR-384 | LABO-H | source_url_2 | 未着手 |
+| KR-385 | espoir | product_name_en | 未着手 |
+| KR-385 | espoir | us_retailers | 未着手 |
+| KR-385 | espoir | source_url_2 | 未着手 |
+| KR-386 | NAMING | product_name_en | 未着手 |
+| KR-386 | NAMING | us_retailers | 未着手 |
+| KR-386 | NAMING | source_url_2 | 未着手 |
+| KR-387 | CLIO | product_name_en | 未着手 |
+| KR-387 | CLIO | us_retailers | 未着手 |
+| KR-387 | CLIO | source_url_2 | 未着手 |
+| KR-388 | NAMING | product_name_en | 未着手 |
+| KR-388 | NAMING | us_retailers | 未着手 |
+| KR-388 | NAMING | source_url_2 | 未着手 |
+| KR-389 | JUNGSAEMMOOL | product_name_en | 未着手 |
+| KR-389 | JUNGSAEMMOOL | us_retailers | 未着手 |
+| KR-389 | JUNGSAEMMOOL | source_url_2 | 未着手 |
+| KR-390 | rom&nd | product_name_en | 未着手 |
+| KR-390 | rom&nd | us_retailers | 未着手 |
+| KR-390 | rom&nd | source_url_2 | 未着手 |
+| KR-391 | JAVIN DE SEOUL | product_name_en | 未着手 |
+| KR-391 | JAVIN DE SEOUL | us_retailers | 未着手 |
+| KR-391 | JAVIN DE SEOUL | source_url_2 | 未着手 |
+| KR-392 | hince | product_name_en | 未着手 |
+| KR-392 | hince | us_retailers | 未着手 |
+| KR-392 | hince | source_url_2 | 未着手 |
+| KR-393 | VDL | product_name_en | 未着手 |
+| KR-393 | VDL | us_retailers | 未着手 |
+| KR-393 | VDL | source_url_2 | 未着手 |
+| KR-394 | GIVERNY | product_name_en | 未着手 |
+| KR-394 | GIVERNY | us_retailers | 未着手 |
+| KR-394 | GIVERNY | source_url_2 | 未着手 |
+| KR-395 | KUNDAL | product_name_en | 未着手 |
+| KR-395 | KUNDAL | us_retailers | 未着手 |
+| KR-395 | KUNDAL | source_url_2 | 未着手 |
+| KR-396 | W.DRESSROOM | product_name_en | 未着手 |
+| KR-396 | W.DRESSROOM | us_retailers | 未着手 |
+| KR-396 | W.DRESSROOM | source_url_2 | 未着手 |
+| KR-397 | ma:nyo | product_name_en | 未着手 |
+| KR-397 | ma:nyo | us_retailers | 未着手 |
+| KR-397 | ma:nyo | source_url_2 | 未着手 |
+| KR-398 | primera | product_name_en | 未着手 |
+| KR-398 | primera | us_retailers | 未着手 |
+| KR-398 | primera | source_url_2 | 未着手 |
+| KR-399 | beplain | product_name_en | 未着手 |
+| KR-399 | beplain | us_retailers | 未着手 |
+| KR-399 | beplain | source_url_2 | 未着手 |
+| KR-400 | ma:nyo | product_name_en | 未着手 |
+| KR-400 | ma:nyo | us_retailers | 未着手 |
+| KR-400 | ma:nyo | source_url_2 | 未着手 |
+| KR-401 | mixsoon | product_name_en | 未着手 |
+| KR-401 | mixsoon | us_retailers | 未着手 |
+| KR-401 | mixsoon | source_url_2 | 未着手 |
+| KR-402 | THANK YOU FARMER | product_name_en | 未着手 |
+| KR-402 | THANK YOU FARMER | us_retailers | 未着手 |
+| KR-402 | THANK YOU FARMER | source_url_2 | 未着手 |
+| KR-403 | innisfree | product_name_en | 未着手 |
+| KR-403 | innisfree | us_retailers | 未着手 |
+| KR-403 | innisfree | source_url_2 | 未着手 |
+| KR-404 | Hanskin | product_name_en | 未着手 |
+| KR-404 | Hanskin | us_retailers | 未着手 |
+| KR-404 | Hanskin | source_url_2 | 未着手 |
+| KR-405 | ma:nyo | product_name_en | 未着手 |
+| KR-405 | ma:nyo | us_retailers | 未着手 |
+| KR-405 | ma:nyo | source_url_2 | 未着手 |
+| KR-406 | Hanskin | product_name_en | 未着手 |
+| KR-406 | Hanskin | us_retailers | 未着手 |
+| KR-406 | Hanskin | source_url_2 | 未着手 |
+| KR-407 | LAGOM | product_name_en | 未着手 |
+| KR-407 | LAGOM | us_retailers | 未着手 |
+| KR-407 | LAGOM | source_url_2 | 未着手 |
+| KR-408 | numbuzin | product_name_en | 未着手 |
+| KR-408 | numbuzin | us_retailers | 未着手 |
+| KR-408 | numbuzin | source_url_2 | 未着手 |
+| KR-409 | Sulwhasoo | product_name_en | 未着手 |
+| KR-409 | Sulwhasoo | us_retailers | 未着手 |
+| KR-409 | Sulwhasoo | source_url_2 | 未着手 |
+| KR-410 | irecipe | product_name_en | 未着手 |
+| KR-410 | irecipe | us_retailers | 未着手 |
+| KR-410 | irecipe | source_url_2 | 未着手 |
+| KR-411 | BRTC | product_name_en | 未着手 |
+| KR-411 | BRTC | us_retailers | 未着手 |
+| KR-411 | BRTC | source_url_2 | 未着手 |
+| KR-412 | SKIN1004 | product_name_en | 未着手 |
+| KR-412 | SKIN1004 | us_retailers | 未着手 |
+| KR-412 | SKIN1004 | source_url_2 | 未着手 |
+| KR-413 | GRAYMELIN | product_name_en | 未着手 |
+| KR-413 | GRAYMELIN | us_retailers | 未着手 |
+| KR-413 | GRAYMELIN | source_url_2 | 未着手 |
+| KR-414 | FROM LABS | product_name_en | 未着手 |
+| KR-414 | FROM LABS | us_retailers | 未着手 |
+| KR-414 | FROM LABS | source_url_2 | 未着手 |
+| KR-415 | miseenscene | product_name_en | 未着手 |
+| KR-415 | miseenscene | us_retailers | 未着手 |
+| KR-415 | miseenscene | source_url_2 | 未着手 |
+| KR-416 | J SOOP | product_name_en | 未着手 |
+| KR-416 | J SOOP | us_retailers | 未着手 |
+| KR-416 | J SOOP | source_url_2 | 未着手 |
+| KR-417 | GROWUS | product_name_en | 未着手 |
+| KR-417 | GROWUS | us_retailers | 未着手 |
+| KR-417 | GROWUS | source_url_2 | 未着手 |
+| KR-418 | Kerasys | product_name_en | 未着手 |
+| KR-418 | Kerasys | us_retailers | 未着手 |
+| KR-418 | Kerasys | source_url_2 | 未着手 |
+| KR-419 | moremo | product_name_en | 未着手 |
+| KR-419 | moremo | us_retailers | 未着手 |
+| KR-419 | moremo | source_url_2 | 未着手 |
+| KR-420 | ILLIYOON | product_name_en | 未着手 |
+| KR-420 | ILLIYOON | us_retailers | 未着手 |
+| KR-420 | ILLIYOON | source_url_2 | 未着手 |
+| KR-421 | HAPPY BATH | product_name_en | 未着手 |
+| KR-421 | HAPPY BATH | us_retailers | 未着手 |
+| KR-421 | HAPPY BATH | source_url_2 | 未着手 |
+| KR-422 | VT Cosmetics | product_name_en | 未着手 |
+| KR-422 | VT Cosmetics | us_retailers | 未着手 |
+| KR-422 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-423 | ILLIYOON | product_name_en | 未着手 |
+| KR-423 | ILLIYOON | us_retailers | 未着手 |
+| KR-423 | ILLIYOON | source_url_2 | 未着手 |
+| KR-424 | HAPPY BATH | product_name_en | 未着手 |
+| KR-424 | HAPPY BATH | us_retailers | 未着手 |
+| KR-424 | HAPPY BATH | source_url_2 | 未着手 |
+| KR-425 | ILLIYOON | product_name_en | 未着手 |
+| KR-425 | ILLIYOON | us_retailers | 未着手 |
+| KR-425 | ILLIYOON | source_url_2 | 未着手 |
+| KR-426 | VT Cosmetics | product_name_en | 未着手 |
+| KR-426 | VT Cosmetics | us_retailers | 未着手 |
+| KR-426 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-427 | AHC | product_name_en | 未着手 |
+| KR-427 | AHC | us_retailers | 未着手 |
+| KR-427 | AHC | source_url_2 | 未着手 |
+| KR-428 | AHC | product_name_en | 未着手 |
+| KR-428 | AHC | us_retailers | 未着手 |
+| KR-428 | AHC | source_url_2 | 未着手 |
+| KR-429 | BIOHEAL BOH | product_name_en | 未着手 |
+| KR-429 | BIOHEAL BOH | us_retailers | 未着手 |
+| KR-429 | BIOHEAL BOH | source_url_2 | 未着手 |
+| KR-430 | AHC | product_name_en | 未着手 |
+| KR-430 | AHC | us_retailers | 未着手 |
+| KR-430 | AHC | source_url_2 | 未着手 |
+| KR-431 | IOPE | product_name_en | 未着手 |
+| KR-431 | IOPE | us_retailers | 未着手 |
+| KR-431 | IOPE | source_url_2 | 未着手 |
+| KR-432 | Goodal | product_name_en | 未着手 |
+| KR-432 | Goodal | us_retailers | 未着手 |
+| KR-432 | Goodal | source_url_2 | 未着手 |
+| KR-433 | CENTELLIAN24 | product_name_en | 未着手 |
+| KR-433 | CENTELLIAN24 | us_retailers | 未着手 |
+| KR-433 | CENTELLIAN24 | source_url_2 | 未着手 |
+| KR-434 | O HUI | product_name_en | 未着手 |
+| KR-434 | O HUI | us_retailers | 未着手 |
+| KR-434 | O HUI | source_url_2 | 未着手 |
+| KR-435 | S.NATURE | product_name_en | 未着手 |
+| KR-435 | S.NATURE | us_retailers | 未着手 |
+| KR-435 | S.NATURE | source_url_2 | 未着手 |
+| KR-436 | AHC | product_name_en | 未着手 |
+| KR-436 | AHC | us_retailers | 未着手 |
+| KR-436 | AHC | source_url_2 | 未着手 |
+| KR-437 | HERA | product_name_en | 未着手 |
+| KR-437 | HERA | us_retailers | 未着手 |
+| KR-437 | HERA | source_url_2 | 未着手 |
+| KR-438 | AHC | product_name_en | 未着手 |
+| KR-438 | AHC | us_retailers | 未着手 |
+| KR-438 | AHC | source_url_2 | 未着手 |
+| KR-439 | BEYOND | product_name_en | 未着手 |
+| KR-439 | BEYOND | us_retailers | 未着手 |
+| KR-439 | BEYOND | source_url_2 | 未着手 |
+| KR-441 | ILLIYOON | product_name_en | 未着手 |
+| KR-441 | ILLIYOON | us_retailers | 未着手 |
+| KR-441 | ILLIYOON | source_url_2 | 未着手 |
+| KR-442 | KUNDAL | product_name_en | 未着手 |
+| KR-442 | KUNDAL | us_retailers | 未着手 |
+| KR-442 | KUNDAL | source_url_2 | 未着手 |
+| KR-443 | BEYOND | product_name_en | 未着手 |
+| KR-443 | BEYOND | us_retailers | 未着手 |
+| KR-443 | BEYOND | source_url_2 | 未着手 |
+| KR-444 | VT Cosmetics | product_name_en | 未着手 |
+| KR-444 | VT Cosmetics | us_retailers | 未着手 |
+| KR-444 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-445 | ATOPALM | product_name_en | 未着手 |
+| KR-445 | ATOPALM | us_retailers | 未着手 |
+| KR-445 | ATOPALM | source_url_2 | 未着手 |
+| KR-446 | miseenscene | product_name_en | 未着手 |
+| KR-446 | miseenscene | us_retailers | 未着手 |
+| KR-446 | miseenscene | source_url_2 | 未着手 |
+| KR-448 | CURLY SHYLL | product_name_en | 未着手 |
+| KR-448 | CURLY SHYLL | us_retailers | 未着手 |
+| KR-448 | CURLY SHYLL | source_url_2 | 未着手 |
+| KR-449 | AYUNCHE | product_name_en | 未着手 |
+| KR-449 | AYUNCHE | us_retailers | 未着手 |
+| KR-449 | AYUNCHE | source_url_2 | 未着手 |
+| KR-450 | miseenscene | product_name_en | 未着手 |
+| KR-450 | miseenscene | us_retailers | 未着手 |
+| KR-450 | miseenscene | source_url_2 | 未着手 |
+| KR-451 | miseenscene | product_name_en | 未着手 |
+| KR-451 | miseenscene | us_retailers | 未着手 |
+| KR-451 | miseenscene | source_url_2 | 未着手 |
+| KR-452 | Kerasys | product_name_en | 未着手 |
+| KR-452 | Kerasys | us_retailers | 未着手 |
+| KR-452 | Kerasys | source_url_2 | 未着手 |
+| KR-453 | d'Alba | product_name_en | 未着手 |
+| KR-453 | d'Alba | us_retailers | 未着手 |
+| KR-453 | d'Alba | source_url_2 | 未着手 |
+| KR-454 | HAIR+ | product_name_en | 未着手 |
+| KR-454 | HAIR+ | us_retailers | 未着手 |
+| KR-454 | HAIR+ | source_url_2 | 未着手 |
+| KR-455 | BEYOND | product_name_en | 未着手 |
+| KR-455 | BEYOND | us_retailers | 未着手 |
+| KR-455 | BEYOND | source_url_2 | 未着手 |
+| KR-456 | Huxley | product_name_en | 未着手 |
+| KR-456 | Huxley | us_retailers | 未着手 |
+| KR-456 | Huxley | source_url_2 | 未着手 |
+| KR-457 | W.DRESSROOM | product_name_en | 未着手 |
+| KR-457 | W.DRESSROOM | us_retailers | 未着手 |
+| KR-457 | W.DRESSROOM | source_url_2 | 未着手 |
+| KR-458 | ILLIYOON | product_name_en | 未着手 |
+| KR-458 | ILLIYOON | us_retailers | 未着手 |
+| KR-458 | ILLIYOON | source_url_2 | 未着手 |
+| KR-459 | tamburins | product_name_en | 未着手 |
+| KR-459 | tamburins | us_retailers | 未着手 |
+| KR-459 | tamburins | source_url_2 | 未着手 |
+| KR-460 | TOCOBO | product_name_en | 未着手 |
+| KR-460 | TOCOBO | us_retailers | 未着手 |
+| KR-460 | TOCOBO | source_url_2 | 未着手 |
+| KR-461 | bonamedusa | product_name_en | 未着手 |
+| KR-461 | bonamedusa | us_retailers | 未着手 |
+| KR-461 | bonamedusa | source_url_2 | 未着手 |
+| KR-462 | TONYMOLY | product_name_en | 未着手 |
+| KR-462 | TONYMOLY | us_retailers | 未着手 |
+| KR-462 | TONYMOLY | source_url_2 | 未着手 |
+| KR-463 | tamburins | product_name_en | 未着手 |
+| KR-463 | tamburins | us_retailers | 未着手 |
+| KR-463 | tamburins | source_url_2 | 未着手 |
+| KR-464 | SKINFOOD | product_name_en | 未着手 |
+| KR-464 | SKINFOOD | us_retailers | 未着手 |
+| KR-464 | SKINFOOD | source_url_2 | 未着手 |
+| KR-465 | SKINFOOD | product_name_en | 未着手 |
+| KR-465 | SKINFOOD | us_retailers | 未着手 |
+| KR-465 | SKINFOOD | source_url_2 | 未着手 |
+| KR-467 | innisfree | product_name_en | 未着手 |
+| KR-467 | innisfree | us_retailers | 未着手 |
+| KR-467 | innisfree | source_url_2 | 未着手 |
+| KR-468 | HANYUL | product_name_en | 未着手 |
+| KR-468 | HANYUL | us_retailers | 未着手 |
+| KR-468 | HANYUL | source_url_2 | 未着手 |
+| KR-469 | HANYUL | product_name_en | 未着手 |
+| KR-469 | HANYUL | us_retailers | 未着手 |
+| KR-469 | HANYUL | source_url_2 | 未着手 |
+| KR-470 | I'm from | product_name_en | 未着手 |
+| KR-470 | I'm from | us_retailers | 未着手 |
+| KR-470 | I'm from | source_url_2 | 未着手 |
+| KR-471 | SKINFOOD | product_name_en | 未着手 |
+| KR-471 | SKINFOOD | us_retailers | 未着手 |
+| KR-471 | SKINFOOD | source_url_2 | 未着手 |
+| KR-472 | innisfree | product_name_en | 未着手 |
+| KR-472 | innisfree | us_retailers | 未着手 |
+| KR-472 | innisfree | source_url_2 | 未着手 |
+| KR-473 | BRING GREEN | product_name_en | 未着手 |
+| KR-473 | BRING GREEN | us_retailers | 未着手 |
+| KR-473 | BRING GREEN | source_url_2 | 未着手 |
+| KR-474 | HANYUL | product_name_en | 未着手 |
+| KR-474 | HANYUL | us_retailers | 未着手 |
+| KR-474 | HANYUL | source_url_2 | 未着手 |
+| KR-475 | KoY | product_name_en | 未着手 |
+| KR-475 | KoY | us_retailers | 未着手 |
+| KR-475 | KoY | source_url_2 | 未着手 |
+| KR-476 | Lab.it | product_name_en | 未着手 |
+| KR-476 | Lab.it | us_retailers | 未着手 |
+| KR-476 | Lab.it | source_url_2 | 未着手 |
+| KR-478 | CHARMZONE | product_name_en | 未着手 |
+| KR-478 | CHARMZONE | us_retailers | 未着手 |
+| KR-478 | CHARMZONE | source_url_2 | 未着手 |
+| KR-479 | DR.PLINUS | product_name_en | 未着手 |
+| KR-479 | DR.PLINUS | us_retailers | 未着手 |
+| KR-479 | DR.PLINUS | source_url_2 | 未着手 |
+| KR-480 | ShionLe | product_name_en | 未着手 |
+| KR-480 | ShionLe | us_retailers | 未着手 |
+| KR-480 | ShionLe | source_url_2 | 未着手 |
+| KR-481 | S.NATURE | product_name_en | 未着手 |
+| KR-481 | S.NATURE | us_retailers | 未着手 |
+| KR-481 | S.NATURE | source_url_2 | 未着手 |
+| KR-482 | makeprem | product_name_en | 未着手 |
+| KR-482 | makeprem | us_retailers | 未着手 |
+| KR-482 | makeprem | source_url_2 | 未着手 |
+| KR-483 | VT Cosmetics | product_name_en | 未着手 |
+| KR-483 | VT Cosmetics | us_retailers | 未着手 |
+| KR-483 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-484 | THE FACE SHOP | product_name_en | 未着手 |
+| KR-484 | THE FACE SHOP | us_retailers | 未着手 |
+| KR-484 | THE FACE SHOP | source_url_2 | 未着手 |
+| KR-485 | ma:nyo | product_name_en | 未着手 |
+| KR-485 | ma:nyo | us_retailers | 未着手 |
+| KR-485 | ma:nyo | source_url_2 | 未着手 |
+| KR-486 | HERA | product_name_en | 未着手 |
+| KR-486 | HERA | us_retailers | 未着手 |
+| KR-486 | HERA | source_url_2 | 未着手 |
+| KR-487 | UIQ | product_name_en | 未着手 |
+| KR-487 | UIQ | us_retailers | 未着手 |
+| KR-487 | UIQ | source_url_2 | 未着手 |
+| KR-488 | mommy care | product_name_en | 未着手 |
+| KR-488 | mommy care | us_retailers | 未着手 |
+| KR-488 | mommy care | source_url_2 | 未着手 |
+| KR-489 | Cell Fusion C | product_name_en | 未着手 |
+| KR-489 | Cell Fusion C | us_retailers | 未着手 |
+| KR-489 | Cell Fusion C | source_url_2 | 未着手 |
+| KR-490 | DERMATORY | product_name_en | 未着手 |
+| KR-490 | DERMATORY | us_retailers | 未着手 |
+| KR-490 | DERMATORY | source_url_2 | 未着手 |
+| KR-492 | numbuzin | product_name_en | 未着手 |
+| KR-492 | numbuzin | us_retailers | 未着手 |
+| KR-492 | numbuzin | source_url_2 | 未着手 |
+| KR-493 | MEDIPEEL | product_name_en | 未着手 |
+| KR-493 | MEDIPEEL | us_retailers | 未着手 |
+| KR-493 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-494 | SKINFOOD | product_name_en | 未着手 |
+| KR-494 | SKINFOOD | us_retailers | 未着手 |
+| KR-494 | SKINFOOD | source_url_2 | 未着手 |
+| KR-495 | VT Cosmetics | product_name_en | 未着手 |
+| KR-495 | VT Cosmetics | us_retailers | 未着手 |
+| KR-495 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-496 | MEDIHEAL | product_name_en | 未着手 |
+| KR-496 | MEDIHEAL | us_retailers | 未着手 |
+| KR-496 | MEDIHEAL | source_url_2 | 未着手 |
+| KR-497 | MEDIPEEL | product_name_en | 未着手 |
+| KR-497 | MEDIPEEL | us_retailers | 未着手 |
+| KR-497 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-498 | fromrier | product_name_en | 未着手 |
+| KR-498 | fromrier | us_retailers | 未着手 |
+| KR-498 | fromrier | source_url_2 | 未着手 |
+| KR-499 | athé | product_name_en | 未着手 |
+| KR-499 | athé | us_retailers | 未着手 |
+| KR-499 | athé | source_url_2 | 未着手 |
+| KR-500 | d'Alba | product_name_en | 未着手 |
+| KR-500 | d'Alba | us_retailers | 未着手 |
+| KR-500 | d'Alba | source_url_2 | 未着手 |
+| KR-501 | MEDIHEAL | product_name_en | 未着手 |
+| KR-501 | MEDIHEAL | us_retailers | 未着手 |
+| KR-501 | MEDIHEAL | source_url_2 | 未着手 |
+| KR-502 | SCINIC | product_name_en | 未着手 |
+| KR-502 | SCINIC | us_retailers | 未着手 |
+| KR-502 | SCINIC | source_url_2 | 未着手 |
+| KR-503 | TOCOBO | product_name_en | 未着手 |
+| KR-503 | TOCOBO | us_retailers | 未着手 |
+| KR-503 | TOCOBO | source_url_2 | 未着手 |
+| KR-504 | innisfree | product_name_en | 未着手 |
+| KR-504 | innisfree | us_retailers | 未着手 |
+| KR-504 | innisfree | source_url_2 | 未着手 |
+| KR-505 | SCINIC | product_name_en | 未着手 |
+| KR-505 | SCINIC | us_retailers | 未着手 |
+| KR-505 | SCINIC | source_url_2 | 未着手 |
+| KR-506 | Lowlize | product_name_en | 未着手 |
+| KR-506 | Lowlize | us_retailers | 未着手 |
+| KR-506 | Lowlize | source_url_2 | 未着手 |
+| KR-507 | espoir | product_name_en | 未着手 |
+| KR-507 | espoir | us_retailers | 未着手 |
+| KR-507 | espoir | source_url_2 | 未着手 |
+| KR-508 | Beauty of Joseon | product_name_en | 未着手 |
+| KR-508 | Beauty of Joseon | us_retailers | 未着手 |
+| KR-508 | Beauty of Joseon | source_url_2 | 未着手 |
+| KR-509 | TOCOBO | product_name_en | 未着手 |
+| KR-509 | TOCOBO | us_retailers | 未着手 |
+| KR-509 | TOCOBO | source_url_2 | 未着手 |
+| KR-510 | irecipe | product_name_en | 未着手 |
+| KR-510 | irecipe | us_retailers | 未着手 |
+| KR-510 | irecipe | source_url_2 | 未着手 |
+| KR-511 | bonamedusa | product_name_en | 未着手 |
+| KR-511 | bonamedusa | us_retailers | 未着手 |
+| KR-511 | bonamedusa | source_url_2 | 未着手 |
+| KR-512 | BANILA CO | product_name_en | 未着手 |
+| KR-512 | BANILA CO | us_retailers | 未着手 |
+| KR-512 | BANILA CO | source_url_2 | 未着手 |
+| KR-513 | Mamonde | product_name_en | 未着手 |
+| KR-513 | Mamonde | us_retailers | 未着手 |
+| KR-513 | Mamonde | source_url_2 | 未着手 |
+| KR-514 | beplain | product_name_en | 未着手 |
+| KR-514 | beplain | us_retailers | 未着手 |
+| KR-514 | beplain | source_url_2 | 未着手 |
+| KR-515 | Dr.Althea | product_name_en | 未着手 |
+| KR-515 | Dr.Althea | us_retailers | 未着手 |
+| KR-515 | Dr.Althea | source_url_2 | 未着手 |
+| KR-516 | Dr.G | product_name_en | 未着手 |
+| KR-516 | Dr.G | us_retailers | 未着手 |
+| KR-516 | Dr.G | source_url_2 | 未着手 |
+| KR-517 | BANILA CO | product_name_en | 未着手 |
+| KR-517 | BANILA CO | us_retailers | 未着手 |
+| KR-517 | BANILA CO | source_url_2 | 未着手 |
+| KR-518 | ma:nyo | product_name_en | 未着手 |
+| KR-518 | ma:nyo | us_retailers | 未着手 |
+| KR-518 | ma:nyo | source_url_2 | 未着手 |
+| KR-519 | S.NATURE | product_name_en | 未着手 |
+| KR-519 | S.NATURE | us_retailers | 未着手 |
+| KR-519 | S.NATURE | source_url_2 | 未着手 |
+| KR-520 | APRILSKIN | product_name_en | 未着手 |
+| KR-520 | APRILSKIN | us_retailers | 未着手 |
+| KR-520 | APRILSKIN | source_url_2 | 未着手 |
+| KR-521 | PO:DL | product_name_en | 未着手 |
+| KR-521 | PO:DL | us_retailers | 未着手 |
+| KR-521 | PO:DL | source_url_2 | 未着手 |
+| KR-522 | heimish | product_name_en | 未着手 |
+| KR-522 | heimish | us_retailers | 未着手 |
+| KR-522 | heimish | source_url_2 | 未着手 |
+| KR-523 | UIQ | product_name_en | 未着手 |
+| KR-523 | UIQ | us_retailers | 未着手 |
+| KR-523 | UIQ | source_url_2 | 未着手 |
+| KR-524 | Am:Tree | product_name_en | 未着手 |
+| KR-524 | Am:Tree | us_retailers | 未着手 |
+| KR-524 | Am:Tree | source_url_2 | 未着手 |
+| KR-525 | BIOHEAL BOH | product_name_en | 未着手 |
+| KR-525 | BIOHEAL BOH | us_retailers | 未着手 |
+| KR-525 | BIOHEAL BOH | source_url_2 | 未着手 |
+| KR-526 | SHINGMULNARA | product_name_en | 未着手 |
+| KR-526 | SHINGMULNARA | us_retailers | 未着手 |
+| KR-526 | SHINGMULNARA | source_url_2 | 未着手 |
+| KR-527 | irecipe | product_name_en | 未着手 |
+| KR-527 | irecipe | us_retailers | 未着手 |
+| KR-527 | irecipe | source_url_2 | 未着手 |
+| KR-528 | Barle | product_name_en | 未着手 |
+| KR-528 | Barle | us_retailers | 未着手 |
+| KR-528 | Barle | source_url_2 | 未着手 |
+| KR-529 | Torhop | product_name_en | 未着手 |
+| KR-529 | Torhop | us_retailers | 未着手 |
+| KR-529 | Torhop | source_url_2 | 未着手 |
+| KR-530 | SKINFOOD | product_name_en | 未着手 |
+| KR-530 | SKINFOOD | us_retailers | 未着手 |
+| KR-530 | SKINFOOD | source_url_2 | 未着手 |
+| KR-531 | I'm from | product_name_en | 未着手 |
+| KR-531 | I'm from | us_retailers | 未着手 |
+| KR-531 | I'm from | source_url_2 | 未着手 |
+| KR-532 | belif | product_name_en | 未着手 |
+| KR-532 | belif | us_retailers | 未着手 |
+| KR-532 | belif | source_url_2 | 未着手 |
+| KR-533 | HANYUL | product_name_en | 未着手 |
+| KR-533 | HANYUL | us_retailers | 未着手 |
+| KR-533 | HANYUL | source_url_2 | 未着手 |
+| KR-534 | VT Cosmetics | product_name_en | 未着手 |
+| KR-534 | VT Cosmetics | us_retailers | 未着手 |
+| KR-534 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-535 | VT Cosmetics | product_name_en | 未着手 |
+| KR-535 | VT Cosmetics | us_retailers | 未着手 |
+| KR-535 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-536 | VT Cosmetics | product_name_en | 未着手 |
+| KR-536 | VT Cosmetics | us_retailers | 未着手 |
+| KR-536 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-537 | THE FACE SHOP | product_name_en | 未着手 |
+| KR-537 | THE FACE SHOP | us_retailers | 未着手 |
+| KR-537 | THE FACE SHOP | source_url_2 | 未着手 |
+| KR-538 | JAYJUN | product_name_en | 未着手 |
+| KR-538 | JAYJUN | us_retailers | 未着手 |
+| KR-538 | JAYJUN | source_url_2 | 未着手 |
+| KR-539 | Sulwhasoo | product_name_en | 未着手 |
+| KR-539 | Sulwhasoo | us_retailers | 未着手 |
+| KR-539 | Sulwhasoo | source_url_2 | 未着手 |
+| KR-540 | mimo by MAMONDE | product_name_en | 未着手 |
+| KR-540 | mimo by MAMONDE | us_retailers | 未着手 |
+| KR-540 | mimo by MAMONDE | source_url_2 | 未着手 |
+| KR-541 | cellontia | product_name_en | 未着手 |
+| KR-541 | cellontia | us_retailers | 未着手 |
+| KR-541 | cellontia | source_url_2 | 未着手 |
+| KR-542 | ma:nyo | product_name_en | 未着手 |
+| KR-542 | ma:nyo | us_retailers | 未着手 |
+| KR-542 | ma:nyo | source_url_2 | 未着手 |
+| KR-543 | ROUND LAB | product_name_en | 未着手 |
+| KR-543 | ROUND LAB | us_retailers | 未着手 |
+| KR-543 | ROUND LAB | source_url_2 | 未着手 |
+| KR-544 | The Whoo | product_name_en | 未着手 |
+| KR-544 | The Whoo | us_retailers | 未着手 |
+| KR-544 | The Whoo | source_url_2 | 未着手 |
+| KR-545 | ARZTIN | product_name_en | 未着手 |
+| KR-545 | ARZTIN | us_retailers | 未着手 |
+| KR-545 | ARZTIN | source_url_2 | 未着手 |
+| KR-546 | d'Alba | product_name_en | 未着手 |
+| KR-546 | d'Alba | us_retailers | 未着手 |
+| KR-546 | d'Alba | source_url_2 | 未着手 |
+| KR-547 | LANEIGE | product_name_en | 未着手 |
+| KR-547 | LANEIGE | us_retailers | 未着手 |
+| KR-547 | LANEIGE | source_url_2 | 未着手 |
+| KR-548 | AROMATICA | product_name_en | 未着手 |
+| KR-548 | AROMATICA | us_retailers | 未着手 |
+| KR-548 | AROMATICA | source_url_2 | 未着手 |
+| KR-549 | Huxley | product_name_en | 未着手 |
+| KR-549 | Huxley | us_retailers | 未着手 |
+| KR-549 | Huxley | source_url_2 | 未着手 |
+| KR-550 | Dr.Bio | product_name_en | 未着手 |
+| KR-550 | Dr.Bio | us_retailers | 未着手 |
+| KR-550 | Dr.Bio | source_url_2 | 未着手 |
+| KR-551 | AROMATICA | product_name_en | 未着手 |
+| KR-551 | AROMATICA | us_retailers | 未着手 |
+| KR-551 | AROMATICA | source_url_2 | 未着手 |
+| KR-552 | DermaB | product_name_en | 未着手 |
+| KR-552 | DermaB | us_retailers | 未着手 |
+| KR-552 | DermaB | source_url_2 | 未着手 |
+| KR-553 | HAPPY BATH | product_name_en | 未着手 |
+| KR-553 | HAPPY BATH | us_retailers | 未着手 |
+| KR-553 | HAPPY BATH | source_url_2 | 未着手 |
+| KR-554 | ILLIYOON | product_name_en | 未着手 |
+| KR-554 | ILLIYOON | us_retailers | 未着手 |
+| KR-554 | ILLIYOON | source_url_2 | 未着手 |
+| KR-555 | WHIPPED | product_name_en | 未着手 |
+| KR-555 | WHIPPED | us_retailers | 未着手 |
+| KR-555 | WHIPPED | source_url_2 | 未着手 |
+| KR-556 | THE FACE SHOP | product_name_en | 未着手 |
+| KR-556 | THE FACE SHOP | us_retailers | 未着手 |
+| KR-556 | THE FACE SHOP | source_url_2 | 未着手 |
+| KR-557 | BEYOND | product_name_en | 未着手 |
+| KR-557 | BEYOND | us_retailers | 未着手 |
+| KR-557 | BEYOND | source_url_2 | 未着手 |
+| KR-558 | medicube | product_name_en | 未着手 |
+| KR-558 | medicube | us_retailers | 未着手 |
+| KR-558 | medicube | source_url_2 | 未着手 |
+| KR-559 | MEDIPEEL | product_name_en | 未着手 |
+| KR-559 | MEDIPEEL | us_retailers | 未着手 |
+| KR-559 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-560 | MEDIPEEL | product_name_en | 未着手 |
+| KR-560 | MEDIPEEL | us_retailers | 未着手 |
+| KR-560 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-561 | MEDIPEEL | product_name_en | 未着手 |
+| KR-561 | MEDIPEEL | us_retailers | 未着手 |
+| KR-561 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-562 | CHARDE | product_name_en | 未着手 |
+| KR-562 | CHARDE | us_retailers | 未着手 |
+| KR-562 | CHARDE | source_url_2 | 未着手 |
+| KR-563 | CKD Guaranteed | product_name_en | 未着手 |
+| KR-563 | CKD Guaranteed | us_retailers | 未着手 |
+| KR-563 | CKD Guaranteed | source_url_2 | 未着手 |
+| KR-564 | Sulwhasoo | product_name_en | 未着手 |
+| KR-564 | Sulwhasoo | us_retailers | 未着手 |
+| KR-564 | Sulwhasoo | source_url_2 | 未着手 |
+| KR-565 | COSRX | product_name_en | 未着手 |
+| KR-565 | COSRX | us_retailers | 未着手 |
+| KR-565 | COSRX | source_url_2 | 未着手 |
+| KR-566 | me factory | product_name_en | 未着手 |
+| KR-566 | me factory | us_retailers | 未着手 |
+| KR-566 | me factory | source_url_2 | 未着手 |
+| KR-567 | MEDIPEEL | product_name_en | 未着手 |
+| KR-567 | MEDIPEEL | us_retailers | 未着手 |
+| KR-567 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-568 | AROCELL | product_name_en | 未着手 |
+| KR-568 | AROCELL | us_retailers | 未着手 |
+| KR-568 | AROCELL | source_url_2 | 未着手 |
+| KR-569 | bewants | product_name_en | 未着手 |
+| KR-569 | bewants | us_retailers | 未着手 |
+| KR-569 | bewants | source_url_2 | 未着手 |
+| KR-570 | Abib | product_name_en | 未着手 |
+| KR-570 | Abib | us_retailers | 未着手 |
+| KR-570 | Abib | source_url_2 | 未着手 |
+| KR-571 | JUNGSAEMMOOL | product_name_en | 未着手 |
+| KR-571 | JUNGSAEMMOOL | us_retailers | 未着手 |
+| KR-571 | JUNGSAEMMOOL | source_url_2 | 未着手 |
+| KR-572 | PINKWONDER | product_name_en | 未着手 |
+| KR-572 | PINKWONDER | us_retailers | 未着手 |
+| KR-572 | PINKWONDER | source_url_2 | 未着手 |
+| KR-573 | MEDIPEEL | product_name_en | 未着手 |
+| KR-573 | MEDIPEEL | us_retailers | 未着手 |
+| KR-573 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-574 | It'S SKIN | product_name_en | 未着手 |
+| KR-574 | It'S SKIN | us_retailers | 未着手 |
+| KR-574 | It'S SKIN | source_url_2 | 未着手 |
+| KR-575 | The Saem | product_name_en | 未着手 |
+| KR-575 | The Saem | us_retailers | 未着手 |
+| KR-575 | The Saem | source_url_2 | 未着手 |
+| KR-576 | d'Alba | product_name_en | 未着手 |
+| KR-576 | d'Alba | us_retailers | 未着手 |
+| KR-576 | d'Alba | source_url_2 | 未着手 |
+| KR-577 | BRING GREEN | product_name_en | 未着手 |
+| KR-577 | BRING GREEN | us_retailers | 未着手 |
+| KR-577 | BRING GREEN | source_url_2 | 未着手 |
+| KR-578 | innisfree | product_name_en | 未着手 |
+| KR-578 | innisfree | us_retailers | 未着手 |
+| KR-578 | innisfree | source_url_2 | 未着手 |
+| KR-579 | VT Cosmetics | product_name_en | 未着手 |
+| KR-579 | VT Cosmetics | us_retailers | 未着手 |
+| KR-579 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-580 | Anua | product_name_en | 未着手 |
+| KR-580 | Anua | us_retailers | 未着手 |
+| KR-580 | Anua | source_url_2 | 未着手 |
+| KR-581 | numbuzin | product_name_en | 未着手 |
+| KR-581 | numbuzin | us_retailers | 未着手 |
+| KR-581 | numbuzin | source_url_2 | 未着手 |
+| KR-582 | KIMJEONGMOON | product_name_en | 未着手 |
+| KR-582 | KIMJEONGMOON | us_retailers | 未着手 |
+| KR-582 | KIMJEONGMOON | source_url_2 | 未着手 |
+| KR-583 | DR.PLINUS | product_name_en | 未着手 |
+| KR-583 | DR.PLINUS | us_retailers | 未着手 |
+| KR-583 | DR.PLINUS | source_url_2 | 未着手 |
+| KR-584 | d'Alba | product_name_en | 未着手 |
+| KR-584 | d'Alba | us_retailers | 未着手 |
+| KR-584 | d'Alba | source_url_2 | 未着手 |
+| KR-585 | Dr.Althea | product_name_en | 未着手 |
+| KR-585 | Dr.Althea | us_retailers | 未着手 |
+| KR-585 | Dr.Althea | source_url_2 | 未着手 |
+| KR-586 | irecipe | product_name_en | 未着手 |
+| KR-586 | irecipe | us_retailers | 未着手 |
+| KR-586 | irecipe | source_url_2 | 未着手 |
+| KR-587 | AESTURA | product_name_en | 未着手 |
+| KR-587 | AESTURA | us_retailers | 未着手 |
+| KR-587 | AESTURA | source_url_2 | 未着手 |
+| KR-588 | d'Alba | product_name_en | 未着手 |
+| KR-588 | d'Alba | us_retailers | 未着手 |
+| KR-588 | d'Alba | source_url_2 | 未着手 |
+| KR-589 | SIDMOOL | product_name_en | 未着手 |
+| KR-589 | SIDMOOL | us_retailers | 未着手 |
+| KR-589 | SIDMOOL | source_url_2 | 未着手 |
+| KR-590 | bonamedusa | product_name_en | 未着手 |
+| KR-590 | bonamedusa | us_retailers | 未着手 |
+| KR-590 | bonamedusa | source_url_2 | 未着手 |
+| KR-591 | The Saem | product_name_en | 未着手 |
+| KR-591 | The Saem | us_retailers | 未着手 |
+| KR-591 | The Saem | source_url_2 | 未着手 |
+| KR-592 | bonamedusa | product_name_en | 未着手 |
+| KR-592 | bonamedusa | us_retailers | 未着手 |
+| KR-592 | bonamedusa | source_url_2 | 未着手 |
+| KR-593 | bonamedusa | product_name_en | 未着手 |
+| KR-593 | bonamedusa | us_retailers | 未着手 |
+| KR-593 | bonamedusa | source_url_2 | 未着手 |
+| KR-594 | bonamedusa | product_name_en | 未着手 |
+| KR-594 | bonamedusa | us_retailers | 未着手 |
+| KR-594 | bonamedusa | source_url_2 | 未着手 |
+| KR-595 | It'S SKIN | product_name_en | 未着手 |
+| KR-595 | It'S SKIN | us_retailers | 未着手 |
+| KR-595 | It'S SKIN | source_url_2 | 未着手 |
+| KR-596 | TWO SLASH FOUR | product_name_en | 未着手 |
+| KR-596 | TWO SLASH FOUR | us_retailers | 未着手 |
+| KR-596 | TWO SLASH FOUR | source_url_2 | 未着手 |
+| KR-597 | VDL | product_name_en | 未着手 |
+| KR-597 | VDL | us_retailers | 未着手 |
+| KR-597 | VDL | source_url_2 | 未着手 |
+| KR-598 | makeprem | product_name_en | 未着手 |
+| KR-598 | makeprem | us_retailers | 未着手 |
+| KR-598 | makeprem | source_url_2 | 未着手 |
+| KR-599 | LAGOM | product_name_en | 未着手 |
+| KR-599 | LAGOM | us_retailers | 未着手 |
+| KR-599 | LAGOM | source_url_2 | 未着手 |
+| KR-600 | DEWYTREE | product_name_en | 未着手 |
+| KR-600 | DEWYTREE | us_retailers | 未着手 |
+| KR-600 | DEWYTREE | source_url_2 | 未着手 |
+| KR-601 | Isntree | product_name_en | 未着手 |
+| KR-601 | Isntree | us_retailers | 未着手 |
+| KR-601 | Isntree | source_url_2 | 未着手 |
+| KR-602 | ma:nyo | product_name_en | 未着手 |
+| KR-602 | ma:nyo | us_retailers | 未着手 |
+| KR-602 | ma:nyo | source_url_2 | 未着手 |
+| KR-603 | Lowlize | product_name_en | 未着手 |
+| KR-603 | Lowlize | us_retailers | 未着手 |
+| KR-603 | Lowlize | source_url_2 | 未着手 |
+| KR-604 | MEDIPEEL | product_name_en | 未着手 |
+| KR-604 | MEDIPEEL | us_retailers | 未着手 |
+| KR-604 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-605 | ISOI | product_name_en | 未着手 |
+| KR-605 | ISOI | us_retailers | 未着手 |
+| KR-605 | ISOI | source_url_2 | 未着手 |
+| KR-606 | beplain | product_name_en | 未着手 |
+| KR-606 | beplain | us_retailers | 未着手 |
+| KR-606 | beplain | source_url_2 | 未着手 |
+| KR-607 | ISOI | product_name_en | 未着手 |
+| KR-607 | ISOI | us_retailers | 未着手 |
+| KR-607 | ISOI | source_url_2 | 未着手 |
+| KR-608 | SIDMOOL | product_name_en | 未着手 |
+| KR-608 | SIDMOOL | us_retailers | 未着手 |
+| KR-608 | SIDMOOL | source_url_2 | 未着手 |
+| KR-609 | primera | product_name_en | 未着手 |
+| KR-609 | primera | us_retailers | 未着手 |
+| KR-609 | primera | source_url_2 | 未着手 |
+| KR-610 | ROUND LAB | product_name_en | 未着手 |
+| KR-610 | ROUND LAB | us_retailers | 未着手 |
+| KR-610 | ROUND LAB | source_url_2 | 未着手 |
+| KR-611 | ShionLe | product_name_en | 未着手 |
+| KR-611 | ShionLe | us_retailers | 未着手 |
+| KR-611 | ShionLe | source_url_2 | 未着手 |
+| KR-612 | THE FACE SHOP | product_name_en | 未着手 |
+| KR-612 | THE FACE SHOP | us_retailers | 未着手 |
+| KR-612 | THE FACE SHOP | source_url_2 | 未着手 |
+| KR-613 | ma:nyo | product_name_en | 未着手 |
+| KR-613 | ma:nyo | us_retailers | 未着手 |
+| KR-613 | ma:nyo | source_url_2 | 未着手 |
+| KR-614 | MEDIPEEL | product_name_en | 未着手 |
+| KR-614 | MEDIPEEL | us_retailers | 未着手 |
+| KR-614 | MEDIPEEL | source_url_2 | 未着手 |
+| KR-615 | primera | product_name_en | 未着手 |
+| KR-615 | primera | us_retailers | 未着手 |
+| KR-615 | primera | source_url_2 | 未着手 |
+| KR-616 | AROCELL | product_name_en | 未着手 |
+| KR-616 | AROCELL | us_retailers | 未着手 |
+| KR-616 | AROCELL | source_url_2 | 未着手 |
+| KR-617 | MEDIHEAL | product_name_en | 未着手 |
+| KR-617 | MEDIHEAL | us_retailers | 未着手 |
+| KR-617 | MEDIHEAL | source_url_2 | 未着手 |
+| KR-618 | numbuzin | product_name_en | 未着手 |
+| KR-618 | numbuzin | us_retailers | 未着手 |
+| KR-618 | numbuzin | source_url_2 | 未着手 |
+| KR-619 | MENOKIN | product_name_en | 未着手 |
+| KR-619 | MENOKIN | us_retailers | 未着手 |
+| KR-619 | MENOKIN | source_url_2 | 未着手 |
+| KR-620 | numbuzin | product_name_en | 未着手 |
+| KR-620 | numbuzin | us_retailers | 未着手 |
+| KR-620 | numbuzin | source_url_2 | 未着手 |
+| KR-621 | Torhop | product_name_en | 未着手 |
+| KR-621 | Torhop | us_retailers | 未着手 |
+| KR-621 | Torhop | source_url_2 | 未着手 |
+| KR-622 | HAPPY BATH | product_name_en | 未着手 |
+| KR-622 | HAPPY BATH | us_retailers | 未着手 |
+| KR-622 | HAPPY BATH | source_url_2 | 未着手 |
+| KR-623 | UNOVE | product_name_en | 未着手 |
+| KR-623 | UNOVE | us_retailers | 未着手 |
+| KR-623 | UNOVE | source_url_2 | 未着手 |
+| KR-624 | WHIPPED | product_name_en | 未着手 |
+| KR-624 | WHIPPED | us_retailers | 未着手 |
+| KR-624 | WHIPPED | source_url_2 | 未着手 |
+| KR-625 | UNOVE | product_name_en | 未着手 |
+| KR-625 | UNOVE | us_retailers | 未着手 |
+| KR-625 | UNOVE | source_url_2 | 未着手 |
+| KR-626 | HAIR+ | product_name_en | 未着手 |
+| KR-626 | HAIR+ | us_retailers | 未着手 |
+| KR-626 | HAIR+ | source_url_2 | 未着手 |
+| KR-627 | narka | product_name_en | 未着手 |
+| KR-627 | narka | us_retailers | 未着手 |
+| KR-627 | narka | source_url_2 | 未着手 |
+| KR-628 | UNOVE | product_name_en | 未着手 |
+| KR-628 | UNOVE | us_retailers | 未着手 |
+| KR-628 | UNOVE | source_url_2 | 未着手 |
+| KR-629 | NAMING | product_name_en | 未着手 |
+| KR-629 | NAMING | us_retailers | 未着手 |
+| KR-629 | NAMING | source_url_2 | 未着手 |
+| KR-630 | Holika Holika | product_name_en | 未着手 |
+| KR-630 | Holika Holika | us_retailers | 未着手 |
+| KR-630 | Holika Holika | source_url_2 | 未着手 |
+| KR-631 | DermaB | product_name_en | 未着手 |
+| KR-631 | DermaB | us_retailers | 未着手 |
+| KR-631 | DermaB | source_url_2 | 未着手 |
+| KR-632 | AESTURA | product_name_en | 未着手 |
+| KR-632 | AESTURA | us_retailers | 未着手 |
+| KR-632 | AESTURA | source_url_2 | 未着手 |
+| KR-633 | ILLIYOON | product_name_en | 未着手 |
+| KR-633 | ILLIYOON | us_retailers | 未着手 |
+| KR-633 | ILLIYOON | source_url_2 | 未着手 |
+| KR-634 | WHIPPED | product_name_en | 未着手 |
+| KR-634 | WHIPPED | us_retailers | 未着手 |
+| KR-634 | WHIPPED | source_url_2 | 未着手 |
+| KR-635 | DermaB | product_name_en | 未着手 |
+| KR-635 | DermaB | us_retailers | 未着手 |
+| KR-635 | DermaB | source_url_2 | 未着手 |
+| KR-636 | ILLIYOON | product_name_en | 未着手 |
+| KR-636 | ILLIYOON | us_retailers | 未着手 |
+| KR-636 | ILLIYOON | source_url_2 | 未着手 |
+| KR-637 | AROMATICA | product_name_en | 未着手 |
+| KR-637 | AROMATICA | us_retailers | 未着手 |
+| KR-637 | AROMATICA | source_url_2 | 未着手 |
+| KR-638 | COSRX | product_name_en | 未着手 |
+| KR-638 | COSRX | us_retailers | 未着手 |
+| KR-638 | COSRX | source_url_2 | 未着手 |
+| KR-639 | UNOVE | product_name_en | 未着手 |
+| KR-639 | UNOVE | us_retailers | 未着手 |
+| KR-639 | UNOVE | source_url_2 | 未着手 |
+| KR-640 | HAIR+ | product_name_en | 未着手 |
+| KR-640 | HAIR+ | us_retailers | 未着手 |
+| KR-640 | HAIR+ | source_url_2 | 未着手 |
+| KR-641 | COSRX | product_name_en | 未着手 |
+| KR-641 | COSRX | us_retailers | 未着手 |
+| KR-641 | COSRX | source_url_2 | 未着手 |
+| KR-642 | athé | product_name_en | 未着手 |
+| KR-642 | athé | us_retailers | 未着手 |
+| KR-642 | athé | source_url_2 | 未着手 |
+| KR-643 | athé | product_name_en | 未着手 |
+| KR-643 | athé | us_retailers | 未着手 |
+| KR-643 | athé | source_url_2 | 未着手 |
+| KR-644 | Dear Dahlia | product_name_en | 未着手 |
+| KR-644 | Dear Dahlia | us_retailers | 未着手 |
+| KR-644 | Dear Dahlia | source_url_2 | 未着手 |
+| KR-645 | Dermablock | product_name_en | 未着手 |
+| KR-645 | Dermablock | us_retailers | 未着手 |
+| KR-645 | Dermablock | source_url_2 | 未着手 |
+| KR-646 | JUNGSAEMMOOL | product_name_en | 未着手 |
+| KR-646 | JUNGSAEMMOOL | us_retailers | 未着手 |
+| KR-646 | JUNGSAEMMOOL | source_url_2 | 未着手 |
+| KR-647 | Dear, Klairs | product_name_en | 未着手 |
+| KR-647 | Dear, Klairs | us_retailers | 未着手 |
+| KR-647 | Dear, Klairs | source_url_2 | 未着手 |
+| KR-648 | It'S SKIN | product_name_en | 未着手 |
+| KR-648 | It'S SKIN | us_retailers | 未着手 |
+| KR-648 | It'S SKIN | source_url_2 | 未着手 |
+| KR-649 | JUNGSAEMMOOL | product_name_en | 未着手 |
+| KR-649 | JUNGSAEMMOOL | us_retailers | 未着手 |
+| KR-649 | JUNGSAEMMOOL | source_url_2 | 未着手 |
+| KR-650 | too cool for school | product_name_en | 未着手 |
+| KR-650 | too cool for school | us_retailers | 未着手 |
+| KR-650 | too cool for school | source_url_2 | 未着手 |
+| KR-651 | Heart Percent | product_name_en | 未着手 |
+| KR-651 | Heart Percent | us_retailers | 未着手 |
+| KR-651 | Heart Percent | source_url_2 | 未着手 |
+| KR-652 | I-LENOL | product_name_en | 未着手 |
+| KR-652 | I-LENOL | us_retailers | 未着手 |
+| KR-652 | I-LENOL | source_url_2 | 未着手 |
+| KR-653 | bonamedusa | product_name_en | 未着手 |
+| KR-653 | bonamedusa | us_retailers | 未着手 |
+| KR-653 | bonamedusa | source_url_2 | 未着手 |
+| KR-654 | athé | product_name_en | 未着手 |
+| KR-654 | athé | us_retailers | 未着手 |
+| KR-654 | athé | source_url_2 | 未着手 |
+| KR-655 | NAMING | product_name_en | 未着手 |
+| KR-655 | NAMING | us_retailers | 未着手 |
+| KR-655 | NAMING | source_url_2 | 未着手 |
+| KR-656 | NAMING | product_name_en | 未着手 |
+| KR-656 | NAMING | us_retailers | 未着手 |
+| KR-656 | NAMING | source_url_2 | 未着手 |
+| KR-657 | Holika Holika | product_name_en | 未着手 |
+| KR-657 | Holika Holika | us_retailers | 未着手 |
+| KR-657 | Holika Holika | source_url_2 | 未着手 |
+| KR-658 | ETUDE | product_name_en | 未着手 |
+| KR-658 | ETUDE | us_retailers | 未着手 |
+| KR-658 | ETUDE | source_url_2 | 未着手 |
+| KR-659 | too cool for school | product_name_en | 未着手 |
+| KR-659 | too cool for school | us_retailers | 未着手 |
+| KR-659 | too cool for school | source_url_2 | 未着手 |
+| KR-660 | bonamedusa | product_name_en | 未着手 |
+| KR-660 | bonamedusa | us_retailers | 未着手 |
+| KR-660 | bonamedusa | source_url_2 | 未着手 |
+| KR-661 | NAMING | product_name_en | 未着手 |
+| KR-661 | NAMING | us_retailers | 未着手 |
+| KR-661 | NAMING | source_url_2 | 未着手 |
+| KR-662 | hince | product_name_en | 未着手 |
+| KR-662 | hince | us_retailers | 未着手 |
+| KR-662 | hince | source_url_2 | 未着手 |
+| KR-663 | DermaB | product_name_en | 未着手 |
+| KR-663 | DermaB | us_retailers | 未着手 |
+| KR-663 | DermaB | source_url_2 | 未着手 |
+| KR-664 | ILLIYOON | product_name_en | 未着手 |
+| KR-664 | ILLIYOON | us_retailers | 未着手 |
+| KR-664 | ILLIYOON | source_url_2 | 未着手 |
+| KR-665 | BEYOND | product_name_en | 未着手 |
+| KR-665 | BEYOND | us_retailers | 未着手 |
+| KR-665 | BEYOND | source_url_2 | 未着手 |
+| KR-666 | Holika Holika | product_name_en | 未着手 |
+| KR-666 | Holika Holika | us_retailers | 未着手 |
+| KR-666 | Holika Holika | source_url_2 | 未着手 |
+| KR-667 | Holika Holika | product_name_en | 未着手 |
+| KR-667 | Holika Holika | us_retailers | 未着手 |
+| KR-667 | Holika Holika | source_url_2 | 未着手 |
+| KR-668 | toun28 | product_name_en | 未着手 |
+| KR-668 | toun28 | us_retailers | 未着手 |
+| KR-668 | toun28 | source_url_2 | 未着手 |
+| KR-669 | ROUND LAB | product_name_en | 未着手 |
+| KR-669 | ROUND LAB | us_retailers | 未着手 |
+| KR-669 | ROUND LAB | source_url_2 | 未着手 |
+| KR-670 | VT Cosmetics | product_name_en | 未着手 |
+| KR-670 | VT Cosmetics | us_retailers | 未着手 |
+| KR-670 | VT Cosmetics | source_url_2 | 未着手 |
+| KR-671 | Beauty of Joseon | product_name_en | 未着手 |
+| KR-671 | Beauty of Joseon | us_retailers | 未着手 |
+| KR-671 | Beauty of Joseon | source_url_2 | 未着手 |
+| KR-672 | NAMING | product_name_en | 未着手 |
+| KR-672 | NAMING | us_retailers | 未着手 |
+| KR-672 | NAMING | source_url_2 | 未着手 |
+| KR-673 | too cool for school | product_name_en | 未着手 |
+| KR-673 | too cool for school | us_retailers | 未着手 |
+| KR-673 | too cool for school | source_url_2 | 未着手 |
 
 ## 保留表
 
@@ -634,3 +1600,17 @@
 | CAND glowpick2026 hair-mascara narka Core Rebuild Hard Fix Hair Mascara | whole product | YesStyle shows other narka hair mascaras only | YesStyle 2026-12-15 |
 | KR-127 | price_local | Glowpick 50g 29,000 vs unpa 20g 14,500 (current fmgt line); cannot decide which is current list price | Glowpick/unpa/YesStyle 2026-12-15 |
 | CAND glowpick2026 official-only winners (LUVEL bubble toner, DWeather pad, HANYUL fluid, TFS PDRN serum, Sia Barrier ampoule, O HUI ampoule/sun x2, Rejuvenil, MINIER, Derma Factory, Dr.G multi balm, VIDIVICI cushion, WAKEMAKE bold blur tint, mocres, Holika gel tail, TOOK palette, colorgram liner, TAG brow kit, freshian cream blush, A'pieu, too cool for school, Wonjungyo, MEDIHEAL pack cleanser/patch, SHINGMULNARA x2, Kim Jeong Moon Aloe x2, ILLIYOON red itch cream, NOT4U, BOM body mist, Savon du Savota, HEADSPA7, UNOVE hair mist, NOW&THEN, CURESIL, INVERTIM, OBJET, Bonamedusa x7) | whole product | no matching YesStyle product page (searched in Chrome 2026-12-15); other US retailers not yet checked | Glowpick/YesStyle 2026-12-15 |
+| CAND glowpick-ranking Sun Stick No.20 바이위시트렌드 포어 스무딩 바쿠치올 선스틱 [SPF50+/PA++++] | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/43 updated 2026-12-13; glowpick.com/products/172138 |
+| CAND glowpick-ranking Sheet Mask No.12 셀더마데일리 트랜스포밍 아줄렌 카밍 마스크 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/37?_no_trace=true updated 2026-12-13; glowpick.com/products/181656 |
+| CAND glowpick-ranking Shampoo No.5 허니버니 허니 멜팅 샴푸 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/60 updated 2026-10-25; glowpick.com/products/187777 |
+| CAND glowpick-ranking Shampoo No.6 미친스킨 맥주효모샴푸 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/60 updated 2026-10-25; glowpick.com/products/190648 |
+| CAND glowpick-ranking Shampoo No.9 닥터노비드 탈모증상완화 지루성두피용 약산성 비듬 샴푸 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/60 updated 2026-10-25; glowpick.com/products/189975 |
+| CAND glowpick-ranking Shampoo No.17 나우앤댄 스칼프 헤어 샴푸 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/60 updated 2026-10-25; glowpick.com/products/158322 |
+| CAND glowpick-ranking Cleansing Oil No.6 프리메이 리얼 딥 클렌징 오일 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/33?ids=118 updated 2026-10-25; glowpick.com/products/178436 |
+| CAND glowpick-ranking Hair Treatment No.4 허니버니 허니 글로우 트리트먼트 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/62?ids=196 updated 2026-10-25; glowpick.com/products/189744 |
+| CAND glowpick-ranking Hair Treatment No.7 나우앤댄 너리싱 헤어 트리트먼트 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/62?ids=196 updated 2026-10-25; glowpick.com/products/158321 |
+| CAND glowpick-ranking Cleansing Foam No.5 시아베리어™ 바이오 리페어 컴포트 클렌저 | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/32?ids=112; glowpick.com/products/191989 |
+| CAND glowpick-ranking Sun Essence/Serum No.12 에센시엘 PDRN 선 세럼 [SPF50+/PA++++] | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/104?monthTerm=24; glowpick.com/products/189847 |
+| CAND glowpick-ranking Sun Essence/Serum No.11 주미소 히알루론산 워터 플럼핑 수분 선 세럼 [SPF50+/PA++++] | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/104?monthTerm=24; glowpick.com/products/180569 |
+| CAND glowpick-ranking Sun Essence/Serum No.18 베라모어 브라이트닝 광채 선세럼 [SPF50+/PA++++] | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/104?monthTerm=24; glowpick.com/products/176002 |
+| CAND glowpick-ranking Sun Essence/Serum No.20 더후 UV 얼티밋 레드 비타민 선 [SPF50+/PA++++] | whole product | brand English name not confirmed on Glowpick brand page (WebSearch 2026-12-16) | Glowpick ranking https://www.glowpick.com/categories/104?monthTerm=24; glowpick.com/products/179178 |
