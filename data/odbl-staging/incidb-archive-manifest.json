@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-18",
+  "archive_blob": "fb6ac807c93378d7a58abc5a82c1d2780c854c57",
+  "bytes": 358491,
+  "entries": [
+    {
+      "name": "brands.csv",
+      "size": 2815,
+      "compressed": 1738
+    },
+    {
+      "name": "brands.parquet",
+      "size": 4794,
+      "compressed": 3265
+    },
+    {
+      "name": "products.csv",
+      "size": 102299,
+      "compressed": 32118
+    },
+    {
+      "name": "products.parquet",
+      "size": 59005,
+      "compressed": 46611
+    },
+    {
+      "name": "ingredients.csv",
+      "size": 224719,
+      "compressed": 57916
+    },
+    {
+      "name": "ingredients.parquet",
+      "size": 102760,
+      "compressed": 77583
+    },
+    {
+      "name": "product_ingredients.csv",
+      "size": 60632,
+      "compressed": 18276
+    },
+    {
+      "name": "product_ingredients.parquet",
+      "size": 16102,
+      "compressed": 12832
+    },
+    {
+      "name": "ingredient_name_map.csv",
+      "size": 109537,
+      "compressed": 22023
+    },
+    {
+      "name": "ingredient_name_map.parquet",
+      "size": 53486,
+      "compressed": 38446
+    },
+    {
+      "name": "fragrance_allergens.csv",
+      "size": 16478,
+      "compressed": 2909
+    },
+    {
+      "name": "fragrance_allergens.parquet",
+      "size": 16235,
+      "compressed": 6500
+    },
+    {
+      "name": "regulatory_status.csv",
+      "size": 92517,
+      "compressed": 14999
+    },
+    {
+      "name": "regulatory_status.parquet",
+      "size": 32622,
+      "compressed": 21625
+    }
+  ],
+  "validation": "ZIP central directory inspected; payload CRC and row counts not yet verified",
+  "publish": false
+}
