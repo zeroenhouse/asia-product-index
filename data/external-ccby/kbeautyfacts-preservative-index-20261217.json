@@ -1,0 +1,293 @@
+{
+  "publisher": "K-Beauty Facts",
+  "source": "https://kbeautyfacts.com/data/preservatives.json",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "source_last_checked": "2026-09-13",
+  "retrieved": "2026-12-17",
+  "changes": "Extracted entry references and shortened English labels from JSON web view; omitted concentrations and conditions; deduplicated by Annex V reference, not CAS.",
+  "commercial": true,
+  "redistribution": true,
+  "ai_delivery": "with attribution",
+  "transfer": "nonexclusive with attribution",
+  "publish": false,
+  "product_master": false,
+  "raw_download": false,
+  "count": 55,
+  "records": [
+    {
+      "id": "eu-annex-v-20",
+      "eu_annex_v_ref": "20",
+      "name": "5-Bromo-5-nitro-1,3-dioxane"
+    },
+    {
+      "id": "eu-annex-v-49",
+      "eu_annex_v_ref": "49",
+      "name": "7-Ethylbicyclooxazolidine"
+    },
+    {
+      "id": "eu-annex-v-1a",
+      "eu_annex_v_ref": "1a",
+      "name": "Benzoate salts and esters"
+    },
+    {
+      "id": "eu-annex-v-61",
+      "eu_annex_v_ref": "61",
+      "name": "Ammonium Silver Zinc Aluminium Silicate"
+    },
+    {
+      "id": "eu-annex-v-44",
+      "eu_annex_v_ref": "44",
+      "name": "Behentrimonium chloride"
+    },
+    {
+      "id": "eu-annex-v-54",
+      "eu_annex_v_ref": "54",
+      "name": "Benzalkonium salts"
+    },
+    {
+      "id": "eu-annex-v-53",
+      "eu_annex_v_ref": "53",
+      "name": "Benzethonium Chloride"
+    },
+    {
+      "id": "eu-annex-v-1",
+      "eu_annex_v_ref": "1",
+      "name": "Benzoic acid and Sodium Benzoate"
+    },
+    {
+      "id": "eu-annex-v-34",
+      "eu_annex_v_ref": "34",
+      "name": "Benzyl Alcohol"
+    },
+    {
+      "id": "eu-annex-v-55",
+      "eu_annex_v_ref": "55",
+      "name": "Benzylhemiformal"
+    },
+    {
+      "id": "eu-annex-v-37",
+      "eu_annex_v_ref": "37",
+      "name": "Bromochlorophene"
+    },
+    {
+      "id": "eu-annex-v-21",
+      "eu_annex_v_ref": "21",
+      "name": "Bronopol"
+    },
+    {
+      "id": "eu-annex-v-42",
+      "eu_annex_v_ref": "42",
+      "name": "Chlorhexidine and salts"
+    },
+    {
+      "id": "eu-annex-v-11",
+      "eu_annex_v_ref": "11",
+      "name": "Chlorobutanol"
+    },
+    {
+      "id": "eu-annex-v-26",
+      "eu_annex_v_ref": "26",
+      "name": "Chloroxylenol"
+    },
+    {
+      "id": "eu-annex-v-50",
+      "eu_annex_v_ref": "50",
+      "name": "Chlorphenesin"
+    },
+    {
+      "id": "eu-annex-v-59",
+      "eu_annex_v_ref": "59",
+      "name": "Citric acid and Silver citrate"
+    },
+    {
+      "id": "eu-annex-v-32",
+      "eu_annex_v_ref": "32",
+      "name": "Climbazole"
+    },
+    {
+      "id": "eu-annex-v-13",
+      "eu_annex_v_ref": "13",
+      "name": "Dehydroacetic acid and Sodium Dehydroacetate"
+    },
+    {
+      "id": "eu-annex-v-46",
+      "eu_annex_v_ref": "46",
+      "name": "Diazolidinyl Urea"
+    },
+    {
+      "id": "eu-annex-v-15",
+      "eu_annex_v_ref": "15",
+      "name": "Dibromohexamidine Isethionate"
+    },
+    {
+      "id": "eu-annex-v-22",
+      "eu_annex_v_ref": "22",
+      "name": "Dichlorobenzyl Alcohol"
+    },
+    {
+      "id": "eu-annex-v-45",
+      "eu_annex_v_ref": "45",
+      "name": "Dimethyl Oxazolidine"
+    },
+    {
+      "id": "eu-annex-v-33",
+      "eu_annex_v_ref": "33",
+      "name": "DMDM Hydantoin"
+    },
+    {
+      "id": "eu-annex-v-58",
+      "eu_annex_v_ref": "58",
+      "name": "Ethyl Lauroyl Arginate HCl"
+    },
+    {
+      "id": "eu-annex-v-14",
+      "eu_annex_v_ref": "14",
+      "name": "Formic acid and sodium formate"
+    },
+    {
+      "id": "eu-annex-v-48",
+      "eu_annex_v_ref": "48",
+      "name": "Glutaral"
+    },
+    {
+      "id": "eu-annex-v-47",
+      "eu_annex_v_ref": "47",
+      "name": "Hexamidine and derivatives"
+    },
+    {
+      "id": "eu-annex-v-19",
+      "eu_annex_v_ref": "19",
+      "name": "Hexetidine"
+    },
+    {
+      "id": "eu-annex-v-60",
+      "eu_annex_v_ref": "60",
+      "name": "Hydroxyethoxyphenyl Butanone"
+    },
+    {
+      "id": "eu-annex-v-27",
+      "eu_annex_v_ref": "27",
+      "name": "Imidazolidinyl Urea"
+    },
+    {
+      "id": "eu-annex-v-56",
+      "eu_annex_v_ref": "56",
+      "name": "Iodopropynyl Butylcarbamate"
+    },
+    {
+      "id": "eu-annex-v-30",
+      "eu_annex_v_ref": "30",
+      "name": "Methenamine"
+    },
+    {
+      "id": "eu-annex-v-39",
+      "eu_annex_v_ref": "39",
+      "name": "Methylchloroisothiazolinone and Methylisothiazolinone"
+    },
+    {
+      "id": "eu-annex-v-57",
+      "eu_annex_v_ref": "57",
+      "name": "Methylisothiazolinone"
+    },
+    {
+      "id": "eu-annex-v-38",
+      "eu_annex_v_ref": "38",
+      "name": "o-Cymen-5-ol"
+    },
+    {
+      "id": "eu-annex-v-7",
+      "eu_annex_v_ref": "7",
+      "name": "o-Phenylphenol"
+    },
+    {
+      "id": "eu-annex-v-24",
+      "eu_annex_v_ref": "24",
+      "name": "p-Chloro-m-Cresol"
+    },
+    {
+      "id": "eu-annex-v-12",
+      "eu_annex_v_ref": "12",
+      "name": "Parabens methyl and ethyl esters"
+    },
+    {
+      "id": "eu-annex-v-29",
+      "eu_annex_v_ref": "29",
+      "name": "Phenoxyethanol"
+    },
+    {
+      "id": "eu-annex-v-43",
+      "eu_annex_v_ref": "43",
+      "name": "Phenoxyisopropanol"
+    },
+    {
+      "id": "eu-annex-v-17",
+      "eu_annex_v_ref": "17",
+      "name": "Phenyl Mercuric Acetate and Benzoate"
+    },
+    {
+      "id": "eu-annex-v-35",
+      "eu_annex_v_ref": "35",
+      "name": "Piroctone Olamine"
+    },
+    {
+      "id": "eu-annex-v-28",
+      "eu_annex_v_ref": "28",
+      "name": "Polyaminopropyl biguanide"
+    },
+    {
+      "id": "eu-annex-v-2",
+      "eu_annex_v_ref": "2",
+      "name": "Propionic acid and salts"
+    },
+    {
+      "id": "eu-annex-v-12a",
+      "eu_annex_v_ref": "12a",
+      "name": "Propylparaben and butylparaben"
+    },
+    {
+      "id": "eu-annex-v-3",
+      "eu_annex_v_ref": "3",
+      "name": "Salicylic acid"
+    },
+    {
+      "id": "eu-annex-v-52",
+      "eu_annex_v_ref": "52",
+      "name": "Silver chloride"
+    },
+    {
+      "id": "eu-annex-v-51",
+      "eu_annex_v_ref": "51",
+      "name": "Sodium Hydroxymethylglycinate"
+    },
+    {
+      "id": "eu-annex-v-9",
+      "eu_annex_v_ref": "9",
+      "name": "Sulfite salts"
+    },
+    {
+      "id": "eu-annex-v-4",
+      "eu_annex_v_ref": "4",
+      "name": "Sorbic acid and salts"
+    },
+    {
+      "id": "eu-annex-v-16",
+      "eu_annex_v_ref": "16",
+      "name": "Thimerosal"
+    },
+    {
+      "id": "eu-annex-v-23",
+      "eu_annex_v_ref": "23",
+      "name": "Triclocarban"
+    },
+    {
+      "id": "eu-annex-v-25",
+      "eu_annex_v_ref": "25",
+      "name": "Triclosan"
+    },
+    {
+      "id": "eu-annex-v-18",
+      "eu_annex_v_ref": "18",
+      "name": "Undecylenic acid and salts"
+    }
+  ]
+}
