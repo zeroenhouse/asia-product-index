@@ -1,7 +1,7 @@
 # APIX STATUS
 
 - 全項目確認済み：日本 69 件 / 韓国 185 件（目標 各40件以上）
-- 未確認セル：1938（保留 5）
+- 未確認セル：2136（保留 5）
 
 ## 未確認セル（上から順に進める）
 
@@ -1945,6 +1945,204 @@
 | KR-852 | AESTURA | product_name_en | 未着手 |
 | KR-852 | AESTURA | us_retailers | 未着手 |
 | KR-852 | AESTURA | source_url_2 | 未着手 |
+| KR-853 | Hanskin | product_name_en | 未着手 |
+| KR-853 | Hanskin | us_retailers | 未着手 |
+| KR-853 | Hanskin | source_url_2 | 未着手 |
+| KR-854 | The Saem | product_name_en | 未着手 |
+| KR-854 | The Saem | us_retailers | 未着手 |
+| KR-854 | The Saem | source_url_2 | 未着手 |
+| KR-855 | lilybyred | product_name_en | 未着手 |
+| KR-855 | lilybyred | us_retailers | 未着手 |
+| KR-855 | lilybyred | source_url_2 | 未着手 |
+| KR-856 | TONYMOLY | product_name_en | 未着手 |
+| KR-856 | TONYMOLY | us_retailers | 未着手 |
+| KR-856 | TONYMOLY | source_url_2 | 未着手 |
+| KR-857 | TONYMOLY | product_name_en | 未着手 |
+| KR-857 | TONYMOLY | us_retailers | 未着手 |
+| KR-857 | TONYMOLY | source_url_2 | 未着手 |
+| KR-858 | MERZY | product_name_en | 未着手 |
+| KR-858 | MERZY | us_retailers | 未着手 |
+| KR-858 | MERZY | source_url_2 | 未着手 |
+| KR-859 | lilybyred | product_name_en | 未着手 |
+| KR-859 | lilybyred | us_retailers | 未着手 |
+| KR-859 | lilybyred | source_url_2 | 未着手 |
+| KR-860 | MERZY | product_name_en | 未着手 |
+| KR-860 | MERZY | us_retailers | 未着手 |
+| KR-860 | MERZY | source_url_2 | 未着手 |
+| KR-861 | BBIA | product_name_en | 未着手 |
+| KR-861 | BBIA | us_retailers | 未着手 |
+| KR-861 | BBIA | source_url_2 | 未着手 |
+| KR-862 | MERZY | product_name_en | 未着手 |
+| KR-862 | MERZY | us_retailers | 未着手 |
+| KR-862 | MERZY | source_url_2 | 未着手 |
+| KR-863 | rom&nd | product_name_en | 未着手 |
+| KR-863 | rom&nd | us_retailers | 未着手 |
+| KR-863 | rom&nd | source_url_2 | 未着手 |
+| KR-864 | CLIO | product_name_en | 未着手 |
+| KR-864 | CLIO | us_retailers | 未着手 |
+| KR-864 | CLIO | source_url_2 | 未着手 |
+| KR-865 | Heart Percent | product_name_en | 未着手 |
+| KR-865 | Heart Percent | us_retailers | 未着手 |
+| KR-865 | Heart Percent | source_url_2 | 未着手 |
+| KR-866 | too cool for school | product_name_en | 未着手 |
+| KR-866 | too cool for school | us_retailers | 未着手 |
+| KR-866 | too cool for school | source_url_2 | 未着手 |
+| KR-867 | CLIO | product_name_en | 未着手 |
+| KR-867 | CLIO | us_retailers | 未着手 |
+| KR-867 | CLIO | source_url_2 | 未着手 |
+| KR-868 | WAKEMAKE | product_name_en | 未着手 |
+| KR-868 | WAKEMAKE | us_retailers | 未着手 |
+| KR-868 | WAKEMAKE | source_url_2 | 未着手 |
+| KR-869 | espoir | product_name_en | 未着手 |
+| KR-869 | espoir | us_retailers | 未着手 |
+| KR-869 | espoir | source_url_2 | 未着手 |
+| KR-870 | Heart Percent | product_name_en | 未着手 |
+| KR-870 | Heart Percent | us_retailers | 未着手 |
+| KR-870 | Heart Percent | source_url_2 | 未着手 |
+| KR-871 | COSNORI | product_name_en | 未着手 |
+| KR-871 | COSNORI | us_retailers | 未着手 |
+| KR-871 | COSNORI | source_url_2 | 未着手 |
+| KR-872 | YNM | product_name_en | 未着手 |
+| KR-872 | YNM | us_retailers | 未着手 |
+| KR-872 | YNM | source_url_2 | 未着手 |
+| KR-873 | HERA | product_name_en | 未着手 |
+| KR-873 | HERA | us_retailers | 未着手 |
+| KR-873 | HERA | source_url_2 | 未着手 |
+| KR-874 | Dear Dahlia | product_name_en | 未着手 |
+| KR-874 | Dear Dahlia | us_retailers | 未着手 |
+| KR-874 | Dear Dahlia | source_url_2 | 未着手 |
+| KR-875 | too cool for school | product_name_en | 未着手 |
+| KR-875 | too cool for school | us_retailers | 未着手 |
+| KR-875 | too cool for school | source_url_2 | 未着手 |
+| KR-876 | CLIO | product_name_en | 未着手 |
+| KR-876 | CLIO | us_retailers | 未着手 |
+| KR-876 | CLIO | source_url_2 | 未着手 |
+| KR-877 | AMUSE | product_name_en | 未着手 |
+| KR-877 | AMUSE | us_retailers | 未着手 |
+| KR-877 | AMUSE | source_url_2 | 未着手 |
+| KR-878 | ETUDE | product_name_en | 未着手 |
+| KR-878 | ETUDE | us_retailers | 未着手 |
+| KR-878 | ETUDE | source_url_2 | 未着手 |
+| KR-879 | ETUDE | product_name_en | 未着手 |
+| KR-879 | ETUDE | us_retailers | 未着手 |
+| KR-879 | ETUDE | source_url_2 | 未着手 |
+| KR-880 | I'M MEME | product_name_en | 未着手 |
+| KR-880 | I'M MEME | us_retailers | 未着手 |
+| KR-880 | I'M MEME | source_url_2 | 未着手 |
+| KR-881 | Holika Holika | product_name_en | 未着手 |
+| KR-881 | Holika Holika | us_retailers | 未着手 |
+| KR-881 | Holika Holika | source_url_2 | 未着手 |
+| KR-882 | hince | product_name_en | 未着手 |
+| KR-882 | hince | us_retailers | 未着手 |
+| KR-882 | hince | source_url_2 | 未着手 |
+| KR-883 | Kerasys | product_name_en | 未着手 |
+| KR-883 | Kerasys | us_retailers | 未着手 |
+| KR-883 | Kerasys | source_url_2 | 未着手 |
+| KR-884 | miseenscene | product_name_en | 未着手 |
+| KR-884 | miseenscene | us_retailers | 未着手 |
+| KR-884 | miseenscene | source_url_2 | 未着手 |
+| KR-885 | toun28 | product_name_en | 未着手 |
+| KR-885 | toun28 | us_retailers | 未着手 |
+| KR-885 | toun28 | source_url_2 | 未着手 |
+| KR-886 | miseenscene | product_name_en | 未着手 |
+| KR-886 | miseenscene | us_retailers | 未着手 |
+| KR-886 | miseenscene | source_url_2 | 未着手 |
+| KR-887 | Kerasys | product_name_en | 未着手 |
+| KR-887 | Kerasys | us_retailers | 未着手 |
+| KR-887 | Kerasys | source_url_2 | 未着手 |
+| KR-888 | SIDMOOL | product_name_en | 未着手 |
+| KR-888 | SIDMOOL | us_retailers | 未着手 |
+| KR-888 | SIDMOOL | source_url_2 | 未着手 |
+| KR-889 | miseenscene | product_name_en | 未着手 |
+| KR-889 | miseenscene | us_retailers | 未着手 |
+| KR-889 | miseenscene | source_url_2 | 未着手 |
+| KR-890 | toun28 | product_name_en | 未着手 |
+| KR-890 | toun28 | us_retailers | 未着手 |
+| KR-890 | toun28 | source_url_2 | 未着手 |
+| KR-891 | BEYOND | product_name_en | 未着手 |
+| KR-891 | BEYOND | us_retailers | 未着手 |
+| KR-891 | BEYOND | source_url_2 | 未着手 |
+| KR-892 | Healing Bird | product_name_en | 未着手 |
+| KR-892 | Healing Bird | us_retailers | 未着手 |
+| KR-892 | Healing Bird | source_url_2 | 未着手 |
+| KR-893 | toun28 | product_name_en | 未着手 |
+| KR-893 | toun28 | us_retailers | 未着手 |
+| KR-893 | toun28 | source_url_2 | 未着手 |
+| KR-894 | miseenscene | product_name_en | 未着手 |
+| KR-894 | miseenscene | us_retailers | 未着手 |
+| KR-894 | miseenscene | source_url_2 | 未着手 |
+| KR-895 | J SOOP | product_name_en | 未着手 |
+| KR-895 | J SOOP | us_retailers | 未着手 |
+| KR-895 | J SOOP | source_url_2 | 未着手 |
+| KR-896 | Kerasys | product_name_en | 未着手 |
+| KR-896 | Kerasys | us_retailers | 未着手 |
+| KR-896 | Kerasys | source_url_2 | 未着手 |
+| KR-897 | toun28 | product_name_en | 未着手 |
+| KR-897 | toun28 | us_retailers | 未着手 |
+| KR-897 | toun28 | source_url_2 | 未着手 |
+| KR-898 | KUNDAL | product_name_en | 未着手 |
+| KR-898 | KUNDAL | us_retailers | 未着手 |
+| KR-898 | KUNDAL | source_url_2 | 未着手 |
+| KR-899 | CHAHONG | product_name_en | 未着手 |
+| KR-899 | CHAHONG | us_retailers | 未着手 |
+| KR-899 | CHAHONG | source_url_2 | 未着手 |
+| KR-900 | Huxley | product_name_en | 未着手 |
+| KR-900 | Huxley | us_retailers | 未着手 |
+| KR-900 | Huxley | source_url_2 | 未着手 |
+| KR-901 | Kerasys | product_name_en | 未着手 |
+| KR-901 | Kerasys | us_retailers | 未着手 |
+| KR-901 | Kerasys | source_url_2 | 未着手 |
+| KR-902 | Kerasys | product_name_en | 未着手 |
+| KR-902 | Kerasys | us_retailers | 未着手 |
+| KR-902 | Kerasys | source_url_2 | 未着手 |
+| KR-903 | miseenscene | product_name_en | 未着手 |
+| KR-903 | miseenscene | us_retailers | 未着手 |
+| KR-903 | miseenscene | source_url_2 | 未着手 |
+| KR-904 | miseenscene | product_name_en | 未着手 |
+| KR-904 | miseenscene | us_retailers | 未着手 |
+| KR-904 | miseenscene | source_url_2 | 未着手 |
+| KR-905 | DERMATORY | product_name_en | 未着手 |
+| KR-905 | DERMATORY | us_retailers | 未着手 |
+| KR-905 | DERMATORY | source_url_2 | 未着手 |
+| KR-906 | HERA | product_name_en | 未着手 |
+| KR-906 | HERA | us_retailers | 未着手 |
+| KR-906 | HERA | source_url_2 | 未着手 |
+| KR-907 | belif | product_name_en | 未着手 |
+| KR-907 | belif | us_retailers | 未着手 |
+| KR-907 | belif | source_url_2 | 未着手 |
+| KR-908 | Dr.G | product_name_en | 未着手 |
+| KR-908 | Dr.G | us_retailers | 未着手 |
+| KR-908 | Dr.G | source_url_2 | 未着手 |
+| KR-909 | JAYJUN | product_name_en | 未着手 |
+| KR-909 | JAYJUN | us_retailers | 未着手 |
+| KR-909 | JAYJUN | source_url_2 | 未着手 |
+| KR-910 | Dr.Bio | product_name_en | 未着手 |
+| KR-910 | Dr.Bio | us_retailers | 未着手 |
+| KR-910 | Dr.Bio | source_url_2 | 未着手 |
+| KR-911 | UIQ | product_name_en | 未着手 |
+| KR-911 | UIQ | us_retailers | 未着手 |
+| KR-911 | UIQ | source_url_2 | 未着手 |
+| KR-912 | IOPE | product_name_en | 未着手 |
+| KR-912 | IOPE | us_retailers | 未着手 |
+| KR-912 | IOPE | source_url_2 | 未着手 |
+| KR-913 | ZEROID | product_name_en | 未着手 |
+| KR-913 | ZEROID | us_retailers | 未着手 |
+| KR-913 | ZEROID | source_url_2 | 未着手 |
+| KR-914 | ETUDE | product_name_en | 未着手 |
+| KR-914 | ETUDE | us_retailers | 未着手 |
+| KR-914 | ETUDE | source_url_2 | 未着手 |
+| KR-915 | Anua | product_name_en | 未着手 |
+| KR-915 | Anua | us_retailers | 未着手 |
+| KR-915 | Anua | source_url_2 | 未着手 |
+| KR-916 | KIMJEONGMOON | product_name_en | 未着手 |
+| KR-916 | KIMJEONGMOON | us_retailers | 未着手 |
+| KR-916 | KIMJEONGMOON | source_url_2 | 未着手 |
+| KR-917 | Sulwhasoo | product_name_en | 未着手 |
+| KR-917 | Sulwhasoo | us_retailers | 未着手 |
+| KR-917 | Sulwhasoo | source_url_2 | 未着手 |
+| KR-918 | HERA | product_name_en | 未着手 |
+| KR-918 | HERA | us_retailers | 未着手 |
+| KR-918 | HERA | source_url_2 | 未着手 |
 
 ## 保留表
 
