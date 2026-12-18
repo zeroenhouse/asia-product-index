@@ -32,12 +32,14 @@ def run(raw,master):
         rows.append(dict(brand=b,product_name_local=p,source_url=u,source_checked=r['checked'],manufacturer=r['manufacturer_korean_name'],brand_country='unverified',price='unverified',trend='unverified',master_match=match,publication_allowed=False,license_scope='CC BY 4.0 compilation only; underlying rights pending',attribution=SOURCE))
     return {'sha256':hashlib.sha256(raw).hexdigest(),'counts':counts,'candidates':rows,'publish':False}
 def main():
-    a=argparse.ArgumentParser();a.add_argument('--input',type=Path);a.add_argument('--master',type=Path,required=True);a.add_argument('--out',type=Path,required=True);args=a.parse_args()
+    a=argparse.ArgumentParser();a.add_argument('--input',type=Path);a.add_argument('--master',type=Path,required=True);a.add_argument('--expected-master-blob',required=True,help='Current main:data/products.csv Git blob SHA, obtained independently');a.add_argument('--out',type=Path,required=True);args=a.parse_args()
     if args.input: raw=args.input.read_bytes()
     else:
         with urlopen(Request(URL,headers={'User-Agent':'APIX research importer/1.0'}),timeout=30) as f: raw=f.read(10_000_001)
     if len(raw)>10_000_000: raise ValueError('Input too large')
     master_raw=args.master.read_bytes()
+    blob=hashlib.sha1(b'blob '+str(len(master_raw)).encode('ascii')+b'\0'+master_raw).hexdigest()
+    if blob != args.expected_master_blob.lower(): raise ValueError('Master blob SHA mismatch; export current main:data/products.csv')
     import io
     reader=csv.DictReader(io.StringIO(master_raw.decode('utf-8-sig')))
     required={'id','brand','product_name_en','product_name_local','source_url_1','source_url_2'}
@@ -49,6 +51,7 @@ def main():
     result=run(raw,master)
     result['master_sha256']=hashlib.sha256(master_raw).hexdigest()
     result['master_count']=len(master)
+    result['master_blob_sha']=blob
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
 if __name__=='__main__':main()
