@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage K-Beauty Manufacturers labels locally; never modify the master."""
+"""Stage K-Beauty Manufacturers labels locally; never modify the master. Export current main:data/products.csv explicitly."""
 import argparse,csv,json,unicodedata,re,hashlib
 from pathlib import Path
 from urllib.request import urlopen,Request
@@ -32,13 +32,23 @@ def run(raw,master):
         rows.append(dict(brand=b,product_name_local=p,source_url=u,source_checked=r['checked'],manufacturer=r['manufacturer_korean_name'],brand_country='unverified',price='unverified',trend='unverified',master_match=match,publication_allowed=False,license_scope='CC BY 4.0 compilation only; underlying rights pending',attribution=SOURCE))
     return {'sha256':hashlib.sha256(raw).hexdigest(),'counts':counts,'candidates':rows,'publish':False}
 def main():
-    a=argparse.ArgumentParser();a.add_argument('--input',type=Path);a.add_argument('--master',type=Path,default=Path('data/products.csv'));a.add_argument('--out',type=Path,required=True);args=a.parse_args()
+    a=argparse.ArgumentParser();a.add_argument('--input',type=Path);a.add_argument('--master',type=Path,required=True);a.add_argument('--out',type=Path,required=True);args=a.parse_args()
     if args.input: raw=args.input.read_bytes()
     else:
         with urlopen(Request(URL,headers={'User-Agent':'APIX research importer/1.0'}),timeout=30) as f: raw=f.read(10_000_001)
     if len(raw)>10_000_000: raise ValueError('Input too large')
-    with args.master.open(encoding='utf-8-sig',newline='') as f: master=list(csv.DictReader(f))
+    master_raw=args.master.read_bytes()
+    import io
+    reader=csv.DictReader(io.StringIO(master_raw.decode('utf-8-sig')))
+    required={'id','brand','product_name_en','product_name_local','source_url_1','source_url_2'}
+    if not required.issubset(reader.fieldnames or []): raise ValueError('Unexpected master schema')
+    master=list(reader)
+    if len(master)<778: raise ValueError('Master is older than the 2026-12-18 baseline; export current main:data/products.csv')
+    if any(None in r or any(v is None for v in r.values()) or not r['id'] for r in master): raise ValueError('Invalid master row')
+    if len({r['id'] for r in master})!=len(master): raise ValueError('Duplicate master IDs')
     result=run(raw,master)
+    result['master_sha256']=hashlib.sha256(master_raw).hexdigest()
+    result['master_count']=len(master)
     args.out.parent.mkdir(parents=True,exist_ok=True)
     args.out.write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
 if __name__=='__main__':main()
