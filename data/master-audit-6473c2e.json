@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-18",
+  "blob_sha": "6473c2e16fac8ed5148baa61741a622019b48920",
+  "rows": 1178,
+  "countries": {
+    "JP": 223,
+    "KR": 955
+  },
+  "missing": {
+    "id": 0,
+    "country": 0,
+    "brand": 0,
+    "product_name_en": 914,
+    "product_name_local": 0,
+    "category": 0,
+    "price_local": 1,
+    "currency": 0,
+    "us_retailers": 910,
+    "trend_evidence": 0,
+    "source_url_1": 0,
+    "source_url_2": 917,
+    "checked_date": 0
+  },
+  "complete": 260,
+  "invalid_width": 0,
+  "duplicate_ids": 0,
+  "verification": "Presence only; not rights or factual verification."
+}
