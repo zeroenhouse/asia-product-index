@@ -1,7 +1,7 @@
 # APIX STATUS
 
 - 全項目確認済み：日本 69 件 / 韓国 185 件（目標 各40件以上）
-- 未確認セル：2136（保留 5）
+- 未確認セル：2307（保留 5）
 
 ## 未確認セル（上から順に進める）
 
@@ -2143,6 +2143,177 @@
 | KR-918 | HERA | product_name_en | 未着手 |
 | KR-918 | HERA | us_retailers | 未着手 |
 | KR-918 | HERA | source_url_2 | 未着手 |
+| KR-919 | HANYUL | product_name_en | 未着手 |
+| KR-919 | HANYUL | us_retailers | 未着手 |
+| KR-919 | HANYUL | source_url_2 | 未着手 |
+| KR-920 | MEDIHEAL | product_name_en | 未着手 |
+| KR-920 | MEDIHEAL | us_retailers | 未着手 |
+| KR-920 | MEDIHEAL | source_url_2 | 未着手 |
+| KR-921 | BRING GREEN | product_name_en | 未着手 |
+| KR-921 | BRING GREEN | us_retailers | 未着手 |
+| KR-921 | BRING GREEN | source_url_2 | 未着手 |
+| KR-922 | numbuzin | product_name_en | 未着手 |
+| KR-922 | numbuzin | us_retailers | 未着手 |
+| KR-922 | numbuzin | source_url_2 | 未着手 |
+| KR-923 | JUNGSAEMMOOL | product_name_en | 未着手 |
+| KR-923 | JUNGSAEMMOOL | us_retailers | 未着手 |
+| KR-923 | JUNGSAEMMOOL | source_url_2 | 未着手 |
+| KR-924 | belif | product_name_en | 未着手 |
+| KR-924 | belif | us_retailers | 未着手 |
+| KR-924 | belif | source_url_2 | 未着手 |
+| KR-925 | CNP | product_name_en | 未着手 |
+| KR-925 | CNP | us_retailers | 未着手 |
+| KR-925 | CNP | source_url_2 | 未着手 |
+| KR-926 | ROUND LAB | product_name_en | 未着手 |
+| KR-926 | ROUND LAB | us_retailers | 未着手 |
+| KR-926 | ROUND LAB | source_url_2 | 未着手 |
+| KR-927 | Abib | product_name_en | 未着手 |
+| KR-927 | Abib | us_retailers | 未着手 |
+| KR-927 | Abib | source_url_2 | 未着手 |
+| KR-928 | COSNORI | product_name_en | 未着手 |
+| KR-928 | COSNORI | us_retailers | 未着手 |
+| KR-928 | COSNORI | source_url_2 | 未着手 |
+| KR-929 | CHASIN' RABBITS | product_name_en | 未着手 |
+| KR-929 | CHASIN' RABBITS | us_retailers | 未着手 |
+| KR-929 | CHASIN' RABBITS | source_url_2 | 未着手 |
+| KR-930 | rom&nd | product_name_en | 未着手 |
+| KR-930 | rom&nd | us_retailers | 未着手 |
+| KR-930 | rom&nd | source_url_2 | 未着手 |
+| KR-931 | SKINFOOD | product_name_en | 未着手 |
+| KR-931 | SKINFOOD | us_retailers | 未着手 |
+| KR-931 | SKINFOOD | source_url_2 | 未着手 |
+| KR-932 | Derma Factory | product_name_en | 未着手 |
+| KR-932 | Derma Factory | us_retailers | 未着手 |
+| KR-932 | Derma Factory | source_url_2 | 未着手 |
+| KR-933 | Derma Factory | product_name_en | 未着手 |
+| KR-933 | Derma Factory | us_retailers | 未着手 |
+| KR-933 | Derma Factory | source_url_2 | 未着手 |
+| KR-934 | toun28 | product_name_en | 未着手 |
+| KR-934 | toun28 | us_retailers | 未着手 |
+| KR-934 | toun28 | source_url_2 | 未着手 |
+| KR-935 | CENTELLIAN24 | product_name_en | 未着手 |
+| KR-935 | CENTELLIAN24 | us_retailers | 未着手 |
+| KR-935 | CENTELLIAN24 | source_url_2 | 未着手 |
+| KR-936 | Dr.G | product_name_en | 未着手 |
+| KR-936 | Dr.G | us_retailers | 未着手 |
+| KR-936 | Dr.G | source_url_2 | 未着手 |
+| KR-937 | Derma Factory | product_name_en | 未着手 |
+| KR-937 | Derma Factory | us_retailers | 未着手 |
+| KR-937 | Derma Factory | source_url_2 | 未着手 |
+| KR-938 | Sulwhasoo | product_name_en | 未着手 |
+| KR-938 | Sulwhasoo | us_retailers | 未着手 |
+| KR-938 | Sulwhasoo | source_url_2 | 未着手 |
+| KR-939 | d'Alba | product_name_en | 未着手 |
+| KR-939 | d'Alba | us_retailers | 未着手 |
+| KR-939 | d'Alba | source_url_2 | 未着手 |
+| KR-940 | IOPE | product_name_en | 未着手 |
+| KR-940 | IOPE | us_retailers | 未着手 |
+| KR-940 | IOPE | source_url_2 | 未着手 |
+| KR-941 | innisfree | product_name_en | 未着手 |
+| KR-941 | innisfree | us_retailers | 未着手 |
+| KR-941 | innisfree | source_url_2 | 未着手 |
+| KR-942 | d'Alba | product_name_en | 未着手 |
+| KR-942 | d'Alba | us_retailers | 未着手 |
+| KR-942 | d'Alba | source_url_2 | 未着手 |
+| KR-943 | moremo | product_name_en | 未着手 |
+| KR-943 | moremo | us_retailers | 未着手 |
+| KR-943 | moremo | source_url_2 | 未着手 |
+| KR-944 | LABO-H | product_name_en | 未着手 |
+| KR-944 | LABO-H | us_retailers | 未着手 |
+| KR-944 | LABO-H | source_url_2 | 未着手 |
+| KR-945 | Healing Bird | product_name_en | 未着手 |
+| KR-945 | Healing Bird | us_retailers | 未着手 |
+| KR-945 | Healing Bird | source_url_2 | 未着手 |
+| KR-946 | Dr.FORHAIR | product_name_en | 未着手 |
+| KR-946 | Dr.FORHAIR | us_retailers | 未着手 |
+| KR-946 | Dr.FORHAIR | source_url_2 | 未着手 |
+| KR-947 | narka | product_name_en | 未着手 |
+| KR-947 | narka | us_retailers | 未着手 |
+| KR-947 | narka | source_url_2 | 未着手 |
+| KR-948 | Kerasys | product_name_en | 未着手 |
+| KR-948 | Kerasys | us_retailers | 未着手 |
+| KR-948 | Kerasys | source_url_2 | 未着手 |
+| KR-949 | UNOVE | product_name_en | 未着手 |
+| KR-949 | UNOVE | us_retailers | 未着手 |
+| KR-949 | UNOVE | source_url_2 | 未着手 |
+| KR-950 | toun28 | product_name_en | 未着手 |
+| KR-950 | toun28 | us_retailers | 未着手 |
+| KR-950 | toun28 | source_url_2 | 未着手 |
+| KR-951 | FROM LABS | product_name_en | 未着手 |
+| KR-951 | FROM LABS | us_retailers | 未着手 |
+| KR-951 | FROM LABS | source_url_2 | 未着手 |
+| KR-952 | Healing Bird | product_name_en | 未着手 |
+| KR-952 | Healing Bird | us_retailers | 未着手 |
+| KR-952 | Healing Bird | source_url_2 | 未着手 |
+| KR-953 | J SOOP | product_name_en | 未着手 |
+| KR-953 | J SOOP | us_retailers | 未着手 |
+| KR-953 | J SOOP | source_url_2 | 未着手 |
+| KR-954 | miseenscene | product_name_en | 未着手 |
+| KR-954 | miseenscene | us_retailers | 未着手 |
+| KR-954 | miseenscene | source_url_2 | 未着手 |
+| KR-955 | I-LENOL | product_name_en | 未着手 |
+| KR-955 | I-LENOL | us_retailers | 未着手 |
+| KR-955 | I-LENOL | source_url_2 | 未着手 |
+| KR-956 | LUNA | product_name_en | 未着手 |
+| KR-956 | LUNA | us_retailers | 未着手 |
+| KR-956 | LUNA | source_url_2 | 未着手 |
+| KR-957 | Holika Holika | product_name_en | 未着手 |
+| KR-957 | Holika Holika | us_retailers | 未着手 |
+| KR-957 | Holika Holika | source_url_2 | 未着手 |
+| KR-958 | LUNA | product_name_en | 未着手 |
+| KR-958 | LUNA | us_retailers | 未着手 |
+| KR-958 | LUNA | source_url_2 | 未着手 |
+| KR-959 | LUNA | product_name_en | 未着手 |
+| KR-959 | LUNA | us_retailers | 未着手 |
+| KR-959 | LUNA | source_url_2 | 未着手 |
+| KR-960 | LUNA | product_name_en | 未着手 |
+| KR-960 | LUNA | us_retailers | 未着手 |
+| KR-960 | LUNA | source_url_2 | 未着手 |
+| KR-961 | BBIA | product_name_en | 未着手 |
+| KR-961 | BBIA | us_retailers | 未着手 |
+| KR-961 | BBIA | source_url_2 | 未着手 |
+| KR-962 | HERA | product_name_en | 未着手 |
+| KR-962 | HERA | us_retailers | 未着手 |
+| KR-962 | HERA | source_url_2 | 未着手 |
+| KR-963 | peripera | product_name_en | 未着手 |
+| KR-963 | peripera | us_retailers | 未着手 |
+| KR-963 | peripera | source_url_2 | 未着手 |
+| KR-964 | 3CE | product_name_en | 未着手 |
+| KR-964 | 3CE | us_retailers | 未着手 |
+| KR-964 | 3CE | source_url_2 | 未着手 |
+| KR-965 | Hanskin | product_name_en | 未着手 |
+| KR-965 | Hanskin | us_retailers | 未着手 |
+| KR-965 | Hanskin | source_url_2 | 未着手 |
+| KR-966 | bonamedusa | product_name_en | 未着手 |
+| KR-966 | bonamedusa | us_retailers | 未着手 |
+| KR-966 | bonamedusa | source_url_2 | 未着手 |
+| KR-967 | LUNA | product_name_en | 未着手 |
+| KR-967 | LUNA | us_retailers | 未着手 |
+| KR-967 | LUNA | source_url_2 | 未着手 |
+| KR-968 | VDL | product_name_en | 未着手 |
+| KR-968 | VDL | us_retailers | 未着手 |
+| KR-968 | VDL | source_url_2 | 未着手 |
+| KR-969 | too cool for school | product_name_en | 未着手 |
+| KR-969 | too cool for school | us_retailers | 未着手 |
+| KR-969 | too cool for school | source_url_2 | 未着手 |
+| KR-970 | SKINFOOD | product_name_en | 未着手 |
+| KR-970 | SKINFOOD | us_retailers | 未着手 |
+| KR-970 | SKINFOOD | source_url_2 | 未着手 |
+| KR-971 | AMUSE | product_name_en | 未着手 |
+| KR-971 | AMUSE | us_retailers | 未着手 |
+| KR-971 | AMUSE | source_url_2 | 未着手 |
+| KR-972 | BANILA CO | product_name_en | 未着手 |
+| KR-972 | BANILA CO | us_retailers | 未着手 |
+| KR-972 | BANILA CO | source_url_2 | 未着手 |
+| KR-973 | LUNA | product_name_en | 未着手 |
+| KR-973 | LUNA | us_retailers | 未着手 |
+| KR-973 | LUNA | source_url_2 | 未着手 |
+| KR-974 | NAMING | product_name_en | 未着手 |
+| KR-974 | NAMING | us_retailers | 未着手 |
+| KR-974 | NAMING | source_url_2 | 未着手 |
+| KR-975 | WAKEMAKE | product_name_en | 未着手 |
+| KR-975 | WAKEMAKE | us_retailers | 未着手 |
+| KR-975 | WAKEMAKE | source_url_2 | 未着手 |
 
 ## 保留表
 
