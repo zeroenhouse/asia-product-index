@@ -1,7 +1,7 @@
 # APIX STATUS
 
-- 全項目確認済み：日本 69 件 / 韓国 185 件（目標 各40件以上）
-- 未確認セル：2307（保留 5）
+- 全項目確認済み：日本 69 件 / 韓国 194 件（目標 各40件以上）
+- 未確認セル：2280（保留 5）
 
 ## 未確認セル（上から順に進める）
 
@@ -2128,9 +2128,6 @@
 | KR-913 | ZEROID | product_name_en | 未着手 |
 | KR-913 | ZEROID | us_retailers | 未着手 |
 | KR-913 | ZEROID | source_url_2 | 未着手 |
-| KR-914 | ETUDE | product_name_en | 未着手 |
-| KR-914 | ETUDE | us_retailers | 未着手 |
-| KR-914 | ETUDE | source_url_2 | 未着手 |
 | KR-915 | Anua | product_name_en | 未着手 |
 | KR-915 | Anua | us_retailers | 未着手 |
 | KR-915 | Anua | source_url_2 | 未着手 |
@@ -2146,30 +2143,18 @@
 | KR-919 | HANYUL | product_name_en | 未着手 |
 | KR-919 | HANYUL | us_retailers | 未着手 |
 | KR-919 | HANYUL | source_url_2 | 未着手 |
-| KR-920 | MEDIHEAL | product_name_en | 未着手 |
-| KR-920 | MEDIHEAL | us_retailers | 未着手 |
-| KR-920 | MEDIHEAL | source_url_2 | 未着手 |
 | KR-921 | BRING GREEN | product_name_en | 未着手 |
 | KR-921 | BRING GREEN | us_retailers | 未着手 |
 | KR-921 | BRING GREEN | source_url_2 | 未着手 |
-| KR-922 | numbuzin | product_name_en | 未着手 |
-| KR-922 | numbuzin | us_retailers | 未着手 |
-| KR-922 | numbuzin | source_url_2 | 未着手 |
 | KR-923 | JUNGSAEMMOOL | product_name_en | 未着手 |
 | KR-923 | JUNGSAEMMOOL | us_retailers | 未着手 |
 | KR-923 | JUNGSAEMMOOL | source_url_2 | 未着手 |
 | KR-924 | belif | product_name_en | 未着手 |
 | KR-924 | belif | us_retailers | 未着手 |
 | KR-924 | belif | source_url_2 | 未着手 |
-| KR-925 | CNP | product_name_en | 未着手 |
-| KR-925 | CNP | us_retailers | 未着手 |
-| KR-925 | CNP | source_url_2 | 未着手 |
 | KR-926 | ROUND LAB | product_name_en | 未着手 |
 | KR-926 | ROUND LAB | us_retailers | 未着手 |
 | KR-926 | ROUND LAB | source_url_2 | 未着手 |
-| KR-927 | Abib | product_name_en | 未着手 |
-| KR-927 | Abib | us_retailers | 未着手 |
-| KR-927 | Abib | source_url_2 | 未着手 |
 | KR-928 | COSNORI | product_name_en | 未着手 |
 | KR-928 | COSNORI | us_retailers | 未着手 |
 | KR-928 | COSNORI | source_url_2 | 未着手 |
@@ -2191,30 +2176,18 @@
 | KR-934 | toun28 | product_name_en | 未着手 |
 | KR-934 | toun28 | us_retailers | 未着手 |
 | KR-934 | toun28 | source_url_2 | 未着手 |
-| KR-935 | CENTELLIAN24 | product_name_en | 未着手 |
-| KR-935 | CENTELLIAN24 | us_retailers | 未着手 |
-| KR-935 | CENTELLIAN24 | source_url_2 | 未着手 |
 | KR-936 | Dr.G | product_name_en | 未着手 |
 | KR-936 | Dr.G | us_retailers | 未着手 |
 | KR-936 | Dr.G | source_url_2 | 未着手 |
 | KR-937 | Derma Factory | product_name_en | 未着手 |
 | KR-937 | Derma Factory | us_retailers | 未着手 |
 | KR-937 | Derma Factory | source_url_2 | 未着手 |
-| KR-938 | Sulwhasoo | product_name_en | 未着手 |
-| KR-938 | Sulwhasoo | us_retailers | 未着手 |
-| KR-938 | Sulwhasoo | source_url_2 | 未着手 |
-| KR-939 | d'Alba | product_name_en | 未着手 |
-| KR-939 | d'Alba | us_retailers | 未着手 |
-| KR-939 | d'Alba | source_url_2 | 未着手 |
 | KR-940 | IOPE | product_name_en | 未着手 |
 | KR-940 | IOPE | us_retailers | 未着手 |
 | KR-940 | IOPE | source_url_2 | 未着手 |
 | KR-941 | innisfree | product_name_en | 未着手 |
 | KR-941 | innisfree | us_retailers | 未着手 |
 | KR-941 | innisfree | source_url_2 | 未着手 |
-| KR-942 | d'Alba | product_name_en | 未着手 |
-| KR-942 | d'Alba | us_retailers | 未着手 |
-| KR-942 | d'Alba | source_url_2 | 未着手 |
 | KR-943 | moremo | product_name_en | 未着手 |
 | KR-943 | moremo | us_retailers | 未着手 |
 | KR-943 | moremo | source_url_2 | 未着手 |
