@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-18",
+  "main_blob": "e5b129931c45a41f896005adbe596a3d1deb7005",
+  "rows": 778,
+  "valid_width": 778,
+  "unique_ids": 778,
+  "country": {
+    "JP": 73,
+    "KR": 705
+  },
+  "all_13_fields_nonplaceholder": 232,
+  "missing_by_field": {
+    "id": 0,
+    "country": 0,
+    "brand": 0,
+    "product_name_en": 542,
+    "product_name_local": 0,
+    "category": 0,
+    "price_local": 1,
+    "currency": 0,
+    "us_retailers": 538,
+    "trend_evidence": 0,
+    "source_url_1": 0,
+    "source_url_2": 545,
+    "checked_date": 0
+  },
+  "staging_branch_rows": 18,
+  "limitations": [
+    "Field presence is not independent verification or rights clearance.",
+    "Staging branch master is stale; use main snapshot for deduplication.",
+    "External CSV fetch failed DNS and web access; no import."
+  ]
+}
