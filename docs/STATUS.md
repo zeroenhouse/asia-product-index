@@ -1,7 +1,7 @@
 # APIX STATUS
 
 - 全項目確認済み：日本 69 件 / 韓国 194 件（目標 各40件以上）
-- 未確認セル：2463（保留 5）
+- 未確認セル：2730（保留 5）
 
 ## 未確認セル（上から順に進める）
 
@@ -2470,6 +2470,273 @@
 | JP-158 | PAUL & JOE | product_name_en | 未着手 |
 | JP-158 | PAUL & JOE | us_retailers | 未着手 |
 | JP-158 | PAUL & JOE | source_url_2 | 未着手 |
+| JP-159 | SUQQU | product_name_en | 未着手 |
+| JP-159 | SUQQU | us_retailers | 未着手 |
+| JP-159 | SUQQU | source_url_2 | 未着手 |
+| JP-160 | COSME DECORTE | product_name_en | 未着手 |
+| JP-160 | COSME DECORTE | us_retailers | 未着手 |
+| JP-160 | COSME DECORTE | source_url_2 | 未着手 |
+| JP-161 | KANEBO | product_name_en | 未着手 |
+| JP-161 | KANEBO | us_retailers | 未着手 |
+| JP-161 | KANEBO | source_url_2 | 未着手 |
+| JP-162 | THREE | product_name_en | 未着手 |
+| JP-162 | THREE | us_retailers | 未着手 |
+| JP-162 | THREE | source_url_2 | 未着手 |
+| JP-163 | FAS | product_name_en | 未着手 |
+| JP-163 | FAS | us_retailers | 未着手 |
+| JP-163 | FAS | source_url_2 | 未着手 |
+| JP-164 | RMK | product_name_en | 未着手 |
+| JP-164 | RMK | us_retailers | 未着手 |
+| JP-164 | RMK | source_url_2 | 未着手 |
+| JP-165 | RMK | product_name_en | 未着手 |
+| JP-165 | RMK | us_retailers | 未着手 |
+| JP-165 | RMK | source_url_2 | 未着手 |
+| JP-166 | KATE | product_name_en | 未着手 |
+| JP-166 | KATE | us_retailers | 未着手 |
+| JP-166 | KATE | source_url_2 | 未着手 |
+| JP-167 | DECENCIA | product_name_en | 未着手 |
+| JP-167 | DECENCIA | us_retailers | 未着手 |
+| JP-167 | DECENCIA | source_url_2 | 未着手 |
+| JP-168 | ONE BY KOSÉ | product_name_en | 未着手 |
+| JP-168 | ONE BY KOSÉ | us_retailers | 未着手 |
+| JP-168 | ONE BY KOSÉ | source_url_2 | 未着手 |
+| JP-169 | SOFINA iP | product_name_en | 未着手 |
+| JP-169 | SOFINA iP | us_retailers | 未着手 |
+| JP-169 | SOFINA iP | source_url_2 | 未着手 |
+| JP-170 | Fujiko | product_name_en | 未着手 |
+| JP-170 | Fujiko | us_retailers | 未着手 |
+| JP-170 | Fujiko | source_url_2 | 未着手 |
+| JP-171 | CEZANNE | product_name_en | 未着手 |
+| JP-171 | CEZANNE | us_retailers | 未着手 |
+| JP-171 | CEZANNE | source_url_2 | 未着手 |
+| JP-172 | Visee | product_name_en | 未着手 |
+| JP-172 | Visee | us_retailers | 未着手 |
+| JP-172 | Visee | source_url_2 | 未着手 |
+| JP-173 | RMK | product_name_en | 未着手 |
+| JP-173 | RMK | us_retailers | 未着手 |
+| JP-173 | RMK | source_url_2 | 未着手 |
+| JP-174 | KANEBO | product_name_en | 未着手 |
+| JP-174 | KANEBO | us_retailers | 未着手 |
+| JP-174 | KANEBO | source_url_2 | 未着手 |
+| JP-175 | SUQQU | product_name_en | 未着手 |
+| JP-175 | SUQQU | us_retailers | 未着手 |
+| JP-175 | SUQQU | source_url_2 | 未着手 |
+| JP-176 | THREE | product_name_en | 未着手 |
+| JP-176 | THREE | us_retailers | 未着手 |
+| JP-176 | THREE | source_url_2 | 未着手 |
+| JP-177 | FAS | product_name_en | 未着手 |
+| JP-177 | FAS | us_retailers | 未着手 |
+| JP-177 | FAS | source_url_2 | 未着手 |
+| JP-178 | SK-II | product_name_en | 未着手 |
+| JP-178 | SK-II | us_retailers | 未着手 |
+| JP-178 | SK-II | source_url_2 | 未着手 |
+| JP-179 | SHISEIDO | product_name_en | 未着手 |
+| JP-179 | SHISEIDO | us_retailers | 未着手 |
+| JP-179 | SHISEIDO | source_url_2 | 未着手 |
+| JP-180 | SUQQU | product_name_en | 未着手 |
+| JP-180 | SUQQU | us_retailers | 未着手 |
+| JP-180 | SUQQU | source_url_2 | 未着手 |
+| JP-181 | ELIXIR | product_name_en | 未着手 |
+| JP-181 | ELIXIR | us_retailers | 未着手 |
+| JP-181 | ELIXIR | source_url_2 | 未着手 |
+| JP-182 | B.A | product_name_en | 未着手 |
+| JP-182 | B.A | us_retailers | 未着手 |
+| JP-182 | B.A | source_url_2 | 未着手 |
+| JP-183 | B.A | product_name_en | 未着手 |
+| JP-183 | B.A | us_retailers | 未着手 |
+| JP-183 | B.A | source_url_2 | 未着手 |
+| JP-184 | B.A | product_name_en | 未着手 |
+| JP-184 | B.A | us_retailers | 未着手 |
+| JP-184 | B.A | source_url_2 | 未着手 |
+| JP-185 | Clé de Peau Beauté | product_name_en | 未着手 |
+| JP-185 | Clé de Peau Beauté | us_retailers | 未着手 |
+| JP-185 | Clé de Peau Beauté | source_url_2 | 未着手 |
+| JP-186 | Clé de Peau Beauté | product_name_en | 未着手 |
+| JP-186 | Clé de Peau Beauté | us_retailers | 未着手 |
+| JP-186 | Clé de Peau Beauté | source_url_2 | 未着手 |
+| JP-187 | est | product_name_en | 未着手 |
+| JP-187 | est | us_retailers | 未着手 |
+| JP-187 | est | source_url_2 | 未着手 |
+| JP-188 | HACCI | product_name_en | 未着手 |
+| JP-188 | HACCI | us_retailers | 未着手 |
+| JP-188 | HACCI | source_url_2 | 未着手 |
+| JP-189 | ALBION | product_name_en | 未着手 |
+| JP-189 | ALBION | us_retailers | 未着手 |
+| JP-189 | ALBION | source_url_2 | 未着手 |
+| JP-190 | Curel | product_name_en | 未着手 |
+| JP-190 | Curel | us_retailers | 未着手 |
+| JP-190 | Curel | source_url_2 | 未着手 |
+| JP-191 | suisai | product_name_en | 未着手 |
+| JP-191 | suisai | us_retailers | 未着手 |
+| JP-191 | suisai | source_url_2 | 未着手 |
+| JP-192 | Minon | product_name_en | 未着手 |
+| JP-192 | Minon | us_retailers | 未着手 |
+| JP-192 | Minon | source_url_2 | 未着手 |
+| JP-193 | COSME DECORTE | product_name_en | 未着手 |
+| JP-193 | COSME DECORTE | us_retailers | 未着手 |
+| JP-193 | COSME DECORTE | source_url_2 | 未着手 |
+| JP-194 | est | product_name_en | 未着手 |
+| JP-194 | est | us_retailers | 未着手 |
+| JP-194 | est | source_url_2 | 未着手 |
+| JP-195 | est | product_name_en | 未着手 |
+| JP-195 | est | us_retailers | 未着手 |
+| JP-195 | est | source_url_2 | 未着手 |
+| JP-196 | ALBION | product_name_en | 未着手 |
+| JP-196 | ALBION | us_retailers | 未着手 |
+| JP-196 | ALBION | source_url_2 | 未着手 |
+| JP-197 | SOFINA iP | product_name_en | 未着手 |
+| JP-197 | SOFINA iP | us_retailers | 未着手 |
+| JP-197 | SOFINA iP | source_url_2 | 未着手 |
+| JP-198 | ALBION | product_name_en | 未着手 |
+| JP-198 | ALBION | us_retailers | 未着手 |
+| JP-198 | ALBION | source_url_2 | 未着手 |
+| JP-199 | SENSAI | product_name_en | 未着手 |
+| JP-199 | SENSAI | us_retailers | 未着手 |
+| JP-199 | SENSAI | source_url_2 | 未着手 |
+| JP-200 | SK-II | product_name_en | 未着手 |
+| JP-200 | SK-II | us_retailers | 未着手 |
+| JP-200 | SK-II | source_url_2 | 未着手 |
+| JP-201 | Dr.K | product_name_en | 未着手 |
+| JP-201 | Dr.K | us_retailers | 未着手 |
+| JP-201 | Dr.K | source_url_2 | 未着手 |
+| JP-202 | ALBION | product_name_en | 未着手 |
+| JP-202 | ALBION | us_retailers | 未着手 |
+| JP-202 | ALBION | source_url_2 | 未着手 |
+| JP-203 | KANEBO | product_name_en | 未着手 |
+| JP-203 | KANEBO | us_retailers | 未着手 |
+| JP-203 | KANEBO | source_url_2 | 未着手 |
+| JP-204 | KANEBO | product_name_en | 未着手 |
+| JP-204 | KANEBO | us_retailers | 未着手 |
+| JP-204 | KANEBO | source_url_2 | 未着手 |
+| JP-205 | ORBIS | product_name_en | 未着手 |
+| JP-205 | ORBIS | us_retailers | 未着手 |
+| JP-205 | ORBIS | source_url_2 | 未着手 |
+| JP-206 | ONE BY KOSÉ | product_name_en | 未着手 |
+| JP-206 | ONE BY KOSÉ | us_retailers | 未着手 |
+| JP-206 | ONE BY KOSÉ | source_url_2 | 未着手 |
+| JP-207 | SHISEIDO | product_name_en | 未着手 |
+| JP-207 | SHISEIDO | us_retailers | 未着手 |
+| JP-207 | SHISEIDO | source_url_2 | 未着手 |
+| JP-208 | SENSAI | product_name_en | 未着手 |
+| JP-208 | SENSAI | us_retailers | 未着手 |
+| JP-208 | SENSAI | source_url_2 | 未着手 |
+| JP-209 | N organic | product_name_en | 未着手 |
+| JP-209 | N organic | us_retailers | 未着手 |
+| JP-209 | N organic | source_url_2 | 未着手 |
+| JP-210 | EXCIA | product_name_en | 未着手 |
+| JP-210 | EXCIA | us_retailers | 未着手 |
+| JP-210 | EXCIA | source_url_2 | 未着手 |
+| JP-211 | d program | product_name_en | 未着手 |
+| JP-211 | d program | us_retailers | 未着手 |
+| JP-211 | d program | source_url_2 | 未着手 |
+| JP-212 | Curel | product_name_en | 未着手 |
+| JP-212 | Curel | us_retailers | 未着手 |
+| JP-212 | Curel | source_url_2 | 未着手 |
+| JP-213 | COSME DECORTE | product_name_en | 未着手 |
+| JP-213 | COSME DECORTE | us_retailers | 未着手 |
+| JP-213 | COSME DECORTE | source_url_2 | 未着手 |
+| JP-214 | Elegance | product_name_en | 未着手 |
+| JP-214 | Elegance | us_retailers | 未着手 |
+| JP-214 | Elegance | source_url_2 | 未着手 |
+| JP-215 | LUNASOL | product_name_en | 未着手 |
+| JP-215 | LUNASOL | us_retailers | 未着手 |
+| JP-215 | LUNASOL | source_url_2 | 未着手 |
+| JP-216 | ADDICTION | product_name_en | 未着手 |
+| JP-216 | ADDICTION | us_retailers | 未着手 |
+| JP-216 | ADDICTION | source_url_2 | 未着手 |
+| JP-217 | RMK | product_name_en | 未着手 |
+| JP-217 | RMK | us_retailers | 未着手 |
+| JP-217 | RMK | source_url_2 | 未着手 |
+| JP-218 | THREE | product_name_en | 未着手 |
+| JP-218 | THREE | us_retailers | 未着手 |
+| JP-218 | THREE | source_url_2 | 未着手 |
+| JP-219 | SUQQU | product_name_en | 未着手 |
+| JP-219 | SUQQU | us_retailers | 未着手 |
+| JP-219 | SUQQU | source_url_2 | 未着手 |
+| JP-220 | LUNASOL | product_name_en | 未着手 |
+| JP-220 | LUNASOL | us_retailers | 未着手 |
+| JP-220 | LUNASOL | source_url_2 | 未着手 |
+| JP-221 | SEKKISEI | product_name_en | 未着手 |
+| JP-221 | SEKKISEI | us_retailers | 未着手 |
+| JP-221 | SEKKISEI | source_url_2 | 未着手 |
+| JP-222 | EXCIA | product_name_en | 未着手 |
+| JP-222 | EXCIA | us_retailers | 未着手 |
+| JP-222 | EXCIA | source_url_2 | 未着手 |
+| JP-223 | SUQQU | product_name_en | 未着手 |
+| JP-223 | SUQQU | us_retailers | 未着手 |
+| JP-223 | SUQQU | source_url_2 | 未着手 |
+| JP-224 | LUNASOL | product_name_en | 未着手 |
+| JP-224 | LUNASOL | us_retailers | 未着手 |
+| JP-224 | LUNASOL | source_url_2 | 未着手 |
+| JP-225 | shu uemura | product_name_en | 未着手 |
+| JP-225 | shu uemura | us_retailers | 未着手 |
+| JP-225 | shu uemura | source_url_2 | 未着手 |
+| JP-226 | Elegance | product_name_en | 未着手 |
+| JP-226 | Elegance | us_retailers | 未着手 |
+| JP-226 | Elegance | source_url_2 | 未着手 |
+| JP-227 | ADDICTION | product_name_en | 未着手 |
+| JP-227 | ADDICTION | us_retailers | 未着手 |
+| JP-227 | ADDICTION | source_url_2 | 未着手 |
+| JP-228 | LUNASOL | product_name_en | 未着手 |
+| JP-228 | LUNASOL | us_retailers | 未着手 |
+| JP-228 | LUNASOL | source_url_2 | 未着手 |
+| JP-229 | THREE | product_name_en | 未着手 |
+| JP-229 | THREE | us_retailers | 未着手 |
+| JP-229 | THREE | source_url_2 | 未着手 |
+| JP-230 | LUNASOL | product_name_en | 未着手 |
+| JP-230 | LUNASOL | us_retailers | 未着手 |
+| JP-230 | LUNASOL | source_url_2 | 未着手 |
+| JP-231 | KANEBO | product_name_en | 未着手 |
+| JP-231 | KANEBO | us_retailers | 未着手 |
+| JP-231 | KANEBO | source_url_2 | 未着手 |
+| JP-232 | RMK | product_name_en | 未着手 |
+| JP-232 | RMK | us_retailers | 未着手 |
+| JP-232 | RMK | source_url_2 | 未着手 |
+| JP-233 | RMK | product_name_en | 未着手 |
+| JP-233 | RMK | us_retailers | 未着手 |
+| JP-233 | RMK | source_url_2 | 未着手 |
+| JP-234 | FAS | product_name_en | 未着手 |
+| JP-234 | FAS | us_retailers | 未着手 |
+| JP-234 | FAS | source_url_2 | 未着手 |
+| JP-235 | Curel | product_name_en | 未着手 |
+| JP-235 | Curel | us_retailers | 未着手 |
+| JP-235 | Curel | source_url_2 | 未着手 |
+| JP-236 | THREE | product_name_en | 未着手 |
+| JP-236 | THREE | us_retailers | 未着手 |
+| JP-236 | THREE | source_url_2 | 未着手 |
+| JP-237 | EXCIA | product_name_en | 未着手 |
+| JP-237 | EXCIA | us_retailers | 未着手 |
+| JP-237 | EXCIA | source_url_2 | 未着手 |
+| JP-238 | RMK | product_name_en | 未着手 |
+| JP-238 | RMK | us_retailers | 未着手 |
+| JP-238 | RMK | source_url_2 | 未着手 |
+| JP-239 | RMK | product_name_en | 未着手 |
+| JP-239 | RMK | us_retailers | 未着手 |
+| JP-239 | RMK | source_url_2 | 未着手 |
+| JP-240 | Elegance | product_name_en | 未着手 |
+| JP-240 | Elegance | us_retailers | 未着手 |
+| JP-240 | Elegance | source_url_2 | 未着手 |
+| JP-241 | Clé de Peau Beauté | product_name_en | 未着手 |
+| JP-241 | Clé de Peau Beauté | us_retailers | 未着手 |
+| JP-241 | Clé de Peau Beauté | source_url_2 | 未着手 |
+| JP-242 | RMK | product_name_en | 未着手 |
+| JP-242 | RMK | us_retailers | 未着手 |
+| JP-242 | RMK | source_url_2 | 未着手 |
+| JP-243 | SUQQU | product_name_en | 未着手 |
+| JP-243 | SUQQU | us_retailers | 未着手 |
+| JP-243 | SUQQU | source_url_2 | 未着手 |
+| JP-244 | ALBION | product_name_en | 未着手 |
+| JP-244 | ALBION | us_retailers | 未着手 |
+| JP-244 | ALBION | source_url_2 | 未着手 |
+| JP-245 | SHISEIDO | product_name_en | 未着手 |
+| JP-245 | SHISEIDO | us_retailers | 未着手 |
+| JP-245 | SHISEIDO | source_url_2 | 未着手 |
+| JP-246 | POLA | product_name_en | 未着手 |
+| JP-246 | POLA | us_retailers | 未着手 |
+| JP-246 | POLA | source_url_2 | 未着手 |
+| JP-247 | COSME DECORTE | product_name_en | 未着手 |
+| JP-247 | COSME DECORTE | us_retailers | 未着手 |
+| JP-247 | COSME DECORTE | source_url_2 | 未着手 |
 
 ## 保留表
 
