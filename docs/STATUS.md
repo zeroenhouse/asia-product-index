@@ -1,7 +1,7 @@
 # APIX STATUS
 
 - 全項目確認済み：日本 69 件 / 韓国 194 件（目標 各40件以上）
-- 未確認セル：2280（保留 5）
+- 未確認セル：2463（保留 5）
 
 ## 未確認セル（上から順に進める）
 
@@ -2287,6 +2287,189 @@
 | KR-975 | WAKEMAKE | product_name_en | 未着手 |
 | KR-975 | WAKEMAKE | us_retailers | 未着手 |
 | KR-975 | WAKEMAKE | source_url_2 | 未着手 |
+| JP-098 | ONE BY KOSÉ | product_name_en | 未着手 |
+| JP-098 | ONE BY KOSÉ | us_retailers | 未着手 |
+| JP-098 | ONE BY KOSÉ | source_url_2 | 未着手 |
+| JP-099 | SOFINA iP | product_name_en | 未着手 |
+| JP-099 | SOFINA iP | us_retailers | 未着手 |
+| JP-099 | SOFINA iP | source_url_2 | 未着手 |
+| JP-100 | Bioré UV | product_name_en | 未着手 |
+| JP-100 | Bioré UV | us_retailers | 未着手 |
+| JP-100 | Bioré UV | source_url_2 | 未着手 |
+| JP-101 | AQUALABEL | product_name_en | 未着手 |
+| JP-101 | AQUALABEL | us_retailers | 未着手 |
+| JP-101 | AQUALABEL | source_url_2 | 未着手 |
+| JP-102 | Fujiko | product_name_en | 未着手 |
+| JP-102 | Fujiko | us_retailers | 未着手 |
+| JP-102 | Fujiko | source_url_2 | 未着手 |
+| JP-103 | KATE | product_name_en | 未着手 |
+| JP-103 | KATE | us_retailers | 未着手 |
+| JP-103 | KATE | source_url_2 | 未着手 |
+| JP-104 | KATE | product_name_en | 未着手 |
+| JP-104 | KATE | us_retailers | 未着手 |
+| JP-104 | KATE | source_url_2 | 未着手 |
+| JP-105 | Visee | product_name_en | 未着手 |
+| JP-105 | Visee | us_retailers | 未着手 |
+| JP-105 | Visee | source_url_2 | 未着手 |
+| JP-106 | ALBION | product_name_en | 未着手 |
+| JP-106 | ALBION | us_retailers | 未着手 |
+| JP-106 | ALBION | source_url_2 | 未着手 |
+| JP-107 | THE GINZA | product_name_en | 未着手 |
+| JP-107 | THE GINZA | us_retailers | 未着手 |
+| JP-107 | THE GINZA | source_url_2 | 未着手 |
+| JP-108 | Dr.Ci:Labo | product_name_en | 未着手 |
+| JP-108 | Dr.Ci:Labo | us_retailers | 未着手 |
+| JP-108 | Dr.Ci:Labo | source_url_2 | 未着手 |
+| JP-109 | POLA | product_name_en | 未着手 |
+| JP-109 | POLA | us_retailers | 未着手 |
+| JP-109 | POLA | source_url_2 | 未着手 |
+| JP-110 | Clé de Peau Beauté | product_name_en | 未着手 |
+| JP-110 | Clé de Peau Beauté | us_retailers | 未着手 |
+| JP-110 | Clé de Peau Beauté | source_url_2 | 未着手 |
+| JP-111 | IPSA | product_name_en | 未着手 |
+| JP-111 | IPSA | us_retailers | 未着手 |
+| JP-111 | IPSA | source_url_2 | 未着手 |
+| JP-112 | SUQQU | product_name_en | 未着手 |
+| JP-112 | SUQQU | us_retailers | 未着手 |
+| JP-112 | SUQQU | source_url_2 | 未着手 |
+| JP-113 | Curel | product_name_en | 未着手 |
+| JP-113 | Curel | us_retailers | 未着手 |
+| JP-113 | Curel | source_url_2 | 未着手 |
+| JP-114 | SENSAI | product_name_en | 未着手 |
+| JP-114 | SENSAI | us_retailers | 未着手 |
+| JP-114 | SENSAI | source_url_2 | 未着手 |
+| JP-115 | DECENCIA | product_name_en | 未着手 |
+| JP-115 | DECENCIA | us_retailers | 未着手 |
+| JP-115 | DECENCIA | source_url_2 | 未着手 |
+| JP-116 | iniks | product_name_en | 未着手 |
+| JP-116 | iniks | us_retailers | 未着手 |
+| JP-116 | iniks | source_url_2 | 未着手 |
+| JP-117 | ORBIS | product_name_en | 未着手 |
+| JP-117 | ORBIS | us_retailers | 未着手 |
+| JP-117 | ORBIS | source_url_2 | 未着手 |
+| JP-118 | Minon | product_name_en | 未着手 |
+| JP-118 | Minon | us_retailers | 未着手 |
+| JP-118 | Minon | source_url_2 | 未着手 |
+| JP-119 | OSAJI | product_name_en | 未着手 |
+| JP-119 | OSAJI | us_retailers | 未着手 |
+| JP-119 | OSAJI | source_url_2 | 未着手 |
+| JP-120 | SOFINA iP | product_name_en | 未着手 |
+| JP-120 | SOFINA iP | us_retailers | 未着手 |
+| JP-120 | SOFINA iP | source_url_2 | 未着手 |
+| JP-121 | KATE | product_name_en | 未着手 |
+| JP-121 | KATE | us_retailers | 未着手 |
+| JP-121 | KATE | source_url_2 | 未着手 |
+| JP-122 | excel | product_name_en | 未着手 |
+| JP-122 | excel | us_retailers | 未着手 |
+| JP-122 | excel | source_url_2 | 未着手 |
+| JP-123 | CEZANNE | product_name_en | 未着手 |
+| JP-123 | CEZANNE | us_retailers | 未着手 |
+| JP-123 | CEZANNE | source_url_2 | 未着手 |
+| JP-124 | SEKKISEI | product_name_en | 未着手 |
+| JP-124 | SEKKISEI | us_retailers | 未着手 |
+| JP-124 | SEKKISEI | source_url_2 | 未着手 |
+| JP-125 | CANMAKE | product_name_en | 未着手 |
+| JP-125 | CANMAKE | us_retailers | 未着手 |
+| JP-125 | CANMAKE | source_url_2 | 未着手 |
+| JP-126 | CEZANNE | product_name_en | 未着手 |
+| JP-126 | CEZANNE | us_retailers | 未着手 |
+| JP-126 | CEZANNE | source_url_2 | 未着手 |
+| JP-127 | CEZANNE | product_name_en | 未着手 |
+| JP-127 | CEZANNE | us_retailers | 未着手 |
+| JP-127 | CEZANNE | source_url_2 | 未着手 |
+| JP-128 | Fujiko | product_name_en | 未着手 |
+| JP-128 | Fujiko | us_retailers | 未着手 |
+| JP-128 | Fujiko | source_url_2 | 未着手 |
+| JP-129 | KATE | product_name_en | 未着手 |
+| JP-129 | KATE | us_retailers | 未着手 |
+| JP-129 | KATE | source_url_2 | 未着手 |
+| JP-130 | Visee | product_name_en | 未着手 |
+| JP-130 | Visee | us_retailers | 未着手 |
+| JP-130 | Visee | source_url_2 | 未着手 |
+| JP-131 | suisai | product_name_en | 未着手 |
+| JP-131 | suisai | us_retailers | 未着手 |
+| JP-131 | suisai | source_url_2 | 未着手 |
+| JP-132 | Prédia | product_name_en | 未着手 |
+| JP-132 | Prédia | us_retailers | 未着手 |
+| JP-132 | Prédia | source_url_2 | 未着手 |
+| JP-133 | LUNASOL | product_name_en | 未着手 |
+| JP-133 | LUNASOL | us_retailers | 未着手 |
+| JP-133 | LUNASOL | source_url_2 | 未着手 |
+| JP-134 | LUNASOL | product_name_en | 未着手 |
+| JP-134 | LUNASOL | us_retailers | 未着手 |
+| JP-134 | LUNASOL | source_url_2 | 未着手 |
+| JP-135 | ALLIE | product_name_en | 未着手 |
+| JP-135 | ALLIE | us_retailers | 未着手 |
+| JP-135 | ALLIE | source_url_2 | 未着手 |
+| JP-136 | uka | product_name_en | 未着手 |
+| JP-136 | uka | us_retailers | 未着手 |
+| JP-136 | uka | source_url_2 | 未着手 |
+| JP-137 | THREE | product_name_en | 未着手 |
+| JP-137 | THREE | us_retailers | 未着手 |
+| JP-137 | THREE | source_url_2 | 未着手 |
+| JP-138 | athletia | product_name_en | 未着手 |
+| JP-138 | athletia | us_retailers | 未着手 |
+| JP-138 | athletia | source_url_2 | 未着手 |
+| JP-139 | N organic | product_name_en | 未着手 |
+| JP-139 | N organic | us_retailers | 未着手 |
+| JP-139 | N organic | source_url_2 | 未着手 |
+| JP-140 | KANEBO | product_name_en | 未着手 |
+| JP-140 | KANEBO | us_retailers | 未着手 |
+| JP-140 | KANEBO | source_url_2 | 未着手 |
+| JP-141 | SUQQU | product_name_en | 未着手 |
+| JP-141 | SUQQU | us_retailers | 未着手 |
+| JP-141 | SUQQU | source_url_2 | 未着手 |
+| JP-142 | ALBION | product_name_en | 未着手 |
+| JP-142 | ALBION | us_retailers | 未着手 |
+| JP-142 | ALBION | source_url_2 | 未着手 |
+| JP-143 | THE GINZA | product_name_en | 未着手 |
+| JP-143 | THE GINZA | us_retailers | 未着手 |
+| JP-143 | THE GINZA | source_url_2 | 未着手 |
+| JP-144 | ELIXIR | product_name_en | 未着手 |
+| JP-144 | ELIXIR | us_retailers | 未着手 |
+| JP-144 | ELIXIR | source_url_2 | 未着手 |
+| JP-145 | SHISEIDO | product_name_en | 未着手 |
+| JP-145 | SHISEIDO | us_retailers | 未着手 |
+| JP-145 | SHISEIDO | source_url_2 | 未着手 |
+| JP-146 | EXCIA | product_name_en | 未着手 |
+| JP-146 | EXCIA | us_retailers | 未着手 |
+| JP-146 | EXCIA | source_url_2 | 未着手 |
+| JP-147 | FAS | product_name_en | 未着手 |
+| JP-147 | FAS | us_retailers | 未着手 |
+| JP-147 | FAS | source_url_2 | 未着手 |
+| JP-148 | SK-II | product_name_en | 未着手 |
+| JP-148 | SK-II | us_retailers | 未着手 |
+| JP-148 | SK-II | source_url_2 | 未着手 |
+| JP-149 | LUNASOL | product_name_en | 未着手 |
+| JP-149 | LUNASOL | us_retailers | 未着手 |
+| JP-149 | LUNASOL | source_url_2 | 未着手 |
+| JP-150 | Minon | product_name_en | 未着手 |
+| JP-150 | Minon | us_retailers | 未着手 |
+| JP-150 | Minon | source_url_2 | 未着手 |
+| JP-151 | KATE | product_name_en | 未着手 |
+| JP-151 | KATE | us_retailers | 未着手 |
+| JP-151 | KATE | source_url_2 | 未着手 |
+| JP-152 | PERFECT ONE FOCUS | product_name_en | 未着手 |
+| JP-152 | PERFECT ONE FOCUS | us_retailers | 未着手 |
+| JP-152 | PERFECT ONE FOCUS | source_url_2 | 未着手 |
+| JP-153 | SUQQU | product_name_en | 未着手 |
+| JP-153 | SUQQU | us_retailers | 未着手 |
+| JP-153 | SUQQU | source_url_2 | 未着手 |
+| JP-154 | RMK | product_name_en | 未着手 |
+| JP-154 | RMK | us_retailers | 未着手 |
+| JP-154 | RMK | source_url_2 | 未着手 |
+| JP-155 | RMK | product_name_en | 未着手 |
+| JP-155 | RMK | us_retailers | 未着手 |
+| JP-155 | RMK | source_url_2 | 未着手 |
+| JP-156 | RMK | product_name_en | 未着手 |
+| JP-156 | RMK | us_retailers | 未着手 |
+| JP-156 | RMK | source_url_2 | 未着手 |
+| JP-157 | est | product_name_en | 未着手 |
+| JP-157 | est | us_retailers | 未着手 |
+| JP-157 | est | source_url_2 | 未着手 |
+| JP-158 | PAUL & JOE | product_name_en | 未着手 |
+| JP-158 | PAUL & JOE | us_retailers | 未着手 |
+| JP-158 | PAUL & JOE | source_url_2 | 未着手 |
 
 ## 保留表
 
